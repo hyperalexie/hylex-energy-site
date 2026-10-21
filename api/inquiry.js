@@ -30,12 +30,13 @@ export async function POST(request) {
   if (form.get("website")) return json(200, { ok: true }); // honeypot: bots fill hidden fields
   const v = (k) => String(form.get(k) || "").trim().slice(0, 2000);
   const call = v("type") === "Call";
-  if (!v("name") || !/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(v("email")) || (!call && !v("message")) || (call && (!v("call_date") || !v("call_time"))))
+  const guide = v("type") === "Guide";   // the free checklist on /checklist: an email, not an enquiry
+  if (!v("name") || !/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(v("email")) || (!call && !guide && !v("message")) || (call && (!v("call_date") || !v("call_time"))))
     return fail(400, "Please give your name, a valid email and a short description.");
 
   const lines = FIELDS.filter(([k]) => v(k)).map(([k, label]) => `<b>${label}:</b> ${esc(v(k))}`);
-  const text = `${call ? "📞 <b>[HYLEX] hylexenergy.com call request" : v("type") === "Chat" ? "💬 <b>[HYLEX] hylexenergy.com chat question" : "🌐 <b>[HYLEX] hylexenergy.com inquiry"}${zh ? " (中文站)" : ""}</b>\n\n${lines.join("\n")}`.slice(0, 4000);
-  const rec = { kind: "inquiry", site: "hylex", t: new Date().toISOString(), lang: zh ? "zh" : "en", ip: (request.headers.get("x-forwarded-for") || "").split(",")[0].trim(),
+  const text = `${guide ? "📥 <b>[HYLEX] free checklist download" : call ? "📞 <b>[HYLEX] hylexenergy.com call request" : v("type") === "Chat" ? "💬 <b>[HYLEX] hylexenergy.com chat question" : "🌐 <b>[HYLEX] hylexenergy.com inquiry"}${zh ? " (中文站)" : ""}</b>\n\n${lines.join("\n")}`.slice(0, 4000);
+  const rec = { kind: guide ? "guide" : "inquiry", site: "hylex", t: new Date().toISOString(), lang: zh ? "zh" : "en", ip: (request.headers.get("x-forwarded-for") || "").split(",")[0].trim(),
     cc: request.headers.get("x-vercel-ip-country") || "", city: decodeURIComponent(request.headers.get("x-vercel-ip-city") || ""), s: v("s").slice(0, 16), r: v("r").slice(0, 16),
     file: (form.get("file") && form.get("file").name) || "" };
   for (const [k] of FIELDS) if (v(k)) rec[k] = v(k);

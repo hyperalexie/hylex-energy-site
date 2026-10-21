@@ -291,6 +291,7 @@ def end_band(h2, p, primary=("Send an enquiry", "contact.html"),
 
 
 OG = f"{SITE}/og-card.png"
+PDF_GUIDE = "Hylex-RFQ-Go-No-Go-Checklist.pdf"   # the free checklist, gated behind the form on /checklist
 
 # breadcrumb trails: filename -> [(name, path)], last entry is the page itself
 TRAILS = {
@@ -304,6 +305,7 @@ TRAILS = {
     "hub-vietnam.html": [("Home", "/"), ("Global network", "/network"), ("Vietnam hub", "/hub-vietnam")],
     "hub-mexico.html": [("Home", "/"), ("Global network", "/network"), ("Mexico hub", "/hub-mexico")],
     "industrial-ai.html": [("Home", "/"), ("Industrial AI", "/industrial-ai")],
+    "checklist.html": [("Home", "/"), ("Industrial AI", "/industrial-ai"), ("RFQ checklist", "/checklist")],
     "about.html": [("Home", "/"), ("About", "/about")],
     "contact.html": [("Home", "/"), ("Contact", "/contact")],
     "faq.html": [("Home", "/"), ("FAQ", "/faq")],
@@ -356,6 +358,8 @@ SEO = {
   "Houston headquarters with fabrication and engineering hubs in China, Vietnam and Mexico: capacity, yards, load out and trade position for EPC and owner work."),
  "digital.html": ("Project Controls and Expediting for Fabrication | Hylex",
   "Weld inch tracking, progress by piece and by weight from the shop records, NDE against the ITP, material traceability and a digital manufacturing record book."),
+ "checklist.html": ("Free RFQ Go / No-Go Checklist for Fabricators | Hylex",
+  "Nine questions to answer before anyone spends an hour estimating: scope, certificates, weld procedures, incoterms, terms and the date. Free one page PDF."),
  "industrial-ai.html": ("Industrial AI for Fabrication and Procurement | Hylex",
   "Estimating and take off, sales pipeline, shop floor tracking and a private AI agent on your own server, set up for fabricators, suppliers and distributors."),
  "about.html": ("About Hylex Energy Consulting | Houston, Texas",
@@ -890,11 +894,57 @@ def industrial_ai():
 <div><b>04 · Then the rest</b><p>Shop floor, reporting and the agent added once the first desk is relied on.</p></div>
 </div></div></section>
 
+<section class="s" id="checklist"><div class="wrap"><div class="eb">Free download</div><h2>The RFQ go / no-go checklist</h2>
+<p class="aip" style="max-width:720px;margin:0 0 22px">Nine questions to answer before anyone spends an hour estimating. One page, no newsletter signup.</p>
+<a class="btn p" href="checklist.html">Get the checklist</a></div></section>
+
 {end_band("Send us one bid package", "We return the take off and a clarification list, so you can judge the work. No system access needed to start.",
           ("Send a package", "contact.html"), ("Ask about a setup", f"mailto:{EMAIL}?subject=Industrial%20AI%20setup"))}"""
     return page("industrial-ai.html", "Industrial AI | Hylex Energy Consulting",
                 "Estimating and take off, sales pipeline, shop floor tracking and a private AI agent on your own server, set up for fabricators, suppliers and distributors.",
                 body, "industrial-ai.html", [service_ld("Industrial AI systems", "Estimating and take off, sales pipeline, shop floor tracking and a private AI agent, set up for fabricators, suppliers and distributors.", "/industrial-ai")])
+
+
+def checklist():
+    rows = """<div><b>01 · Can we talk to them at all?</b><p>Client or end owner on a do-not-contact list, or already held by a partner or distributor.</p></div><div><b>02 · Is it our size?</b><p>Inside the job size you win and make money on. Far smaller and overhead eats it, far larger and capacity and bonding bite.</p></div><div><b>03 · Do we make every product in scope?</b><p>Anything you never do needs a named partner before you bid, or it is a decline.</p></div><div><b>04 · Do we hold every certificate they demand?</b><p>Demanded and not held is a block unless the client accepts an alternative in writing. A capability is not a certificate.</p></div><div><b>05 · Do we have the weld procedures?</b><p>Duplex, chrome moly and nickel alloys need qualified procedures. Without them, count the weeks and the cost.</p></div><div><b>06 · Can we accept the incoterm and the date?</b><p>A delivered term carrying freight risk you have not priced, or a date no real lead time supports.</p></div><div><b>07 · Can we live with the terms?</b><p>Uncapped delay damages, a cap over 10 percent, uncapped liability, warranty over 24 months, payment after site arrival.</p></div><div><b>08 · What happened last time?</b><p>Past quotes, wins and losses with this client. With no record, say so rather than guess a win rate.</p></div><div><b>09 · Is there time?</b><p>Working days to the due date against the effort the pack actually needs.</p></div>"""
+    form = r"""<form id="gf" class="inq" novalidate>
+<input type="text" name="website" tabindex="-1" autocomplete="off" style="position:absolute;left:-9999px">
+<div class="fg"><label>Name*<input name="name" required></label><label>Work email*<input type="email" name="email" required></label>
+<label>Company<input name="company"></label><label>What you fabricate<input name="scope" placeholder="Spools, structural, vessels, modules"></label></div>
+<input type="hidden" name="type" value="Guide"><input type="hidden" name="lang" value="en">
+<button class="btn p" type="submit">Send me the checklist</button>
+<p id="gm" class="inqmsg" aria-live="polite"></p>
+<p id="gd" class="inqmsg" hidden><a class="btn p" href="/Hylex-RFQ-Go-No-Go-Checklist.pdf" download>Download the PDF</a></p></form>
+<style>.inq .fg{display:grid;grid-template-columns:1fr;gap:14px;max-width:820px;margin-bottom:18px}@media(min-width:700px){.inq .fg{grid-template-columns:1fr 1fr}}
+.inq label{display:flex;flex-direction:column;font-size:14px;font-weight:600;color:var(--mute);gap:6px;min-width:0}
+.inq input{width:100%;box-sizing:border-box;min-width:0;font:inherit;font-size:16px;border:1px solid #cfd3d6;border-radius:4px;padding:11px 12px;color:var(--ink)}
+.inqmsg{margin-top:12px;font-weight:600}</style>
+<script>(function(){var f=document.getElementById('gf'),m=document.getElementById('gm'),d=document.getElementById('gd');
+f.addEventListener('submit',async function(e){e.preventDefault();
+if(!f.name.value.trim()||!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(f.email.value)){m.textContent='Please give your name and a valid work email.';return}
+m.textContent='Sending...';try{var r=await fetch('/api/inquiry',{method:'POST',body:new FormData(f)});var j=await r.json();
+if(j.ok){m.textContent='Here it is. The download is below, and a copy of your details is with us.';d.hidden=false;f.querySelector('button').style.display='none'}
+else m.textContent=j.error||'Could not send. Please email amac@hylexenergy.com for the checklist.'}
+catch(x){m.textContent='Could not send. Please email amac@hylexenergy.com for the checklist.'}})})();</script>"""
+
+    body = f"""{banner(['<a href="index.html">Home</a>', '<a href="industrial-ai.html">Industrial AI</a>', 'RFQ checklist'],
+        "The RFQ go / no-go checklist",
+        "Nine questions to answer before anyone spends an hour estimating. Most shops lose more money pricing jobs they were never going to win than on jobs they priced wrong.", "Free download")}
+
+<section class="s" id="get"><div class="wrap"><div class="eb">Get the PDF</div><h2>Where should it go?</h2>
+<p class="aip" style="max-width:700px;margin:0 0 26px">Name and a work email, and the download appears on this page. No newsletter signup, and we will not pass your address on.</p>
+{form}</div></section>
+
+<section class="s" style="background:var(--soft)"><div class="wrap"><div class="eb">What is in it</div><h2>Nine questions, scored before the estimate starts</h2>
+<p class="aip" style="max-width:760px;margin:0 0 26px">Score each one pass, warn, block or unknown, and write down the evidence: the page, the clause, the email. The one page PDF carries the questions, the scoring and the four verdicts.</p>
+<div class="nlist">{rows}</div></div></section>
+
+{end_band("Want this run on every RFQ that lands?",
+          "The same nine checks run automatically on an inbound package, with intake, quote checking, call prep and follow up beside them.",
+          ("See the systems", "industrial-ai.html"), ("Ask about a setup", f"mailto:{EMAIL}?subject=RFQ%20checklist"))}"""
+    return page("checklist.html", "RFQ go / no-go checklist | Hylex Energy Consulting",
+                "Nine questions to answer before anyone spends an hour estimating, as a free one page PDF for fabricators.",
+                body, "industrial-ai.html")
 
 
 def about():
@@ -1019,7 +1069,8 @@ def notfound():
 # ---------------------------------------------------------------- run
 def main():
     urls = [home(), services(), engineering(), procurement(), capability(), network(),
-            hub("china"), hub("vietnam"), hub("mexico"), digital(), industrial_ai(), about(), faq_page(), contact()]
+            hub("china"), hub("vietnam"), hub("mexico"), digital(), industrial_ai(), checklist(),
+            about(), faq_page(), contact()]
     urls += insights()
     notfound()
 
@@ -1034,6 +1085,7 @@ def main():
 
     names = sorted({u.rsplit("/", 1)[-1] for u in urls if u.rsplit("/", 1)[-1]})
     keep = names + ["index", "404", "hylex-logo", "favicon", "img-", "og-card", "robots", "sitemap",
+                    re.escape(PDF_GUIDE),
                     "llms", "_vercel", "api/", r"[0-9a-f]{32}\.txt"]
     csp = ("default-src 'self'; img-src 'self' data:" + (" https://*.google-analytics.com https://*.googletagmanager.com" if GA_ID else "") + "; "
            "style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; "
