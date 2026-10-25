@@ -299,6 +299,8 @@ footer b{display:block;color:#fff;font-size:14px;font-weight:600;margin-bottom:1
 footer a{display:block;padding:5px 0;color:rgba(255,255,255,.6);transition:color .3s}
 footer a:hover{color:var(--green)}
 footer span{display:block;padding:5px 0}
+.psrc{min-height:34px}
+@media(min-width:768px){footer .fb{padding-right:80px}}
 footer .fb{margin-top:46px;padding-top:20px;border-top:1px solid var(--line-dk);display:flex;
   flex-wrap:wrap;gap:8px 20px;justify-content:space-between;font-size:13.5px;color:rgba(255,255,255,.45)}
 

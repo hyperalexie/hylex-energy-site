@@ -270,6 +270,18 @@ def header(active):
             '</div></div></header>')
 
 
+# Google Preferred Sources (Alex 2026-10-25). publisher.js renders the button into the empty div;
+# the noscript link is Google's documented fallback for anything that cannot run the script.
+PSRC_JS = '<script async src="https://news.google.com/swg/js/v1/publisher.js"></script>'
+
+
+def psrc(dark=False):
+    return ('<div class="psrc" google-add-preferred-source-btn data-lang="en"'
+            + (' data-theme="dark"' if dark else '')
+            + '></div><noscript><a href="https://www.google.com/preferences/source?q=hylexenergy.com">'
+              'Add as Preferred Source</a></noscript>')
+
+
 FOOTER = f"""<footer><div class="wrap"><div class="tblock">
 <div><i>Program owner</i><b>Hylex Energy Consulting</b></div>
 <div><i>Head office</i><b>Energy Corridor, Houston, Texas</b></div>
@@ -280,7 +292,7 @@ FOOTER = f"""<footer><div class="wrap"><div class="tblock">
 <div><b>Capability</b><a href="capability.html">Fabrication scope</a><a href="capability.html#qa">Quality and inspection</a><a href="capability.html#sectors">Sectors</a><a href="faq.html">FAQ</a></div>
 <div><b>Global network</b><a href="hub-china.html">China hub</a><a href="hub-vietnam.html">Vietnam hub</a><a href="hub-mexico.html">Mexico hub</a><a href="network.html#houston">Houston</a><a href="industrial-ai.html">Industrial AI</a></div>
 <div><b>Contact</b><a href="mailto:{EMAIL}">{EMAIL}</a><a href="tel:+16099170633">{TEL_US}</a><a href="tel:+8618322780729">{TEL_CN}</a><span>Energy Corridor, Houston TX</span><span>Tianjin, China</span></div>
-</div><div class="fb"><span>© 2026 Hylex Energy Consulting</span><span>Driving projects from concept to commissioning</span></div></div></footer>"""
+</div><div class="fb">{psrc(dark=True)}<span>© 2026 Hylex Energy Consulting</span><span>Driving projects from concept to commissioning</span></div></div></footer>"""
 
 
 def end_band(h2, p, primary=("Send an enquiry", "contact.html"),
@@ -401,7 +413,7 @@ def page(fn, title, desc, body, active, ld=None):
 <meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="{OG}">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600;700&family=Barlow+Semi+Condensed:wght@600;700&display=swap" rel="stylesheet">
-<style>{BASE_CSS}{EXTRA_CSS}</style>{ga_tag()}</head>
+<style>{BASE_CSS}{EXTRA_CSS}</style>{ga_tag()}{PSRC_JS}</head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
 {ldj}
@@ -1038,7 +1050,7 @@ def insights():
         f'<h3>{e(p["title"])}</h3><p>{e(p["summary"])}</p><span>Read ›</span></a>' for p in posts)
     body = (banner(['<a href="index.html">Home</a>', 'Insights'], "Notes from the desk",
                    "Sourcing fabricated equipment from Asia, landed price, reading a bid package, and what the project control systems actually do.", "Insights")
-            + css + f'<section class="s"><div class="wrap"><div class="ig">{cards}</div></div></section>'
+            + css + f'<section class="s"><div class="wrap">{psrc()}<div class="ig" style="margin-top:22px">{cards}</div></div></section>'
             + end_band("Have a scope to place?", "Send the drawings and specification. We reply within one working day."))
     urls = [page("insights.html", "Insights | Hylex Energy Consulting",
                  "Notes on sourcing fabricated equipment from Asia, landed pricing, bid packages and project control systems.",
@@ -1087,11 +1099,12 @@ def main():
     keep = names + ["index", "404", "hylex-logo", "favicon", "img-", "og-card", "robots", "sitemap",
                     re.escape(PDF_GUIDE),
                     "llms", "_vercel", "api/", r"[0-9a-f]{32}\.txt"]
-    csp = ("default-src 'self'; img-src 'self' data:" + (" https://*.google-analytics.com https://*.googletagmanager.com" if GA_ID else "") + "; "
+    csp = ("default-src 'self'; img-src 'self' data: https://www.gstatic.com" + (" https://*.google-analytics.com https://*.googletagmanager.com" if GA_ID else "") + "; "
            "style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; "
            "font-src 'self' https://fonts.gstatic.com; "
-           "script-src 'self' 'unsafe-inline'" + (" https://www.googletagmanager.com" if GA_ID else "") + "; "
-           "connect-src 'self' https://*.vercel-insights.com" + (" https://*.google-analytics.com https://*.analytics.google.com https://*.googletagmanager.com" if GA_ID else "") + "; "
+           "script-src 'self' 'unsafe-inline' https://news.google.com https://www.gstatic.com" + (" https://www.googletagmanager.com" if GA_ID else "") + "; "
+           "frame-src https://news.google.com; "
+           "connect-src 'self' https://news.google.com https://play.google.com https://*.vercel-insights.com" + (" https://*.google-analytics.com https://*.analytics.google.com https://*.googletagmanager.com" if GA_ID else "") + "; "
            "frame-ancestors 'self'; base-uri 'self'; form-action 'self'")
     cfg = {
         "cleanUrls": True,
