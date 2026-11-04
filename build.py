@@ -233,7 +233,7 @@ NAV = [
     ]),
     ("Capability", "capability.html", [
         ("Fabrication scope", "capability.html"),
-        ("Quality and inspection", "capability.html#qa"),
+        ("Quality and verification", "quality.html"),
         ("Sectors", "capability.html#sectors"),
     ]),
     ("Global network", "network.html", [
@@ -289,7 +289,7 @@ FOOTER = f"""<footer><div class="wrap"><div class="tblock">
 <div><i>Fabrication hubs</i><b>China · Vietnam · Mexico</b></div>
 </div><div class="fg">
 <div><b>What we do</b><a href="services.html">Fabrication programs</a><a href="engineering.html">Engineering</a><a href="procurement.html">Procurement</a><a href="digital.html">Project controls</a></div>
-<div><b>Capability</b><a href="capability.html">Fabrication scope</a><a href="capability.html#qa">Quality and inspection</a><a href="capability.html#sectors">Sectors</a><a href="faq.html">FAQ</a></div>
+<div><b>Capability</b><a href="capability.html">Fabrication scope</a><a href="quality.html">Quality and verification</a><a href="capability.html#sectors">Sectors</a><a href="faq.html">FAQ</a></div>
 <div><b>Global network</b><a href="hub-china.html">China hub</a><a href="hub-vietnam.html">Vietnam hub</a><a href="hub-mexico.html">Mexico hub</a><a href="network.html#houston">Houston</a><a href="industrial-ai.html">Industrial AI</a></div>
 <div><b>Contact</b><a href="mailto:{EMAIL}">{EMAIL}</a><a href="tel:+12817890699">{TEL_US}</a><a href="tel:+8618322780729">{TEL_CN}</a><span>Energy Corridor, Houston TX</span><span>Tianjin, China</span></div>
 </div><div class="fb">{psrc(dark=True)}<span>© 2026 Hylex Energy Consulting</span><span>Driving projects from concept to commissioning</span></div></div></footer>"""
@@ -321,6 +321,7 @@ TRAILS = {
     "about.html": [("Home", "/"), ("About", "/about")],
     "contact.html": [("Home", "/"), ("Contact", "/contact")],
     "faq.html": [("Home", "/"), ("FAQ", "/faq")],
+    "quality.html": [("Home", "/"), ("Capability", "/capability"), ("Quality and verification", "/quality")],
     "insights.html": [("Home", "/"), ("Insights", "/insights")],
 }
 
@@ -727,7 +728,7 @@ def capability():
 <div><div class="eb">Quality</div><h2>How is quality controlled across the hubs?</h2>
 <p>Comprehensive inspection and test plans, non destructive examination covering VT, MT, PT, RT, UT and PMI, factory acceptance testing and complete documentation packages.</p>
 <p>Progress is reported as real time weld inch tracking and fabrication dashboards, and the manufacturing record book is delivered digitally.</p>
-<p><a class="btn" href="digital.html">How progress is reported</a></p>
+<p><a class="btn p" href="quality.html">How quality is verified</a> <a class="btn" href="digital.html">How progress is reported</a></p>
 {CODES}</div>
 <div><img src="img-welder.jpg" alt="Welder working on a pipe spool" loading="lazy"></div>
 </div></div></section>
@@ -1107,6 +1108,73 @@ def faq_page():
                 body, "faq.html", ld)
 
 
+QUALITY_Q = [
+ ("How do I verify an ASME U stamp on an overseas fabricator?",
+  "Ask for the certificate itself rather than a logo on a brochure. An ASME certificate names the holder, the stamp designator, the scope it covers and an expiry date, and ASME publishes a public list of certificate holders to check the name against. Confirm the item you are buying sits inside that scope and that the certificate is current on the date of fabrication. Hylex does this during shop qualification, before any award."),
+ ("How do I audit a fabrication shop I have never visited?",
+  "You send someone. Hylex audits the workshop against your specification before award, covering certification scope, welding procedure and welder qualification records, calibration, NDE capability, the material control system and current yard loading. The audit result is what decides whether the scope goes there, and a third party agency can audit alongside at your option."),
+ ("What goes wrong when you buy fabrication direct from an overseas shop?",
+  "The problems usually sit in the paperwork rather than the welding: a certificate scope that does not cover the item, an inspection and test plan agreed too late to carry hold points, material certificates that cannot be tied back to the heat number, and a record book assembled after shipment from whatever survived. Each one is cheap to prevent before award and expensive to argue about after delivery."),
+ ("Who is accountable if an inspection is missed?",
+  "Hylex is. The inspection and test plan is Hylex's to run, hold points are attended by Hylex or by the third party agency appointed alongside, and the record book delivered at handover is the evidence. A shop reporting on its own work is not a control."),
+]
+
+QUALITY_STAGES = [
+ ("Before award", [
+  ("Shop qualification",
+   "The workshop is qualified against your specification, not against a general capability statement. Hylex audits certification scope, equipment, manpower and current yard loading against the package, and the audit result decides where the scope is placed."),
+  ("Welding procedures",
+   "The shop WPS and PQR are reviewed and accepted by Hylex subject matter experts rather than taken on the shop's word. The qualification records stay where the code puts them, with the manufacturer, and Hylex holds the review."),
+  ("The inspection and test plan",
+   "An ITP with hold points and witness points is agreed before the first cut, so the points at which work stops for inspection are settled in the contract rather than negotiated once the steel is cut."),
+ ]),
+ ("During fabrication", [
+  ("Non destructive examination",
+   "VT, MT, PT, RT, UT and PMI, carried out against the agreed ITP. Results are reported against the plan rather than summarised, so an examination that did not happen is visible rather than absorbed."),
+  ("Witness and third party",
+   "Hylex attends hold points and witnesses factory acceptance testing on your behalf. A third party inspection agency can be appointed alongside at your option, and Houston coordinates third party audits and regulatory liaison."),
+  ("Material traceability",
+   "Material certificates are chased back to the heat number as the work proceeds. The workshops carry digital traceability on every spool, so each piece ties to its material rather than to a packing list."),
+  ("Progress that can be checked",
+   "Progress comes by piece and by kilogram from the shop's own workbooks. Weld inch tracking, NDE results against the ITP and material status report in one picture across every hub."),
+ ]),
+ ("At handover", [
+  ("The manufacturing record book",
+   "Delivered digitally and complete: material certificates, welding procedure and welder qualification records, the signed ITP with its NDE reports, hydrotest and FAT records, dimensional and coating records, and as built drawings."),
+  ("As built data",
+   "As built documentation and maintenance data are handed over with the record book, so the package is owned and maintainable from day one rather than reconstructed later."),
+ ]),
+]
+
+
+def quality():
+    stages = ""
+    for i, (stage, items) in enumerate(QUALITY_STAGES):
+        rows = "".join(f"<div><b>{e(t)}</b><p>{e(d)}</p></div>" for t, d in items)
+        top = "" if i == 0 else ' style="margin-top:38px"'
+        stages += f'<div class="eb"{top}>{e(stage)}</div><div class="nlist">{rows}</div>'
+    qs = "".join(f"<div><h3>{e(q)}</h3><p>{e(a)}</p></div>" for q, a in QUALITY_Q)
+    body = f"""{banner(['<a href="index.html">Home</a>', '<a href="capability.html">Capability</a>', 'Quality and verification'],
+        "How do you verify fabrication you cannot stand next to?",
+        "Shop qualification before award, an inspection and test plan with hold points, NDE and FAT witnessed on your behalf, material certificates chased back to the heat number, and a complete digital record book at handover.",
+        "Quality and verification")}
+
+<section class="s"><div class="wrap">{stages}
+{CODES}</div></section>
+
+<section class="s" style="background:var(--soft)"><div class="wrap"><div class="eb">Questions</div>
+<h2>What buyers ask before they place work overseas</h2>
+<div class="faq" style="margin-top:18px">{qs}</div></div></section>
+
+{end_band("Send the specification and the quality requirement",
+          "Hylex comes back with the qualification route, the inspection and test plan and who witnesses what.")}"""
+    ld = [{"@context": "https://schema.org", "@type": "FAQPage",
+           "mainEntity": [{"@type": "Question", "name": q,
+                           "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in QUALITY_Q]}]
+    return page("quality.html", "Quality and Verification on Overseas Fabrication | Hylex",
+                "How Hylex qualifies an overseas workshop before award, runs the ITP and NDE through fabrication, witnesses FAT on your behalf and delivers a complete digital record book.",
+                body, "quality.html", ld)
+
 def insights():
     posts = sorted(json.load(open("posts.json")), key=lambda p: p["date"], reverse=True)
     css = ('<style>.ig{display:grid;gap:18px}@media(min-width:800px){.ig{grid-template-columns:1fr 1fr}}'
@@ -1181,7 +1249,7 @@ def lastmod(url):
 def main():
     urls = [home(), services(), engineering(), procurement(), capability(), network(),
             hub("china"), hub("vietnam"), hub("mexico"), digital(), industrial_ai(), checklist(),
-            about(), faq_page(), contact()]
+            quality(), about(), faq_page(), contact()]
     urls += insights()
     notfound()
 
