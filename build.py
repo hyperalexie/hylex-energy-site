@@ -1035,41 +1035,75 @@ def contact():
 
 
 FAQ = [
-    ("What does Hylex do?",
-     "We manage fabrication execution end to end for EPC companies and asset owners: engineering, global procurement, fabrication, QA and NDE oversight, documentation and logistics. Houston holds the client interface and the fabrication hubs in China, Vietnam and Mexico carry the capacity."),
-    ("Which codes and standards do you build to?",
-     "ASME, API, PED, EN and ISO, with coating to ISO 12944 and NORSOK M-501. Pressure equipment is fabricated and tested to ASME, PED and API, and the shop is qualified against your specification before award."),
-    ("How is quality controlled?",
-     "An inspection and test plan with hold points is agreed up front. Non destructive examination covers VT, MT, PT, RT, UT and PMI, factory acceptance testing is witnessed, third party inspection is available at your option, and a complete digital manufacturing record book is delivered at handover."),
-    ("What can the network fabricate?",
-     "Pipe spooling at over 250,000 dia-inches a month, structural steel and platework at over 50,000 tons a year, pressure vessels and columns to 8 m diameter and 150 mm wall thickness with single unit weights over 300 tons, and pre assembled modules of 1,000 to 3,000 tons and 32 m long. Those are nameplate capacities declared by the partner workshops and checked on audit. They are capacity available to your program, not Hylex output, and Hylex does not own the yards."),
-    ("Where do you ship from?",
-     "China and Vietnam by sea, including a 312 m private jetty with 10,000 DWT load out and 20 t/m² quay bearing at the Vietnam yard. Mexico serves North American projects by road and rail from Monterrey, an hour and a half from the Texas border."),
-    ("How do you deal with tariffs and trade risk?",
-     "By sourcing across three regions rather than one. Vietnam carries favourable trade status with North America, Europe and Australia, Mexico sits inside USMCA, and China gives volume and lead time. A trade decision in one region does not reprice the whole package."),
-    ("How do I know what progress is real?",
-     "Progress is reported by piece and by kilogram from the shop's own workbooks, not as a percentage someone types into a status email. Weld inch tracking, NDE results against the ITP and material traceability are reported in one picture across every hub."),
-    ("What do you need in order to quote?",
-     "Drawings, datasheets, line lists or an equipment schedule, the specification, and the delivery location and date. If part of that is missing we will tell you what is needed rather than price around it."),
-    ("How quickly do you reply?",
-     "Within one working day, even when the answer is that we need longer to price it properly."),
+ ("What Hylex does", [
+  ("What does Hylex do?",
+   "Hylex Energy Consulting manages fabrication execution end to end for EPC companies and asset owners: engineering, global procurement, fabrication, QA and NDE oversight, documentation and logistics. Houston holds the client interface and the fabrication hubs in China, Vietnam and Mexico carry the capacity."),
+  ("Who manages fabrication for an EPC that has no shop of its own?",
+   "A fabrication program manager does. Hylex is engaged by EPCs and owners who have no yard and no procurement or inspection staff to run one. Hylex qualifies the workshops, places and expedites the work, runs the inspection regime and delivers the record book at handover."),
+  ("What is a fabrication program manager, and how is that different from a trading company?",
+   "A trading company sells a price and steps back. A fabrication program manager owns the execution. Hylex qualifies and audits the workshop, reviews and accepts the shop WPS and PQR, sets the inspection and test plan with hold points, tracks weld inches and NDE against it, and stays answerable for cost, schedule and quality."),
+  ("Can one company handle engineering, procurement and fabrication for a single package?",
+   "Yes. Hylex covers front end studies, 3D modelling and detailed design, global sourcing and vendor qualification, fabrication in China, Vietnam or Mexico, and project controls through to as built data. One owner from concept to commissioning, rather than three contracts that each stop at the next interface."),
+  ("Who inspects an overseas fabricator on my behalf?",
+   "Hylex does, through its own QA specialists and NDE coordination out of Houston, with third party inspection available at your option. The shop is qualified against your specification before award, and the inspection and test plan with its hold points is agreed before the first cut."),
+ ]),
+ ("Quality and verification", [
+  ("Which codes and standards do you build to?",
+   "Hylex works to ASME, API, PED, EN and ISO, with coating to ISO 12944 and NORSOK M-501. Pressure equipment is fabricated and tested to ASME, PED and API, and the shop is qualified against your specification before award."),
+  ("How is quality controlled in a workshop you do not own?",
+   "An inspection and test plan with hold points is agreed up front. Non destructive examination covers VT, MT, PT, RT, UT and PMI, factory acceptance testing is witnessed, third party inspection is available at your option, and Hylex delivers a complete digital manufacturing record book at handover."),
+  ("What quality documents should an overseas fabricator provide?",
+   "Material certificates traceable to the heat number, the approved WPS and PQR with welder qualification records, the signed inspection and test plan, NDE reports against it, hydrotest and FAT records, dimensional reports, coating records and as built drawings. Hylex collects these as the work proceeds rather than chasing them after shipment."),
+  ("Who witnesses factory acceptance testing if I cannot travel?",
+   "Hylex witnesses FAT at the workshop on your behalf, and a third party inspection agency can be appointed alongside at your option. Results are reported against the agreed inspection and test plan rather than as a line in a status email."),
+  ("How do I check material traceability on imported pipe spools?",
+   "Traceability runs from the mill certificate through the heat number to the spool. Hylex chases material certificates back to the heat number as part of the program, and the workshops carry digital traceability on every spool, so the record book ties each piece to its material."),
+  ("How do I know what progress is real?",
+   "Progress reaches Hylex by piece and by kilogram from the shop own workbooks, not as a percentage someone types into a status email. Weld inch tracking, NDE results against the ITP and material traceability are reported in one picture across every hub."),
+ ]),
+ ("Capacity, routing and trade", [
+  ("What can the network fabricate?",
+   "The Hylex network covers pipe spooling at over 250,000 dia-inches a month, structural steel and platework at over 50,000 tons a year, pressure vessels and columns to 8 m diameter and 150 mm wall thickness with single unit weights over 300 tons, and pre assembled modules of 1,000 to 3,000 tons and 32 m long. Those are nameplate capacities declared by the partner workshops and checked on audit. They are capacity available to your program, not Hylex output, and Hylex does not own the yards."),
+  ("Where does the work ship from?",
+   "Hylex ships from China and Vietnam by sea, including a 312 m private jetty with 10,000 DWT load out and 20 t/m² quay bearing at the Vietnam yard. Mexico serves North American projects by road and rail from Monterrey, an hour and a half from the Texas border."),
+  ("Should fabrication go to China, Vietnam or Mexico?",
+   "It depends on the package rather than on a standing preference. China gives volume, heavy yard capacity and short lead times. Vietnam carries favourable trade status with North America, Europe and Australia and has the jetty for modules. Mexico sits inside USMCA and is nearest for North American spools. Hylex returns the routing with the offer."),
+  ("How do you deal with tariffs and trade risk?",
+   "By sourcing across three regions rather than one. Vietnam carries favourable trade status with North America, Europe and Australia, Mexico sits inside USMCA, and China gives volume and lead time. A trade decision in one region does not reprice a whole Hylex package."),
+  ("Does USMCA cover fabricated steel from Mexico?",
+   "Treatment turns on rules of origin and on the tariff classification of the finished item, not on the fabrication address alone, so it is confirmed per package rather than assumed. Hylex fabricates in Monterrey for North American projects and sets out the origin and classification basis with the offer so your customs broker can confirm the duty position."),
+ ]),
+ ("Enquiries and quoting", [
+  ("What information does a fabricator need in order to quote?",
+   "Drawings, datasheets, line lists or an equipment schedule, the specification, and the delivery location and date. If part of that is missing Hylex will say what is needed rather than price around it."),
+  ("How do I compare quotes from shops in different countries?",
+   "Not on the ex works number alone. A comparable figure needs the scope boundary, the inspection and test plan, material origin, export packing, freight, duty and the delivery date in the same place for every option. Hylex returns sourcing options by region with the cost and the lead time against each, on one basis."),
+  ("What lead time should I expect on a large fabrication package?",
+   "It depends on yard loading at the time of award rather than on a published figure, which is why Hylex returns capacity, routing and lead time together with the offer instead of quoting a standard duration. Send the drawings and the required on site date and the achievable date comes back against them."),
+  ("How quickly does Hylex reply?",
+   "Within one working day, even when the answer is that Hylex needs longer to price it properly."),
+ ]),
 ]
 
 
 def faq_page():
-    rows = "".join(f'<div><b>{e(q)}</b><p>{e(a)}</p></div>' for q, a in FAQ)
+    groups = ""
+    for g, items in FAQ:
+        rows = "".join(f'<div><h3>{e(q)}</h3><p>{e(a)}</p></div>' for q, a in items)
+        groups += f'<h2 class="faqh">{e(g)}</h2><div class="faq">{rows}</div>'
     body = f"""{banner(['<a href="index.html">Home</a>', 'FAQ'], "Questions buyers ask first",
-        "What we do, which codes we build to, how quality is controlled, where the work ships from and what we need in order to quote.", "FAQ")}
+        "What a fabrication program manager does, how quality is controlled in a shop you do not own, what documents an overseas fabricator owes you, how the hubs are chosen and what Hylex needs in order to quote.", "FAQ")}
 
-<section class="s"><div class="wrap"><div class="nlist">{rows}</div>
+<section class="s"><div class="wrap">{groups}
 {CODES}</div></section>
 
 {end_band("Still have a question?", "Send it with the drawings and we will answer both inside one working day.")}"""
     ld = [{"@context": "https://schema.org", "@type": "FAQPage",
            "mainEntity": [{"@type": "Question", "name": q,
-                           "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in FAQ]}]
-    return page("faq.html", "FAQ | Hylex Energy Consulting",
-                "Codes and standards, quality control and ITP, fabrication capacity, shipping and load out, tariff and trade risk, and what Hylex needs in order to quote.",
+                           "acceptedAnswer": {"@type": "Answer", "text": a}}
+                          for _g, items in FAQ for q, a in items]}]
+    return page("faq.html", "FAQ for EPCs and Owners | Hylex Energy Consulting",
+                "Answers on fabrication program management, overseas quality control and FAT witness, the documents a fabricator owes you, China Vietnam and Mexico routing, tariffs and what Hylex needs in order to quote.",
                 body, "faq.html", ld)
 
 
