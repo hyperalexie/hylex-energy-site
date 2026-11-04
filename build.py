@@ -541,7 +541,7 @@ def home():
 <div class="lk"><a href="digital.html">Project controls</a></div></div>
 </div></div></section>
 
-<section class="s dark-s"><div class="wrap"><div class="eb">Scale</div><h2>What the network can take on</h2>
+<section class="s dark-s"><div class="wrap"><div class="eb">Scale</div><h2>What can the fabrication network take on?</h2>
 <p class="lead">Capacity held across the hubs, available to one program without you qualifying a single workshop.</p>
 {kpis([("250,000+", "Dia-inches of pipe spooling per month across the workshops"),
        ("50,000+", "Tons a year of structural steel and platework"),
@@ -606,7 +606,7 @@ def services():
     body = f"""{banner(['<a href="index.html">Home</a>', 'What we do'], "Full fabrication management",
         "Hylex takes complete ownership of the fabrication execution process from day one, so your procurement and project teams can stay on strategy while we carry the technical, commercial and operational load.", "What we do")}
 
-<section class="s"><div class="wrap"><div class="eb">The four parts</div><h2>What we take on</h2>
+<section class="s"><div class="wrap"><div class="eb">The four parts</div><h2>What does a fabrication program manager take on?</h2>
 <div class="nlist">
 <div><b>Fabrication program management</b><ul><li>End to end oversight from shop readiness and sourcing to QA, NDE, FAT and logistics</li><li>Every interface managed between your engineering team, the fabricators, the inspectors and the freight forwarders</li></ul></div>
 <div><b>Procurement and vendor ownership</b><ul><li>Single point of accountability for supplier selection, qualification, contracting and expediting</li><li>Your procurement team does not have to run the RFPs or the audits</li></ul></div>
@@ -621,7 +621,7 @@ def services():
 <div><img src="img-shopfloor.jpg" alt="Fabrication workshop floor with assemblies in progress" loading="lazy"></div>
 </div></div></section>
 
-<section class="s"><div class="wrap"><div class="eb">Why it matters</div><h2>What changes for your team</h2>
+<section class="s"><div class="wrap"><div class="eb">Why it matters</div><h2>What changes for your team when fabrication is managed for you?</h2>
 <div class="tags">
 <div>Zero internal burden<span>No procurement, inspection or fabrication specialists on staff.</span></div>
 <div>Single point accountability<span>One team owns cost, schedule, quality and compliance.</span></div>
@@ -642,7 +642,7 @@ def engineering():
         "Engineering that bridges design and the shop floor",
         "A full spectrum of engineering services that turn complex project requirements into buildable, optimised and cost effective solutions, from front end studies through detailed design to as built.", "Engineering")}
 
-<section class="s"><div class="wrap"><div class="eb">Core capabilities</div><h2>From FEED to as built</h2>
+<section class="s"><div class="wrap"><div class="eb">Core capabilities</div><h2>Which engineering does Hylex cover, from FEED to as built?</h2>
 <div class="nlist">
 <div><b>Front end design</b><ul><li>Feasibility studies, conceptual layouts and early cost modelling to de risk decisions before fabrication</li><li>Process flow diagrams, P&amp;IDs and basis of design aligned to your objectives</li></ul></div>
 <div><b>3D modelling</b><ul><li>Full plant modelling with clash detection and routing optimisation</li><li>PDMS, SmartPlant and E3D, with digital twin integration</li></ul></div>
@@ -681,7 +681,7 @@ def procurement():
        ("3 regions", "China, Vietnam and Mexico, so tariff and trade exposure is not single sourced")], "k3")}
 </div></section>
 
-<section class="s" style="background:var(--soft)"><div class="wrap"><div class="eb">What it covers</div><h2>End to end supply chain management</h2>
+<section class="s" style="background:var(--soft)"><div class="wrap"><div class="eb">What it covers</div><h2>What does global procurement for an energy project cover?</h2>
 <div class="nlist">
 <div><b>Full lifecycle sourcing</b><ul><li>Material requisition through delivery and documentation</li><li>Vendor qualification, auditing, commercial negotiation and compliance verification</li><li>Expediting, inspection coordination and logistics planning in one managed process</li></ul></div>
 <div><b>Regional specialisation</b><ul><li>China: cost effective high volume manufacturing and short lead times</li><li>Vietnam: tariff resilient sourcing with competitive labour and logistics</li><li>Mexico: nearshore supply for USMCA projects with less customs complexity</li></ul></div>
@@ -713,7 +713,7 @@ def capability():
        ("16,000+ m²", "Surface preparation and coating facilities")])}
 </div></section>
 
-<section class="s" style="background:var(--soft)"><div class="wrap"><div class="eb">Scope</div><h2>What the workshops build</h2>
+<section class="s" style="background:var(--soft)"><div class="wrap"><div class="eb">Scope</div><h2>What can the workshops fabricate?</h2>
 <div class="pcards">
 <figure><img src="img-piperacks.jpg" alt="Pipe spools racked after fabrication" loading="lazy"><figcaption><b>Pipe spooling and piping systems</b><ul><li>Over 250,000 dia-inches a month across multiple workshops</li><li>CNC cutting and beveling, automated welding, hydrotesting</li><li>Digital traceability on every spool</li></ul></figcaption></figure>
 <figure><img src="img-structural.jpg" alt="Structural steel frame fabricated and painted" loading="lazy"><figcaption><b>Structural steel and platework</b><ul><li>Over 50,000 tons a year of pipe racks, structures and platforms</li><li>Heavy frameworks and large assembly bays</li><li>Load out quays for mega module construction</li></ul></figcaption></figure>
@@ -724,7 +724,7 @@ def capability():
 </div></div></section>
 
 <section class="s" id="qa"><div class="wrap"><div class="split rev">
-<div><div class="eb">Quality</div><h2>Integrated QA, QC and digital project control</h2>
+<div><div class="eb">Quality</div><h2>How is quality controlled across the hubs?</h2>
 <p>Comprehensive inspection and test plans, non destructive examination covering VT, MT, PT, RT, UT and PMI, factory acceptance testing and complete documentation packages.</p>
 <p>Progress is reported as real time weld inch tracking and fabrication dashboards, and the manufacturing record book is delivered digitally.</p>
 <p><a class="btn" href="digital.html">How progress is reported</a></p>
@@ -732,7 +732,7 @@ def capability():
 <div><img src="img-welder.jpg" alt="Welder working on a pipe spool" loading="lazy"></div>
 </div></div></section>
 
-<section class="s" id="sectors" style="background:var(--soft)"><div class="wrap"><div class="eb">Sectors</div><h2>Where the work goes</h2>
+<section class="s" id="sectors" style="background:var(--soft)"><div class="wrap"><div class="eb">Sectors</div><h2>Which sectors does Hylex fabricate for?</h2>
 <div class="tags">
 <div>Chemical<span>Process plant, reactors and utilities.</span></div>
 <div>LNG terminals<span>Cryogenic piping, modules and storage support steel.</span></div>
@@ -806,7 +806,7 @@ def hub(key):
 
 <section class="s"><div class="wrap">{kpis(h["kpi"])}</div></section>
 
-<section class="s" style="background:var(--soft)"><div class="wrap"><div class="eb">Capabilities</div><h2>What the hub covers</h2>
+<section class="s" style="background:var(--soft)"><div class="wrap"><div class="eb">Capabilities</div><h2>What does the {h["name"]} hub fabricate?</h2>
 <div class="nlist">{blocks}</div>
 {CODES}</div></section>
 
@@ -838,14 +838,14 @@ def network():
 <div><img src="img-skid.jpg" alt="Completed process skid ready for despatch" loading="lazy"></div>
 </div></div></section>
 
-<section class="s" style="background:var(--soft)"><div class="wrap"><div class="eb">Fabrication hubs</div><h2>Three routes for one scope</h2>
+<section class="s" style="background:var(--soft)"><div class="wrap"><div class="eb">Fabrication hubs</div><h2>Should the scope go to China, Vietnam or Mexico?</h2>
 <div class="pcards p3">
 <figure><img src="img-hub-china.jpg" alt="China fabrication and engineering hub" loading="lazy"><figcaption><b>China</b><p>Full fabrication, heavy yard and mega module assembly. Over 200,000 dia-inches a month and modules to 3,000 tons.</p><p style="margin-top:10px"><a href="hub-china.html" style="color:var(--green-d);font-weight:600">China hub ›</a></p></figcaption></figure>
 <figure><img src="img-structural.jpg" alt="Heavy structural module fabricated and painted for load out" loading="lazy"><figcaption><b>Vietnam</b><p>Heavy structural work of the kind the Vietnam yard runs, on a 195,000 m² yard with a 312 m private jetty. Tariff resilient.</p><p style="margin-top:10px"><a href="hub-vietnam.html" style="color:var(--green-d);font-weight:600">Vietnam hub ›</a></p></figcaption></figure>
 <figure><img src="img-hub-mexico.jpg" alt="Mexico fabrication hub at Monterrey" loading="lazy"><figcaption><b>Mexico</b><p>Monterrey spooling and coating, 1.5 hours from the Texas border, inside USMCA. Nearshore for North America.</p><p style="margin-top:10px"><a href="hub-mexico.html" style="color:var(--green-d);font-weight:600">Mexico hub ›</a></p></figcaption></figure>
 </div></div></section>
 
-<section class="s"><div class="wrap"><div class="eb">Why three</div><h2>Routing is part of the engineering</h2>
+<section class="s"><div class="wrap"><div class="eb">Why three</div><h2>Why source across three regions instead of one?</h2>
 <div class="tags">
 <div>Tariff exposure<span>Multi region options, so one trade decision does not reprice the package.</span></div>
 <div>Schedule<span>Capacity found where the yard is free, not where the enquiry happened to land.</span></div>
@@ -863,7 +863,7 @@ def digital():
         "Progress you can see, not progress you are told about",
         "Fabrication reported by piece and by weight, out of the shop's own records, so a program running in three countries reads as one picture rather than four spreadsheets.", "Project controls")}
 
-<section class="s"><div class="wrap"><div class="eb">What you get</div><h2>What is reported, and where it comes from</h2>
+<section class="s"><div class="wrap"><div class="eb">What you get</div><h2>What is reported from the shop floor, and where does it come from?</h2>
 <table><tbody>
 <tr><td>Progress and weld inch tracking</td><td>Fit up, welding and final check recorded by piece and by kilogram, read from the shop's own workbooks rather than a percentage someone types in</td></tr>
 <tr><td>Take off and quantities</td><td>Every sheet of the package read, spools and components counted, weighed and typed against the piping class, with conflicts raised before anyone prices them</td></tr>
@@ -903,7 +903,7 @@ def industrial_ai():
     body = f"""{banner(['<a href="index.html">Home</a>', 'Industrial AI'], "The systems an industrial desk runs on",
         "A separate line of work. We build and run the estimating, sales and shop floor systems behind our own fabrication programs, and we set the same systems up for fabricators, suppliers and distributors on their own servers.", "Industrial AI")}
 
-<section class="s"><div class="wrap"><div class="eb">What we build</div><h2>Five things that take the manual work out of a desk</h2>
+<section class="s"><div class="wrap"><div class="eb">What we build</div><h2>What does an industrial AI consultant actually build?</h2>
 <table><tbody>
 <tr><td>RFQ intake</td><td>Inbound enquiries read, drawings sorted, scope summarised and filed to the job before anyone opens the mail</td></tr>
 <tr><td>Take off and estimating</td><td>Every sheet of a bid package read, spools and components counted and weighed, priced against your own past quotes and costs</td></tr>
@@ -923,7 +923,7 @@ def industrial_ai():
 <figcaption><b>Shop floor</b>Progress by piece and by kilogram, fit up through final check, read from the shop's own workbooks.</figcaption></figure>
 </div></div></section>
 
-<section class="s" id="agent"><div class="wrap"><div class="eb">AI agent</div><h2>Your own operations agent: server, model, messaging</h2>
+<section class="s" id="agent"><div class="wrap"><div class="eb">AI agent</div><h2>Can I run an AI agent on my own server instead of a cloud service?</h2>
 <p class="aip" style="max-width:760px">A private agent that lives on your server, reads your systems, and works with your team in the chat app they already use.</p>
 <div class="steps" style="margin-top:28px">
 <div><span>01</span><b>Private server</b><p>Your cloud account and your data. Read only links to the mailbox, file server, ERP or MES. Scheduled jobs, backups and a watchdog.</p></div>
