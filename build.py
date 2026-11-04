@@ -229,6 +229,7 @@ NAV = [
         ("Fabrication programs", "services.html"),
         ("Engineering", "engineering.html"),
         ("Procurement", "procurement.html"),
+        ("Landed cost", "landed-cost.html"),
         ("Project controls", "digital.html"),
     ]),
     ("Capability", "capability.html", [
@@ -288,7 +289,7 @@ FOOTER = f"""<footer><div class="wrap"><div class="tblock">
 <div><i>Scope</i><b>Engineering · Procurement · Fabrication · Controls</b></div>
 <div><i>Fabrication hubs</i><b>China · Vietnam · Mexico</b></div>
 </div><div class="fg">
-<div><b>What we do</b><a href="services.html">Fabrication programs</a><a href="engineering.html">Engineering</a><a href="procurement.html">Procurement</a><a href="digital.html">Project controls</a></div>
+<div><b>What we do</b><a href="services.html">Fabrication programs</a><a href="engineering.html">Engineering</a><a href="procurement.html">Procurement</a><a href="landed-cost.html">Landed cost</a><a href="digital.html">Project controls</a></div>
 <div><b>Capability</b><a href="capability.html">Fabrication scope</a><a href="quality.html">Quality and verification</a><a href="capability.html#sectors">Sectors</a><a href="faq.html">FAQ</a></div>
 <div><b>Global network</b><a href="hub-china.html">China hub</a><a href="hub-vietnam.html">Vietnam hub</a><a href="hub-mexico.html">Mexico hub</a><a href="network.html#houston">Houston</a><a href="industrial-ai.html">Industrial AI</a></div>
 <div><b>Contact</b><a href="mailto:{EMAIL}">{EMAIL}</a><a href="tel:+12817890699">{TEL_US}</a><a href="tel:+8618322780729">{TEL_CN}</a><span>Energy Corridor, Houston TX</span><span>Tianjin, China</span></div>
@@ -322,6 +323,7 @@ TRAILS = {
     "contact.html": [("Home", "/"), ("Contact", "/contact")],
     "faq.html": [("Home", "/"), ("FAQ", "/faq")],
     "quality.html": [("Home", "/"), ("Capability", "/capability"), ("Quality and verification", "/quality")],
+    "landed-cost.html": [("Home", "/"), ("Procurement", "/procurement"), ("Landed cost", "/landed-cost")],
     "insights.html": [("Home", "/"), ("Insights", "/insights")],
 }
 
@@ -1175,6 +1177,83 @@ def quality():
                 "How Hylex qualifies an overseas workshop before award, runs the ITP and NDE through fabrication, witnesses FAT on your behalf and delivers a complete digital record book.",
                 body, "quality.html", ld)
 
+LANDED_LINES = [
+ ("1. Ex works price",
+  "Material, fabrication, testing and the shop's margin. This is the only line most quotes contain, and on an import it is not what the project pays."),
+ ("2. Packing and preservation",
+  "Export crating, end caps, desiccant, bracing, and anything the site specification adds. Out of gauge and heavy lift items change this line more than the steel price does."),
+ ("3. Inland transport and port charges",
+  "Haulage to the port of loading, terminal handling and loading. For modules and long items this is routing engineering, not a freight booking."),
+ ("4. Ocean freight and cargo insurance",
+  "Container, breakbulk or flat rack. Out of gauge pieces and project cargo move this line by multiples, which is why the fabrication drawing and the shipping method are decided together."),
+ ("5. Duty and tariff",
+  "The base duty rate for the tariff classification, plus any additional programme that applies to the product and its country of origin, Section 232 among them. The rate basis and the date it was taken belong on the face of the offer, because this line moves."),
+ ("6. US customs brokerage and inland delivery",
+  "Entry filing, brokerage, bonds and merchandise processing, then delivery from the US port to site. Permits and escorts for oversize loads sit here."),
+ ("7. Inspection and documentation",
+  "Third party inspection where the specification calls for it, and the manufacturing record book. Cheap on the quote, expensive when it is missing at handover."),
+ ("8. Currency and validity",
+  "The exchange rate basis, the date, how long the price holds and what happens if a duty rate changes inside that window. A landed price with no validity and no tariff clause is an estimate."),
+]
+
+LANDED_CONFIRM = [
+ ("Tariff classification",
+  "What the finished item classifies as on entry, which is not always what the shop calls it. A fabricated assembly and the steel that went into it can classify differently."),
+ ("Country of origin, and melt and pour",
+  "Origin follows the rules of origin for the finished article, and several steel programmes also look at where the steel was melted and poured. Moving the fabrication address does not by itself move the origin."),
+ ("The basis the duty applies to",
+  "Whether duty is calculated on the steel content or on the full entered value changes the number materially on a fabricated item. This is confirmed per package rather than assumed."),
+ ("The rate, on a date",
+  "Duty and tariff rates on steel and derivative products have changed more than once in 2026. Any figure is quoted with its source and the date it was taken, and your customs broker confirms it before award."),
+]
+
+LANDED_Q = [
+ ("Is it still cheaper to fabricate in Asia after the 2026 tariffs?",
+  "Sometimes, and the duty rate alone will not tell you. Duty is one of eight lines in a landed cost, and packing, out of gauge freight and inland delivery often move a comparison further than the rate does. The only honest answer is a landed figure for your package, with the rate basis and the date on its face. Hylex prices it that way rather than quoting ex works and leaving the rest to you."),
+ ("Does moving fabrication to Mexico remove the tariff question?",
+  "No, it changes it. Origin follows the rules of origin for the finished article and several steel programmes also look at where the steel was melted and poured, so a Monterrey address does not on its own settle the duty position. Hylex sets out the origin and classification basis with the offer so your broker can confirm it."),
+ ("Why do two quotes for the same spools come back so far apart?",
+  "Usually because they are not the same offer. Check the incoterm, the scope boundary, the inspection level, whether export packing and preservation are in or out, the delivery date, and whether the price is ex works or landed. Hylex returns options by region on one basis so the comparison is between routes rather than between quotation styles."),
+ ("How long should a landed price from Asia hold?",
+  "Long enough to award, with a stated validity and a clause that says what happens if a duty rate moves inside it. A price with no validity and no tariff clause transfers that risk to you quietly. Hylex states both."),
+]
+
+
+def landed_cost():
+    lines = "".join(f"<div><b>{e(t)}</b><p>{e(d)}</p></div>" for t, d in LANDED_LINES)
+    conf = "".join(f"<div><b>{e(t)}</b><p>{e(d)}</p></div>" for t, d in LANDED_CONFIRM)
+    qs = "".join(f"<div><h3>{e(q)}</h3><p>{e(a)}</p></div>" for q, a in LANDED_Q)
+    body = f"""{banner(['<a href="index.html">Home</a>', '<a href="procurement.html">Procurement</a>', 'Landed cost'],
+        "What does it cost to land fabricated equipment from Asia?",
+        "A shop quotes ex works. A project pays delivered to site. These are the eight lines between the two, and the four things that have to be confirmed per shipment before any of it is a price.",
+        "Landed cost")}
+
+<section class="s"><div class="wrap"><div class="eb">The build up</div>
+<h2>The eight lines a landed cost has to carry</h2>
+<div class="nlist" style="margin-top:18px">{lines}</div></div></section>
+
+<section class="s" style="background:var(--soft)"><div class="wrap"><div class="eb">To confirm</div>
+<h2>What moves, and is confirmed per shipment</h2>
+<p style="max-width:760px;color:var(--mute)">Hylex does not publish a duty rate on this page. Rates on steel and derivative
+products have moved more than once in 2026, and a number printed on a web page is the wrong place to take one from. These are
+the four things that decide the figure for your package.</p>
+<div class="nlist" style="margin-top:18px">{conf}</div></div></section>
+
+<section class="s"><div class="wrap"><div class="eb">Questions</div>
+<h2>What buyers ask about landed cost</h2>
+<div class="faq" style="margin-top:18px">{qs}</div>
+<p style="margin-top:28px"><a class="btn" href="insight-landed-price-from-asia.html">The article version of this</a>
+<a class="btn" href="quality.html">How quality is verified</a></p></div></section>
+
+{end_band("Send the scope and the delivery address",
+          "Hylex comes back with a landed figure, line by line, with the duty basis and the date it was taken on the face of it.")}"""
+    ld = [{"@context": "https://schema.org", "@type": "FAQPage",
+           "mainEntity": [{"@type": "Question", "name": q,
+                           "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in LANDED_Q]}]
+    return page("landed-cost.html", "Landed Cost of Fabrication from Asia | Hylex Energy",
+                "The eight lines between an ex works quote and a delivered price on fabricated equipment from Asia, and the four things a buyer confirms per shipment before the figure is real.",
+                body, "landed-cost.html", ld)
+
 def insights():
     posts = sorted(json.load(open("posts.json")), key=lambda p: p["date"], reverse=True)
     css = ('<style>.ig{display:grid;gap:18px}@media(min-width:800px){.ig{grid-template-columns:1fr 1fr}}'
@@ -1249,7 +1328,7 @@ def lastmod(url):
 def main():
     urls = [home(), services(), engineering(), procurement(), capability(), network(),
             hub("china"), hub("vietnam"), hub("mexico"), digital(), industrial_ai(), checklist(),
-            quality(), about(), faq_page(), contact()]
+            quality(), landed_cost(), about(), faq_page(), contact()]
     urls += insights()
     notfound()
 
