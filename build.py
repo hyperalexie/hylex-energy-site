@@ -1174,7 +1174,7 @@ def quality():
            "mainEntity": [{"@type": "Question", "name": q,
                            "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in QUALITY_Q]}]
     return page("quality.html", "Quality and Verification on Overseas Fabrication | Hylex",
-                "How Hylex qualifies an overseas workshop before award, runs the ITP and NDE through fabrication, witnesses FAT on your behalf and delivers a complete digital record book.",
+                "How Hylex qualifies an overseas workshop before award, runs the ITP and NDE, witnesses FAT on your behalf and hands over a complete digital record book.",
                 body, "quality.html", ld)
 
 LANDED_LINES = [
@@ -1251,7 +1251,7 @@ the four things that decide the figure for your package.</p>
            "mainEntity": [{"@type": "Question", "name": q,
                            "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in LANDED_Q]}]
     return page("landed-cost.html", "Landed Cost of Fabrication from Asia | Hylex Energy",
-                "The eight lines between an ex works quote and a delivered price on fabricated equipment from Asia, and the four things a buyer confirms per shipment before the figure is real.",
+                "The eight lines between an ex works quote and a delivered price from Asia, and the four things a buyer confirms per shipment before the figure is real.",
                 body, "landed-cost.html", ld)
 
 def insights():
