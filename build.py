@@ -12,7 +12,7 @@ import json, html, datetime, re
 
 SITE = "https://www.hylexenergy.com"
 EMAIL = "amac@hylexenergy.com"
-TEL_US = "+1 (609) 917-0633"
+TEL_US = "+1 (281) 789-0699"
 TEL_CN = "+86 183 2278 0729"
 e = html.escape
 TODAY = datetime.date.today().isoformat()
@@ -291,7 +291,7 @@ FOOTER = f"""<footer><div class="wrap"><div class="tblock">
 <div><b>What we do</b><a href="services.html">Fabrication programs</a><a href="engineering.html">Engineering</a><a href="procurement.html">Procurement</a><a href="digital.html">Project controls</a></div>
 <div><b>Capability</b><a href="capability.html">Fabrication scope</a><a href="capability.html#qa">Quality and inspection</a><a href="capability.html#sectors">Sectors</a><a href="faq.html">FAQ</a></div>
 <div><b>Global network</b><a href="hub-china.html">China hub</a><a href="hub-vietnam.html">Vietnam hub</a><a href="hub-mexico.html">Mexico hub</a><a href="network.html#houston">Houston</a><a href="industrial-ai.html">Industrial AI</a></div>
-<div><b>Contact</b><a href="mailto:{EMAIL}">{EMAIL}</a><a href="tel:+16099170633">{TEL_US}</a><a href="tel:+8618322780729">{TEL_CN}</a><span>Energy Corridor, Houston TX</span><span>Tianjin, China</span></div>
+<div><b>Contact</b><a href="mailto:{EMAIL}">{EMAIL}</a><a href="tel:+12817890699">{TEL_US}</a><a href="tel:+8618322780729">{TEL_CN}</a><span>Energy Corridor, Houston TX</span><span>Tianjin, China</span></div>
 </div><div class="fb">{psrc(dark=True)}<span>© 2026 Hylex Energy Consulting</span><span>Driving projects from concept to commissioning</span></div></div></footer>"""
 
 
@@ -992,7 +992,7 @@ def contact():
 <section class="s" style="background:var(--soft)"><div class="wrap"><div class="eb">Direct</div><h2>Other ways to reach us</h2>
 <div class="tags">
 <div>Email<span><a href="mailto:{EMAIL}" style="color:var(--green-d);font-weight:600">{EMAIL}</a></span></div>
-<div>United States<span><a href="tel:+16099170633" style="color:var(--green-d);font-weight:600">{TEL_US}</a><br>Energy Corridor, Houston TX</span></div>
+<div>United States<span><a href="tel:+12817890699" style="color:var(--green-d);font-weight:600">{TEL_US}</a><br>Energy Corridor, Houston TX</span></div>
 <div>China<span><a href="tel:+8618322780729" style="color:var(--green-d);font-weight:600">{TEL_CN}</a><br>Tianjin</span></div>
 </div></div></section>"""
     return page("contact.html", "Contact | Hylex Energy Consulting",

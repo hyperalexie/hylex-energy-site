@@ -101,7 +101,8 @@ A juror's words: "the rare B2B page where the idea and the business model are th
 
 **Still open, needs Alex**
 - Zero named proof: no client, no project, no reference. Biggest content gap, cannot be invented.
-- `+1 (609) 917-0633` is a New Jersey area code on a page arguing "Houston decides".
+- ~~`+1 (609) 917-0633` is a New Jersey area code on a page arguing "Houston decides".~~ CLOSED
+  2026-10-25: Alex moved the number to `+1 (281) 789-0699`, "it's Houston matching the address".
 
 **Lesson, again.** Self-scores run about a point high. Two independent blind jurors disagreed with
 each other by 0.5, so run two, average them, and never quote your own number.
