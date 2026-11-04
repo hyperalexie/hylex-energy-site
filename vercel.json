@@ -1,5 +1,6 @@
 {
   "cleanUrls": true,
+  "trailingSlash": false,
   "headers": [
     {
       "source": "/(.*)",
@@ -60,13 +61,6 @@
           "value": "text/plain; charset=utf-8"
         }
       ]
-    }
-  ],
-  "redirects": [
-    {
-      "source": "/((?!about|capability|checklist|contact|digital|engineering|faq|hub-china|hub-mexico|hub-vietnam|industrial-ai|insight-landed-price-from-asia|insight-reading-a-bid-package|insights|network|procurement|services|index|404|hylex-logo|favicon|img-|og-card|robots|sitemap|Hylex\\-RFQ\\-Go\\-No\\-Go\\-Checklist\\.pdf|llms|_vercel|api/|[0-9a-f]{32}\\.txt).+)",
-      "destination": "/",
-      "permanent": false
     }
   ]
 }

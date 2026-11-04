@@ -5,10 +5,10 @@ Positioning and all figures come from Alex's capability deck (Hylex.pdf, 12 Oct 
 global fabrication, procurement, engineering and project delivery for EPCs and owners,
 run from Houston through the China, Vietnam and Mexico hubs.
 
-Run: python3 build.py   (writes the html, sitemap and the vercel redirect whitelist)
+Run: python3 build.py   (writes the html, sitemap, llms.txt and vercel.json)
 Shared css, chat widget, tracking and the enquiry form live in parts/. Posts in posts.json.
 """
-import json, html, datetime, re
+import json, html, datetime, re, os, subprocess
 
 SITE = "https://www.hylexenergy.com"
 EMAIL = "amac@hylexenergy.com"
@@ -338,12 +338,40 @@ def service_ld(name, desc, path):
     return {"@context": "https://schema.org", "@type": "Service", "name": name, "description": desc,
             "serviceType": name, "url": SITE + path,
             "provider": {"@type": "Organization", "name": "Hylex Energy Consulting", "url": SITE + "/"},
+            # Australia dropped 4 Nov: nothing on the site supports it and structured data is a claim
             "areaServed": [{"@type": "Country", "name": c} for c in
-                           ("United States", "Mexico", "China", "Vietnam", "Australia")]}
+                           ("United States", "Mexico", "China", "Vietnam")]}
 
 
 
 PAGE_INDEX = []
+
+_DIM = {}
+
+
+def img_dims(src):
+    """Real pixel size of a local image, cached. Returns None for anything not on disk."""
+    if src not in _DIM:
+        try:
+            from PIL import Image
+            with Image.open(os.path.join(os.path.dirname(os.path.abspath(__file__)), src)) as im:
+                _DIM[src] = im.size
+        except Exception:
+            _DIM[src] = None
+    return _DIM[src]
+
+
+def add_img_dims(doc):
+    """Add width and height to any <img> that has none. 29 Oct audit: 21 images shipped without
+    them, so every one of them reserved no space and shifted the layout as it loaded."""
+    def fix(m):
+        tag = m.group(0)
+        if ' width=' in tag or ' height=' in tag:
+            return tag
+        src = re.search(r'src="([^"]+)"', tag)
+        d = img_dims(src.group(1).lstrip('/')) if src else None
+        return tag[:-1].rstrip() + f' width="{d[0]}" height="{d[1]}">' if d else tag
+    return re.sub(r'<img\b[^>]*>', fix, doc)
 
 
 # Titles under 60 characters so Google shows them whole, descriptions 140 to 160 so none is
@@ -405,11 +433,11 @@ def page(fn, title, desc, body, active, ld=None):
 <html lang="en"><head><script>document.documentElement.className="js"</script><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{e(title)}</title><meta name="description" content="{e(desc)}">
 <link rel="icon" href="/favicon.ico" sizes="any"><link rel="icon" type="image/png" sizes="32x32" href="/img-icon-32.png"><link rel="icon" type="image/png" sizes="48x48" href="/img-icon-48.png"><link rel="icon" type="image/png" sizes="192x192" href="/img-icon-192.png"><link rel="apple-touch-icon" href="/img-icon-180.png">
-<link rel="canonical" href="{url}">
+{'<meta name="robots" content="noindex, follow">' if fn == "404.html" else f'<link rel="canonical" href="{url}">'}
 <meta name="google-site-verification" content="5lLqt_MN86aVO2VkLGsd1zxDl5vYC9yxgDOhDw3d26c">
 <meta property="og:type" content="website"><meta property="og:site_name" content="Hylex Energy Consulting">
 <meta property="og:title" content="{e(title)}"><meta property="og:description" content="{e(desc)}">
-<meta property="og:url" content="{url}"><meta property="og:image" content="{OG}">
+{"" if fn == "404.html" else f'<meta property="og:url" content="{url}">'}<meta property="og:image" content="{OG}">
 <meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="{OG}">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600;700&family=Barlow+Semi+Condensed:wght@600;700&display=swap" rel="stylesheet">
@@ -426,6 +454,7 @@ def page(fn, title, desc, body, active, ld=None):
 <script defer src="/_vercel/speed-insights/script.js"></script>
 </body></html>"""
     doc = re.sub(r'href="([a-z0-9-]+)\.html(#[^"]*)?"', lambda m: 'href="/' + ('' if m.group(1) == 'index' else m.group(1)) + (m.group(2) or '') + '"', doc)
+    doc = add_img_dims(doc)
     open(fn, "w").write(doc)
     return url
 
@@ -557,11 +586,16 @@ def home():
 {end_band("Send us the scope", "Drawings, datasheets and specification. We reply within one working day.")}"""
     ld = [
         {"@context": "https://schema.org", "@type": "Organization", "name": "Hylex Energy Consulting",
-         "url": SITE + "/", "logo": f"{SITE}/img-icon-512.png", "email": EMAIL, "telephone": TEL_US,
-         "address": {"@type": "PostalAddress", "streetAddress": "Energy Corridor",
+         "alternateName": "Hylex Energy",
+         # logo is the wordmark, not the 512 px app icon. streetAddress dropped: "Energy Corridor" is a
+         # district, not a street, and a wrong address in schema is worse than none (4 Nov).
+         "url": SITE + "/", "logo": f"{SITE}/hylex-logo.png", "email": EMAIL, "telephone": TEL_US,
+         "address": {"@type": "PostalAddress",
                      "addressLocality": "Houston", "addressRegion": "TX", "addressCountry": "US"},
          "description": "Global fabrication, procurement, engineering and project delivery for EPC companies and asset owners."},
-        {"@context": "https://schema.org", "@type": "WebSite", "name": "Hylex Energy Consulting", "url": SITE + "/"},
+        {"@context": "https://schema.org", "@type": "WebSite", "name": "Hylex Energy Consulting",
+         "alternateName": "Hylex Energy", "url": SITE + "/", "inLanguage": "en",
+         "publisher": {"@type": "Organization", "name": "Hylex Energy Consulting", "url": SITE + "/"}},
     ]
     return page("index.html", "Hylex Energy Consulting | Global fabrication, procurement and project delivery",
                 "End to end fabrication program management for EPC companies and asset owners. Engineering, global procurement, fabrication and project controls through hubs in China, Vietnam and Mexico.",
@@ -1079,6 +1113,22 @@ def notfound():
 
 
 # ---------------------------------------------------------------- run
+def lastmod(url):
+    """When this page last actually changed. Every URL used to carry the build date, which tells a
+    crawler nothing: 18 pages all claiming to have changed today means none of them is believed.
+    Uses the file's last commit, or today when the working tree differs from it (4 Nov)."""
+    name = url[len(SITE) + 1:] or "index"
+    fn = name + ".html"
+    try:
+        if subprocess.run(["git", "diff", "--quiet", "HEAD", "--", fn], cwd=os.path.dirname(os.path.abspath(__file__))).returncode:
+            return TODAY
+        d = subprocess.run(["git", "log", "-1", "--format=%cs", "--", fn], cwd=os.path.dirname(os.path.abspath(__file__)),
+                           capture_output=True, text=True).stdout.strip()
+        return d or TODAY
+    except Exception:
+        return TODAY
+
+
 def main():
     urls = [home(), services(), engineering(), procurement(), capability(), network(),
             hub("china"), hub("vietnam"), hub("mexico"), digital(), industrial_ai(), checklist(),
@@ -1088,17 +1138,13 @@ def main():
 
     open("sitemap.xml", "w").write(
         '<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'
-        + "".join(f"<url><loc>{u}</loc><lastmod>{TODAY}</lastmod></url>" for u in urls) + "</urlset>\n")
+        + "".join(f"<url><loc>{u}</loc><lastmod>{lastmod(u)}</lastmod></url>" for u in urls) + "</urlset>\n")
     open("sitemap.txt", "w").write("\n".join(urls) + "\n")
 
     open("llms.txt", "w").write(LLMS_HEAD + "\n## Pages\n" + "".join(
         f"- [{t}]({u}): {d}\n" for t, d, u in PAGE_INDEX) + "\n## Contact\n"
         f"- Email {EMAIL}\n- United States {TEL_US}, Energy Corridor, Houston TX\n- China {TEL_CN}, Tianjin\n")
 
-    names = sorted({u.rsplit("/", 1)[-1] for u in urls if u.rsplit("/", 1)[-1]})
-    keep = names + ["index", "404", "hylex-logo", "favicon", "img-", "og-card", "robots", "sitemap",
-                    re.escape(PDF_GUIDE),
-                    "llms", "_vercel", "api/", r"[0-9a-f]{32}\.txt"]
     csp = ("default-src 'self'; img-src 'self' data: https://www.gstatic.com" + (" https://*.google-analytics.com https://*.googletagmanager.com" if GA_ID else "") + "; "
            "style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; "
            "font-src 'self' https://fonts.gstatic.com; "
@@ -1108,6 +1154,8 @@ def main():
            "frame-ancestors 'self'; base-uri 'self'; form-action 'self'")
     cfg = {
         "cleanUrls": True,
+        # 4 Nov: /capability and /capability/ both returned 200, so every page existed twice.
+        "trailingSlash": False,
         "headers": [
             {"source": "/(.*)", "headers": [
                 {"key": "X-Content-Type-Options", "value": "nosniff"},
@@ -1125,7 +1173,9 @@ def main():
             {"source": "/llms.txt", "headers": [
                 {"key": "Content-Type", "value": "text/plain; charset=utf-8"}]},
         ],
-        "redirects": [{"source": "/((?!" + "|".join(keep) + ").+)", "destination": "/", "permanent": False}],
+        # The catch-all redirect that used to live here sent every unknown URL to a 307 at "/", so the
+        # site had no 404 at all and a crawler saw an unlimited number of valid pages. Four of the seven
+        # 29 Oct checks flagged it independently. Vercel serves 404.html with a real 404 without it.
     }
     open("vercel.json", "w").write(json.dumps(cfg, indent=2) + "\n")
     print("pages", len(urls) + 1)

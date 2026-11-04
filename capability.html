@@ -53,7 +53,7 @@ b,strong{font-weight:700}
 .eb{display:flex;align-items:center;gap:11px}
 .eb::after{content:"";flex:none;width:30px;height:2px;background:var(--green);order:-1}
 .crumb{font-size:13.5px;color:var(--faint)}
-.crumb a{color:var(--faint)}.crumb a:hover{color:var(--green-t)}
+.crumb a{color:var(--faint);display:inline-block;padding:12px 0;min-height:44px}.crumb a:hover{color:var(--green-t)}
 
 /* ---------------------------------------------- layout + the drawing grid */
 .wrap{max-width:var(--wrap);margin:0 auto;padding:0 var(--gut);position:relative}
@@ -72,7 +72,7 @@ header::before{content:"";position:absolute;inset:0;z-index:-1;background:#fff}
 header.stuck{box-shadow:0 1px 26px rgba(11,15,16,.07)}
 header .wrap{display:flex;align-items:center;justify-content:space-between;height:76px;gap:20px}
 @media(max-width:899px){header .wrap{height:64px}}
-header .logo{display:flex;align-items:center;flex:none}
+header .logo{display:flex;align-items:center;flex:none;min-height:44px;min-width:44px}
 header .logo img{height:44px;width:auto;display:block}
 @media(max-width:899px){header .logo img{height:36px}}
 nav{display:none;gap:30px;font-size:15px;font-weight:500;color:var(--body);margin-left:auto}
@@ -308,7 +308,8 @@ footer .wrap{display:block}
 footer .fg{display:grid;gap:34px}
 @media(min-width:800px){footer .fg{grid-template-columns:repeat(4,1fr)}}
 footer b{display:block;color:#fff;font-size:14px;font-weight:600;margin-bottom:14px}
-footer a{display:block;padding:5px 0;color:rgba(255,255,255,.6);transition:color .3s}
+/* 44 px minimum touch target (4 Nov): these links were 19 px high on a phone. */
+footer a{display:block;padding:12px 0;min-height:44px;color:rgba(255,255,255,.6);transition:color .3s}
 footer a:hover{color:var(--green)}
 footer span{display:block;padding:5px 0}
 .psrc{min-height:34px}
@@ -571,7 +572,7 @@ nav .nd{position:relative}
 </style><script async src="https://www.googletagmanager.com/gtag/js?id=G-TX77X57GTH"></script><script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('consent','default',{ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied',analytics_storage:'granted'});gtag('js',new Date());gtag('config','G-TX77X57GTH');document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a');if(!a)return;var h=a.getAttribute('href')||'';if(h.indexOf('mailto:')===0)gtag('event','email_click');else if(h.indexOf('tel:')===0)gtag('event','phone_click');else if(h.indexOf('wa.me')>-1)gtag('event','whatsapp_click')},true);</script><script async src="https://news.google.com/swg/js/v1/publisher.js"></script></head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"Service","name":"Fabrication delivery","description":"Pipe spooling, pressure vessels, structural steel, platework and turnkey modular skid systems.","serviceType":"Fabrication delivery","url":"https://www.hylexenergy.com/capability","provider":{"@type":"Organization","name":"Hylex Energy Consulting","url":"https://www.hylexenergy.com/"},"areaServed":[{"@type":"Country","name":"United States"},{"@type":"Country","name":"Mexico"},{"@type":"Country","name":"China"},{"@type":"Country","name":"Vietnam"},{"@type":"Country","name":"Australia"}]}</script><script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://www.hylexenergy.com/"},{"@type":"ListItem","position":2,"name":"Capability","item":"https://www.hylexenergy.com/capability"}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Service","name":"Fabrication delivery","description":"Pipe spooling, pressure vessels, structural steel, platework and turnkey modular skid systems.","serviceType":"Fabrication delivery","url":"https://www.hylexenergy.com/capability","provider":{"@type":"Organization","name":"Hylex Energy Consulting","url":"https://www.hylexenergy.com/"},"areaServed":[{"@type":"Country","name":"United States"},{"@type":"Country","name":"Mexico"},{"@type":"Country","name":"China"},{"@type":"Country","name":"Vietnam"}]}</script><script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://www.hylexenergy.com/"},{"@type":"ListItem","position":2,"name":"Capability","item":"https://www.hylexenergy.com/capability"}]}</script>
 <header><div class="wrap"><a class="logo" href="/"><img src="hylex-logo.png" alt="Hylex Energy Consulting" width="300" height="88"></a><nav id="nav"><div class="nd"><a href="/services">What we do</a><div class="dd"><a href="/services">Fabrication programs</a><a href="/engineering">Engineering</a><a href="/procurement">Procurement</a><a href="/digital">Project controls</a></div></div><div class="nd"><a href="/capability" class="on">Capability</a><div class="dd"><a href="/capability">Fabrication scope</a><a href="/capability#qa">Quality and inspection</a><a href="/capability#sectors">Sectors</a></div></div><div class="nd"><a href="/network">Global network</a><div class="dd"><a href="/network">Overview</a><a href="/hub-china">China hub</a><a href="/hub-vietnam">Vietnam hub</a><a href="/hub-mexico">Mexico hub</a><a href="/network#houston">Houston</a></div></div><div class="nd"><a href="/industrial-ai">Industrial AI</a></div><div class="nd"><a href="/about">About</a><div class="dd"><a href="/about">Company</a><a href="/faq">FAQ</a></div></div><div class="nd"><a href="/insights">Insights</a></div><div class="nd"><a href="/contact">Contact</a></div></nav><div class="hr"><a class="btn p" href="/contact">Send an enquiry</a><button type="button" class="burger" aria-label="Menu" aria-expanded="false" aria-controls="nav"><i></i><i></i><i></i></button></div></div></header>
 <main id="main">
 <section class="pb"><div class="wrap"><div class="crumb"><a href="/">Home</a> · Capability</div><div class="eb" style="margin-top:14px">Capability</div><h1>Overall fabrication capability</h1><p>Fully integrated fabrication through a network of specialised facilities across China, Vietnam and Mexico, from piping and pressure vessels to modular units and complete process packages.</p></div></section>
@@ -582,12 +583,12 @@ nav .nd{position:relative}
 
 <section class="s" style="background:var(--soft)"><div class="wrap"><div class="eb">Scope</div><h2>What the workshops build</h2>
 <div class="pcards">
-<figure><img src="img-piperacks.jpg" alt="Pipe spools racked after fabrication" loading="lazy"><figcaption><b>Pipe spooling and piping systems</b><ul><li>Over 250,000 dia-inches a month across multiple workshops</li><li>CNC cutting and beveling, automated welding, hydrotesting</li><li>Digital traceability on every spool</li></ul></figcaption></figure>
-<figure><img src="img-structural.jpg" alt="Structural steel frame fabricated and painted" loading="lazy"><figcaption><b>Structural steel and platework</b><ul><li>Over 50,000 tons a year of pipe racks, structures and platforms</li><li>Heavy frameworks and large assembly bays</li><li>Load out quays for mega module construction</li></ul></figcaption></figure>
-<figure><img src="img-vessels.jpg" alt="Row of pressure vessels completed in the workshop" loading="lazy"><figcaption><b>Pressure vessels, exchangers and columns</b><ul><li>Diameters to 8 m, wall thickness to 150 mm</li><li>Single unit weights over 300 tons</li><li>Built to ASME, PED, API and EN</li></ul></figcaption></figure>
-<figure><img src="img-skid.jpg" alt="Packaged process skid complete with piping and instruments" loading="lazy"><figcaption><b>Modular skids and turnkey units</b><ul><li>Pre assembled modules over 1,000 tons and 32 m long</li><li>Mechanical, piping, E&amp;I and coating integrated</li><li>Delivered plug and play</li></ul></figcaption></figure>
-<figure><img src="img-column.jpg" alt="Large diameter column under welding" loading="lazy"><figcaption><b>Specialised materials</b><ul><li>Stainless, duplex, super duplex and clad materials</li><li>Surface engineering including TSA, FBE, epoxy and galvanizing</li><li>Coating to ISO 12944 and NORSOK M-501</li></ul></figcaption></figure>
-<figure><img src="img-platework.jpg" alt="Access platform and handrail assembly" loading="lazy"><figcaption><b>Platework and secondary steel</b><ul><li>Access platforms, handrails, gratings and ladders</li><li>Pipe supports, guides, anchors, shoes and trunnions</li><li>Engineered to the process and load case</li></ul></figcaption></figure>
+<figure><img src="img-piperacks.jpg" alt="Pipe spools racked after fabrication" loading="lazy" width="784" height="1125"><figcaption><b>Pipe spooling and piping systems</b><ul><li>Over 250,000 dia-inches a month across multiple workshops</li><li>CNC cutting and beveling, automated welding, hydrotesting</li><li>Digital traceability on every spool</li></ul></figcaption></figure>
+<figure><img src="img-structural.jpg" alt="Structural steel frame fabricated and painted" loading="lazy" width="600" height="600"><figcaption><b>Structural steel and platework</b><ul><li>Over 50,000 tons a year of pipe racks, structures and platforms</li><li>Heavy frameworks and large assembly bays</li><li>Load out quays for mega module construction</li></ul></figcaption></figure>
+<figure><img src="img-vessels.jpg" alt="Row of pressure vessels completed in the workshop" loading="lazy" width="600" height="600"><figcaption><b>Pressure vessels, exchangers and columns</b><ul><li>Diameters to 8 m, wall thickness to 150 mm</li><li>Single unit weights over 300 tons</li><li>Built to ASME, PED, API and EN</li></ul></figcaption></figure>
+<figure><img src="img-skid.jpg" alt="Packaged process skid complete with piping and instruments" loading="lazy" width="600" height="600"><figcaption><b>Modular skids and turnkey units</b><ul><li>Pre assembled modules over 1,000 tons and 32 m long</li><li>Mechanical, piping, E&amp;I and coating integrated</li><li>Delivered plug and play</li></ul></figcaption></figure>
+<figure><img src="img-column.jpg" alt="Large diameter column under welding" loading="lazy" width="600" height="600"><figcaption><b>Specialised materials</b><ul><li>Stainless, duplex, super duplex and clad materials</li><li>Surface engineering including TSA, FBE, epoxy and galvanizing</li><li>Coating to ISO 12944 and NORSOK M-501</li></ul></figcaption></figure>
+<figure><img src="img-platework.jpg" alt="Access platform and handrail assembly" loading="lazy" width="600" height="600"><figcaption><b>Platework and secondary steel</b><ul><li>Access platforms, handrails, gratings and ladders</li><li>Pipe supports, guides, anchors, shoes and trunnions</li><li>Engineered to the process and load case</li></ul></figcaption></figure>
 </div></div></section>
 
 <section class="s" id="qa"><div class="wrap"><div class="split rev">
@@ -596,7 +597,7 @@ nav .nd{position:relative}
 <p>Progress is reported as real time weld inch tracking and fabrication dashboards, and the manufacturing record book is delivered digitally.</p>
 <p><a class="btn" href="/digital">How progress is reported</a></p>
 <div class="codes"><span>Fabricated and tested to</span><b>ASME · API · PED · EN · ISO · NORSOK M-501 · ISO 12944</b></div></div>
-<div><img src="img-welder.jpg" alt="Welder working on a pipe spool" loading="lazy"></div>
+<div><img src="img-welder.jpg" alt="Welder working on a pipe spool" loading="lazy" width="785" height="1124"></div>
 </div></div></section>
 
 <section class="s" id="sectors" style="background:var(--soft)"><div class="wrap"><div class="eb">Sectors</div><h2>Where the work goes</h2>
@@ -626,8 +627,8 @@ nav .nd{position:relative}
 <button type="button" class="chatb" id="chatb" aria-label="Chat with us" aria-expanded="false" aria-controls="chatp"><svg viewBox="0 0 24 24"><path d="M4 5h16v11H9l-5 4z"/></svg></button>
 <div class="chatp" id="chatp" role="dialog" aria-label="Chat with the Hylex procurement desk" hidden><div class="chath"><b>Hylex Energy</b><span>Procurement desk</span><button type="button" id="chatx" aria-label="Close">✕</button></div>
 <div class="chatbody" id="clog" aria-live="polite"><div class="cm">Hi. What scope are you trying to place? Type here and a principal answers.</div></div>
-<div class="cemail" id="cemail" hidden><span>Leave your email and we will reply.</span><div><input id="cmail" type="email" placeholder="Email" autocomplete="email"><button type="button" id="cmailb">OK</button></div></div>
-<form class="cform" id="cform" novalidate><textarea name="text" rows="2" placeholder="Type a message"></textarea><button type="submit" aria-label="Send">Send</button></form>
+<div class="cemail" id="cemail" hidden><span>Leave your email and we will reply.</span><div><input id="cmail" type="email" placeholder="Email" aria-label="Your email address" autocomplete="email"><button type="button" id="cmailb">OK</button></div></div>
+<form class="cform" id="cform" novalidate><textarea name="text" rows="2" aria-label="Your message" placeholder="Type a message"></textarea><button type="submit" aria-label="Send">Send</button></form>
 <span hidden id="ct-sent">Thank you. We will reply by email.</span><span hidden id="ct-err">Could not send. Please email amac@hylexenergy.com.</span><span hidden id="ct-you">You</span><span hidden id="ct-ack">Message received. We reply here or by email. Add your email in case you leave.</span></div>
 <script>(function(){var b=document.getElementById('chatb'),p=document.getElementById('chatp'),log=document.getElementById('clog'),f=document.getElementById('cform'),em=document.getElementById('cemail'),
 zh=location.pathname.indexOf('/zh/')>-1,K='hxchat',st={},poll=null,waitT=null;function tx(id){return document.getElementById(id).textContent}
@@ -655,10 +656,10 @@ f.onsubmit=function(e){e.preventDefault();var t=f.text.value.trim();if(!t)return
 if(!st.replied&&!st.email&&!waitT){waitT=setTimeout(function(){if(!st.replied)em.hidden=false},120000)}};
 f.text.addEventListener('keydown',function(e){if(e.key==='Enter'&&!e.shiftKey){e.preventDefault();f.requestSubmit()}});
 document.getElementById('cmailb').onclick=function(){var v=document.getElementById('cmail').value.trim();if(!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(v))return;send('Email: '+v).then(function(ok){if(ok){st.email=v;save();em.hidden=true;add('m',tx('ct-sent'))}})};
-if(st.log.length&&!st.replied){start()}})();</script><script>(function(){try{var q=new URLSearchParams(location.search),r=q.get('r'),now=Date.now(),c=null;try{c=localStorage.getItem('ga-consent');if(q.get('me')==='1')localStorage.setItem('uspme','1');if(localStorage.getItem('uspme'))return}catch(e){}if(c==='no')return;
-if(r&&/^[a-z0-9]{4,16}$/.test(r)){localStorage.setItem('uspr',JSON.stringify({r:r,x:now+7776000000}));q.delete('r');history.replaceState(null,'',location.pathname+(q.toString()?'?'+q:'')+location.hash)}
-var rv=null;try{var o=JSON.parse(localStorage.getItem('uspr')||'null');if(o&&o.x>now)rv=o.r}catch(e){}
-var s=sessionStorage.getItem('usps');if(!s){s=Math.random().toString(36).slice(2,12);sessionStorage.setItem('usps',s)}
+if(st.log.length&&!st.replied){start()}})();</script><script>(function(){try{var q=new URLSearchParams(location.search),r=q.get('r'),now=Date.now(),c=null;try{c=localStorage.getItem('ga-consent');if(q.get('me')==='1')localStorage.setItem('hxme','1');if(localStorage.getItem('hxme'))return}catch(e){}if(c==='no')return;
+if(r&&/^[a-z0-9]{4,16}$/.test(r)){localStorage.setItem('hxr',JSON.stringify({r:r,x:now+7776000000}));q.delete('r');history.replaceState(null,'',location.pathname+(q.toString()?'?'+q:'')+location.hash)}
+var rv=null;try{var o=JSON.parse(localStorage.getItem('hxr')||'null');if(o&&o.x>now)rv=o.r}catch(e){}
+var s=sessionStorage.getItem('hxs');if(!s){s=Math.random().toString(36).slice(2,12);sessionStorage.setItem('hxs',s)}
 var d=JSON.stringify({p:location.pathname,s:s,r:rv||'',ref:document.referrer?new URL(document.referrer).hostname:'',lang:document.documentElement.lang.indexOf('zh')===0?'zh':'en'});
 function go(d){if(navigator.sendBeacon)navigator.sendBeacon('/api/hit',new Blob([d],{type:'text/plain'}));else fetch('/api/hit',{method:'POST',body:d,keepalive:true})}go(d);
 var sent={};function ev(e,once){if(once&&sent[e])return;sent[e]=1;var x=JSON.parse(d);x.e=e;go(JSON.stringify(x))}

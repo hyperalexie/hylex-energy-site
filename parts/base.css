@@ -41,7 +41,7 @@ b,strong{font-weight:700}
 .eb{display:flex;align-items:center;gap:11px}
 .eb::after{content:"";flex:none;width:30px;height:2px;background:var(--green);order:-1}
 .crumb{font-size:13.5px;color:var(--faint)}
-.crumb a{color:var(--faint)}.crumb a:hover{color:var(--green-t)}
+.crumb a{color:var(--faint);display:inline-block;padding:12px 0;min-height:44px}.crumb a:hover{color:var(--green-t)}
 
 /* ---------------------------------------------- layout + the drawing grid */
 .wrap{max-width:var(--wrap);margin:0 auto;padding:0 var(--gut);position:relative}
@@ -60,7 +60,7 @@ header::before{content:"";position:absolute;inset:0;z-index:-1;background:#fff}
 header.stuck{box-shadow:0 1px 26px rgba(11,15,16,.07)}
 header .wrap{display:flex;align-items:center;justify-content:space-between;height:76px;gap:20px}
 @media(max-width:899px){header .wrap{height:64px}}
-header .logo{display:flex;align-items:center;flex:none}
+header .logo{display:flex;align-items:center;flex:none;min-height:44px;min-width:44px}
 header .logo img{height:44px;width:auto;display:block}
 @media(max-width:899px){header .logo img{height:36px}}
 nav{display:none;gap:30px;font-size:15px;font-weight:500;color:var(--body);margin-left:auto}
@@ -296,7 +296,8 @@ footer .wrap{display:block}
 footer .fg{display:grid;gap:34px}
 @media(min-width:800px){footer .fg{grid-template-columns:repeat(4,1fr)}}
 footer b{display:block;color:#fff;font-size:14px;font-weight:600;margin-bottom:14px}
-footer a{display:block;padding:5px 0;color:rgba(255,255,255,.6);transition:color .3s}
+/* 44 px minimum touch target (4 Nov): these links were 19 px high on a phone. */
+footer a{display:block;padding:12px 0;min-height:44px;color:rgba(255,255,255,.6);transition:color .3s}
 footer a:hover{color:var(--green)}
 footer span{display:block;padding:5px 0}
 .psrc{min-height:34px}
