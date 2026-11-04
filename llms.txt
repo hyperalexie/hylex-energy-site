@@ -35,11 +35,11 @@
 - [Industrial AI for Fabrication and Procurement | Hylex](https://www.hylexenergy.com/industrial-ai): Estimating and take off, sales pipeline, shop floor tracking and a private AI agent on your own server, set up for fabricators, suppliers and distributors.
 - [Free RFQ Go / No-Go Checklist for Fabricators | Hylex](https://www.hylexenergy.com/checklist): Nine questions to answer before anyone spends an hour estimating: scope, certificates, weld procedures, incoterms, terms and the date. Free one page PDF.
 - [About Hylex Energy Consulting | Houston, Texas](https://www.hylexenergy.com/about): Hylex Energy Consulting, Energy Corridor, Houston TX: end to end fabrication program management for EPC companies and asset owners through a global network.
-- [FAQ for EPCs and Owners | Hylex Energy Consulting](https://www.hylexenergy.com/faq): Codes and standards, quality control and ITP, fabrication capacity, shipping and load out, tariff and trade risk, and what Hylex needs in order to quote.
+- [FAQ for EPCs and Owners | Hylex Energy Consulting](https://www.hylexenergy.com/faq): What a fabrication program manager does, how quality is controlled in a shop you do not own, what an overseas fabricator owes you, and how Hylex prices.
 - [Contact Hylex Energy | Request a Fabrication Quote](https://www.hylexenergy.com/contact): Houston TX and Tianjin, China. Send drawings, specifications or a material list for fabrication and procurement pricing, and we reply within one working day.
 - [Insights on Fabrication Sourcing | Hylex Energy](https://www.hylexenergy.com/insights): Notes on sourcing fabricated equipment from Asia and Mexico: landed pricing, reading bid packages, vendor qualification and project control systems.
-- [What a Landed Price from Asia Should Include | Hylex](https://www.hylexenergy.com/insight-landed-price-from-asia): Seven cost lines that separate a real delivered price from a shop quote, and how to compare offers from Asia fairly before you award the fabrication.
-- [Reading a 300 Page Bid Package in a Day | Hylex Energy](https://www.hylexenergy.com/insight-reading-a-bid-package): AI reads every page and cites it, a person checks the result, and what comes out is a scope sheet a fabricator can actually price without a second pass.
+- [What Should a Landed Price from Asia Include? | Hylex](https://www.hylexenergy.com/insight-landed-price-from-asia): Seven cost lines that separate a real delivered price from a shop quote, and how to compare offers from Asia fairly before you award the fabrication.
+- [How Do You Read a 300 Page Bid Package in a Day? | Hylex](https://www.hylexenergy.com/insight-reading-a-bid-package): AI reads every page and cites it, a person checks the result, and what comes out is a scope sheet a fabricator can actually price without a second pass.
 
 ## Contact
 - Email amac@hylexenergy.com

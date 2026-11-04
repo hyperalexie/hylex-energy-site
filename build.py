@@ -407,12 +407,12 @@ SEO = {
  "contact.html": ("Contact Hylex Energy | Request a Fabrication Quote",
   "Houston TX and Tianjin, China. Send drawings, specifications or a material list for fabrication and procurement pricing, and we reply within one working day."),
  "faq.html": ("FAQ for EPCs and Owners | Hylex Energy Consulting",
-  "Codes and standards, quality control and ITP, fabrication capacity, shipping and load out, tariff and trade risk, and what Hylex needs in order to quote."),
+  "What a fabrication program manager does, how quality is controlled in a shop you do not own, what an overseas fabricator owes you, and how Hylex prices."),
  "insights.html": ("Insights on Fabrication Sourcing | Hylex Energy",
   "Notes on sourcing fabricated equipment from Asia and Mexico: landed pricing, reading bid packages, vendor qualification and project control systems."),
- "insight-landed-price-from-asia.html": ("What a Landed Price from Asia Should Include | Hylex",
+ "insight-landed-price-from-asia.html": ("What Should a Landed Price from Asia Include? | Hylex",
   "Seven cost lines that separate a real delivered price from a shop quote, and how to compare offers from Asia fairly before you award the fabrication."),
- "insight-reading-a-bid-package.html": ("Reading a 300 Page Bid Package in a Day | Hylex Energy",
+ "insight-reading-a-bid-package.html": ("How Do You Read a 300 Page Bid Package in a Day? | Hylex",
   "AI reads every page and cites it, a person checks the result, and what comes out is a scope sheet a fabricator can actually price without a second pass."),
  "404.html": ("Page not found | Hylex Energy Consulting",
   "That page is not on this site. Find global fabrication, procurement and project delivery for EPC companies and asset owners from Hylex Energy Consulting."),
@@ -1112,7 +1112,8 @@ def insights():
     css = ('<style>.ig{display:grid;gap:18px}@media(min-width:800px){.ig{grid-template-columns:1fr 1fr}}'
            '.ic{display:block;border:1px solid var(--line);border-top:3px solid var(--green);background:var(--soft);padding:24px}'
            '.ic h3{font-size:22px;margin:8px 0 10px}.ic p{color:var(--mute);margin:0 0 12px}.ic span{font-weight:600;color:var(--green-d)}'
-           '.art p{font-size:18px;line-height:1.75;color:#2a3135;max-width:760px}</style>')
+           '.art p{font-size:18px;line-height:1.75;color:#2a3135;max-width:760px}'
+           '.art p.byl{font-size:14px;color:var(--mute);border-bottom:1px solid var(--line);padding-bottom:16px;margin:0 0 26px}</style>')
     cards = "".join(
         f'<a class="ic" href="insight-{p["slug"]}.html"><div class="eb">{p["date"]}</div>'
         f'<h3>{e(p["title"])}</h3><p>{e(p["summary"])}</p><span>Read ›</span></a>' for p in posts)
@@ -1125,13 +1126,27 @@ def insights():
                  body, "insights.html")]
     for p in posts:
         art = "".join(f"<p>{e(x)}</p>" for x in p["body"])
+        url = f'{SITE}/insight-{p["slug"]}'
+        shown = datetime.date.fromisoformat(p["date"]).strftime("%-d %B %Y")
         pb = (banner(['<a href="index.html">Home</a>', '<a href="insights.html">Insights</a>', e(p["date"])],
                      p["title"], p["summary"], "Insights")
-              + css + f'<section class="s"><div class="wrap art">{art}'
+              + css + f'<section class="s"><div class="wrap art">'
+              f'<p class="byl">Hylex Energy Consulting, Houston · Published <time datetime="{p["date"]}">{shown}</time></p>'
+              f'{art}'
               f'<p style="margin-top:28px"><a class="btn p" href="contact.html">Send us your scope</a> '
               f'<a class="btn" href="insights.html">All insights</a></p></div></section>')
+        ld = [{"@context": "https://schema.org", "@type": "BlogPosting",
+               "headline": p["title"], "description": p["summary"],
+               "mainEntityOfPage": {"@type": "WebPage", "@id": url},
+               "url": url, "inLanguage": "en",
+               "datePublished": p["date"], "dateModified": p["date"],
+               "wordCount": sum(len(x.split()) for x in p["body"]),
+               "image": OG,
+               "author": {"@type": "Organization", "name": "Hylex Energy Consulting", "url": SITE + "/"},
+               "publisher": {"@type": "Organization", "name": "Hylex Energy Consulting", "url": SITE + "/",
+                             "logo": {"@type": "ImageObject", "url": f"{SITE}/hylex-logo.png"}}}]
         urls.append(page(f'insight-{p["slug"]}.html', f'{p["title"]} | Hylex Energy Consulting', p["summary"],
-                         pb, "insights.html"))
+                         pb, "insights.html", ld))
     return urls
 
 
