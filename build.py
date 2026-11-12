@@ -293,7 +293,7 @@ FOOTER = f"""<footer><div class="wrap"><div class="tblock">
 <div><b>Capability</b><a href="capability.html">Fabrication scope</a><a href="quality.html">Quality and verification</a><a href="capability.html#sectors">Sectors</a><a href="faq.html">FAQ</a></div>
 <div><b>Global network</b><a href="hub-china.html">China hub</a><a href="hub-vietnam.html">Vietnam hub</a><a href="hub-mexico.html">Mexico hub</a><a href="network.html#houston">Houston</a><a href="industrial-ai.html">Industrial AI</a></div>
 <div><b>Contact</b><a href="mailto:{EMAIL}">{EMAIL}</a><a href="tel:+12817890699">{TEL_US}</a><a href="tel:+8618322780729">{TEL_CN}</a><span>Energy Corridor, Houston TX</span><span>Tianjin, China</span></div>
-</div><div class="fb">{psrc(dark=True)}<span>© 2026 Hylex Energy Consulting</span><span>Driving projects from concept to commissioning</span></div></div></footer>"""
+</div><div class="fb">{psrc(dark=True)}<span>© 2026 Hylex Energy Consulting</span><span class="fl"><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a></span></div></div></footer>"""
 
 
 def end_band(h2, p, primary=("Send an enquiry", "contact.html"),
@@ -1346,6 +1346,106 @@ def insights():
     return urls
 
 
+
+def privacy():
+    body = f"""{banner(['<a href="index.html">Home</a>', 'Privacy'], "What this site collects, and why",
+        "Written from what the site actually does rather than from a template. Every item below is something the code on this site really records.", "Privacy")}
+
+<section class="s"><div class="wrap">
+<p class="aip" style="max-width:68ch">Hylex Energy Consulting runs this site to explain what we do and to let you reach us. We keep a visitor log so we know which pages are read and whether anyone is trying to contact us. We do not sell anything we collect, we do not run advertising on this site, and we do not pass your details to anyone for marketing.</p>
+<p class="aip" style="max-width:68ch;margin-top:14px">If you only read the site and never contact us, the only record of you is the visit log described below.</p>
+</div></section>
+
+<section class="s" style="background:var(--soft)"><div class="wrap"><h2>What the site records on every page view</h2>
+<p style="max-width:68ch">One short record per page view, stored privately and collected by our own system every hour.</p>
+<table><tbody>
+<tr><td>Date and time</td><td>When the page was opened</td></tr>
+<tr><td>IP address</td><td>The address your connection presents, together with the country and city your network reports</td></tr>
+<tr><td>Page</td><td>The path you opened, for example /capability</td></tr>
+<tr><td>Where you came from</td><td>The website name only, for example google.com. Never the full address of the page you came from, and never what you searched for</td></tr>
+<tr><td>Browser</td><td>The browser identification string your browser sends to every site it visits</td></tr>
+<tr><td>A session number</td><td>A random number so that several pages read in one sitting read as one visit. It is not tied to your name and it is cleared when you close the tab</td></tr>
+<tr><td>A campaign tag</td><td>Only if you arrived on a link that carried one, so we can tell which approach brought you here</td></tr>
+<tr><td>Actions</td><td>If you tap our email, a phone number, WhatsApp or WeChat, ask for a quotation, start or send the enquiry form, or open the chat, we record that it happened</td></tr>
+</tbody></table>
+<p class="src">Automated traffic is excluded. Search engine and AI crawlers are welcome on this site and our robots file invites them, but they are not people and they are not written to the visitor log.</p>
+</div></section>
+
+<section class="s"><div class="wrap"><h2>When you contact us</h2>
+<p style="max-width:68ch">The enquiry form, the call request, the chat and the checklist download all reach us as a message, and a copy is kept in a private log so an enquiry cannot be lost.</p>
+<table><tbody>
+<tr><td>Enquiry or call request</td><td>Your name, company, email, phone, country, the scope, material or code, quantity, the dates you need, any link you give, your message, and a file if you attach one up to 4 MB</td></tr>
+<tr><td>Checklist download</td><td>Your name and email only</td></tr>
+<tr><td>Chat</td><td>What you type, and your name and email if you give them</td></tr>
+<tr><td>Recorded with all of them</td><td>Date and time, IP address, country and city, and the page you were on</td></tr>
+</tbody></table>
+<p class="src">These messages are delivered to us through Telegram, so Telegram carries them. Attachments are held in our own private storage only when delivery fails, so that your drawings are not lost.</p>
+</div></section>
+
+<section class="s" style="background:var(--soft)"><div class="wrap"><h2>Analytics, and your choice about it</h2>
+<p style="max-width:68ch">This site uses Google Analytics. It is set to analytics only: advertising storage is denied and personalised advertising is switched off. You are asked before it runs, and if you decline it does not run. Our own visitor log described above is separate from Analytics and is not affected by that choice, because we need it to answer enquiries and to know the site is working.</p>
+</div></section>
+
+<section class="s"><div class="wrap"><h2>What is stored in your browser</h2>
+<table><tbody>
+<tr><td>Your analytics choice</td><td>Kept so you are not asked again</td></tr>
+<tr><td>A session number</td><td>Cleared when you close the tab</td></tr>
+<tr><td>A campaign tag</td><td>Kept for 90 days if you arrived on a tagged link</td></tr>
+<tr><td>Chat</td><td>Your conversation, so it is still there if you change page</td></tr>
+</tbody></table>
+<p class="src">One cookie is used, and only on our own devices, so that our visits do not count as yours. Clearing your browser data removes all of it.</p>
+</div></section>
+
+<section class="s" style="background:var(--soft)"><div class="wrap"><h2>Who else sees anything</h2>
+<table><tbody>
+<tr><td>Vercel</td><td>Hosts this site, so it handles every request and sees your IP address</td></tr>
+<tr><td>Google</td><td>Analytics if you accept it, the fonts this site uses, and the button that adds Hylex to your preferred sources in Google Search. Each of those loads from Google and Google sees your IP address</td></tr>
+<tr><td>Telegram</td><td>Carries enquiries, chat messages and attachments to us</td></tr>
+</tbody></table>
+<p class="src">Nobody else. We do not use advertising networks, trackers or data brokers on this site.</p>
+</div></section>
+
+<section class="s"><div class="wrap"><h2>Keeping it, and getting rid of it</h2>
+<p style="max-width:68ch">Visit records are collected into our own internal log and removed from the website storage as they are collected. Enquiries are kept as business correspondence, in the same way an email to us would be.</p>
+<p style="max-width:68ch;margin-top:14px">Write to <a href="mailto:{EMAIL}" style="color:var(--green-t);font-weight:600">{EMAIL}</a> and ask for a copy of what we hold about you, or ask us to delete it, and we will. Ask us a question about any of this at the same address.</p>
+<p class="src">Hylex Energy Consulting, Energy Corridor, Houston, Texas. Last updated 12 November 2026.</p>
+</div></section>"""
+    return page("privacy.html", "Privacy | Hylex Energy Consulting",
+                "What hylexenergy.com records on a visit, what happens to an enquiry, the analytics choice you are given, and how to ask for a copy or a deletion.",
+                body, "")
+
+
+def terms():
+    body = f"""{banner(['<a href="index.html">Home</a>', 'Terms'], "Terms of use for this website",
+        "What the information on this site is, and what it is not. Short, because the site is a description of our work rather than a product you buy here.", "Terms")}
+
+<section class="s"><div class="wrap">
+<p class="aip" style="max-width:68ch">This site is published by Hylex Energy Consulting, Energy Corridor, Houston, Texas. Reading it is subject to what follows.</p>
+</div></section>
+
+<section class="s" style="background:var(--soft)"><div class="wrap"><h2>What the figures on this site are</h2>
+<p style="max-width:68ch">Capability figures, capacities, lead times and any prices shown here describe what our network has done and what it can normally do. They are there to help you judge whether to talk to us. They are not a quotation and they are not an offer, and they will not match every job, because scope, material, code and schedule change what is possible.</p>
+<p style="max-width:68ch;margin-top:14px">Only a written quotation issued by Hylex for your scope binds us, and only on the terms written on it.</p>
+</div></section>
+
+<section class="s"><div class="wrap"><h2>Content</h2>
+<p style="max-width:68ch">The text, images and documents on this site belong to Hylex Energy Consulting or are used with permission. Read them, quote a line with a credit, send the link to a colleague. Do not republish a page, a document or a photograph as your own.</p>
+</div></section>
+
+<section class="s" style="background:var(--soft)"><div class="wrap"><h2>Availability and links</h2>
+<p style="max-width:68ch">We keep the site accurate and available, but we do not promise it is free of error or never offline. Where it links to another organisation, that is a pointer, not an endorsement, and what happens on their site is theirs.</p>
+</div></section>
+
+<section class="s"><div class="wrap"><h2>Law</h2>
+<p style="max-width:68ch">These terms are governed by the laws of the State of Texas.</p>
+<p style="max-width:68ch;margin-top:14px">Questions about anything here go to <a href="mailto:{EMAIL}" style="color:var(--green-t);font-weight:600">{EMAIL}</a>. How we handle information is set out on the <a href="privacy.html" style="color:var(--green-t);font-weight:600">privacy page</a>.</p>
+<p class="src">Last updated 12 November 2026.</p>
+</div></section>"""
+    return page("terms.html", "Terms of use | Hylex Energy Consulting",
+                "Terms of use for hylexenergy.com: what the capability figures and prices on the site are, what binds us, content ownership, availability and governing law.",
+                body, "")
+
+
 def notfound():
     body = (banner(['<a href="index.html">Home</a>', 'Not found'], "That page is not here",
                    "The link may be from an older version of this site. The sections below cover everything on it.", "404")
@@ -1379,6 +1479,7 @@ def main():
     urls = [home(), services(), engineering(), procurement(), capability(), network(),
             hub("china"), hub("vietnam"), hub("mexico"), digital(), industrial_ai(), checklist(),
             quality(), landed_cost(), about(), faq_page(), contact()]
+    urls += [privacy(), terms()]
     urls += insights()
     notfound()
 
