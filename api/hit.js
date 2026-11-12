@@ -12,12 +12,20 @@ const ok = () => new Response(null, { status: 204, headers: { "cache-control": "
 // Anything automated never becomes a visit. Search and AI crawlers are WELCOME on the site, robots.txt
 // invites them, they simply are not people and do not belong in the visitor log.
 const BOT = /bot|crawl|spider|slurp|headless|lighthouse|preview|facebookexternalhit|embedly|python|curl|wget|puppeteer|playwright|selenium|phantom|scrapy|axios|node-fetch|okhttp|java\/|go-http|libwww|httpclient|semrush|ahrefs|mj12|dotbot|petalbot|screaming frog|serpstat|dataforseo/i;
+// Our own visits are the biggest single source of error in the visitor numbers, and the error flatters,
+// so it survives. A normal browser on Alex's line cannot be fingerprinted: only the edge knows the IP.
+// Set HX_OWN_IPS in Vercel to a comma separated list. Unset, nothing changes.
+const OWN = new Set((process.env.HX_OWN_IPS || "").split(",").map((v) => v.trim()).filter(Boolean));
+const owned = () =>
+  new Response(null, { status: 204, headers: { "cache-control": "no-store", "set-cookie": "hxown=1; Path=/; Max-Age=7776000; SameSite=Lax" } });
 
 export async function POST(request) {
   let b;
   try { b = JSON.parse(await request.text()); } catch { return ok(); }
   const ua = request.headers.get("user-agent") || "";
   if (BOT.test(ua)) return ok();
+  const seenIp = (request.headers.get("x-forwarded-for") || "").split(",")[0].trim();
+  if (OWN.has(seenIp)) return owned();
   const clip = (v, n) => String(v || "").slice(0, n);
   const hit = {
     t: new Date().toISOString(),
@@ -27,6 +35,9 @@ export async function POST(request) {
     p: clip(b.p, 120), s: /^[a-z0-9]{6,16}$/.test(b.s || "") ? b.s : "",
     r: /^[a-z0-9]{4,16}$/.test(b.r || "") ? b.r : "",
     ref: clip(b.ref, 80), lang: b.lang === "zh" ? "zh" : "en", ua: clip(ua, 200),
+    // Where the visit came from when the referrer is stripped, which every AI surface does. Same field
+    // name, same validation and same values as usp-china.com, so one pass counts both sites.
+    src: /^[a-z0-9._-]{2,40}$/.test(b.src || "") ? b.src : "",
   };
   // Interest events (tapped email, started the inquiry form, opened chat...) ride the same queue.
   if (EVENTS.has(b.e)) hit.e = b.e;

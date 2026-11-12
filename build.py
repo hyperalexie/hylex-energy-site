@@ -87,8 +87,8 @@ EXTRA_CSS = r"""
 .sheet li:nth-child(n+3){border-top:1px solid var(--line)}}
 .sheet ol::before{content:"";position:absolute;left:25px;top:25px;bottom:30px;width:1px;background:var(--line-2)}
 .sheet ol::after{content:"";position:absolute;left:25px;top:24px;width:1px;background:var(--green);
-  height:0;transition:height 1.5s var(--e) .3s}
-section.s.in .sheet ol::after{height:calc(100% - 54px)}
+  height:calc(100% - 54px);transform:scaleY(0);transform-origin:50% 0;transition:transform 1.5s var(--e) .3s}
+section.s.in .sheet ol::after{transform:scaleY(1)}
 .sheet li{position:relative;padding:15px 0 15px 46px}
 .sheet li+li{border-top:1px solid var(--line)}
 .sheet li::before{content:"";position:absolute;left:21px;top:21px;width:9px;height:9px;background:var(--green);
@@ -286,8 +286,8 @@ def psrc(dark=False):
 FOOTER = f"""<footer><div class="wrap"><div class="tblock">
 <div><i>Program owner</i><b>Hylex Energy Consulting</b></div>
 <div><i>Head office</i><b>Energy Corridor, Houston, Texas</b></div>
-<div><i>Scope</i><b>Engineering · Procurement · Fabrication · Controls</b></div>
-<div><i>Fabrication hubs</i><b>China · Vietnam · Mexico</b></div>
+<div><i>Scope</i><b>Engineering, procurement, fabrication, controls</b></div>
+<div><i>Fabrication hubs</i><b>China, Vietnam, Mexico</b></div>
 </div><div class="fg">
 <div><b>What we do</b><a href="services.html">Fabrication programs</a><a href="engineering.html">Engineering</a><a href="procurement.html">Procurement</a><a href="landed-cost.html">Landed cost</a><a href="digital.html">Project controls</a></div>
 <div><b>Capability</b><a href="capability.html">Fabrication scope</a><a href="quality.html">Quality and verification</a><a href="capability.html#sectors">Sectors</a><a href="faq.html">FAQ</a></div>
@@ -498,7 +498,7 @@ LLMS_HEAD = f"""# Hylex Energy Consulting
 """
 
 CODES = ('<div class="codes"><span>Fabricated and tested to</span>'
-         '<b>ASME · API · PED · EN · ISO · NORSOK M-501 · ISO 12944</b></div>')
+         '<b>ASME</b><b>API</b><b>PED</b><b>EN</b><b>ISO</b><b>NORSOK M-501</b><b>ISO 12944</b></div>')
 
 
 # ---------------------------------------------------------------- pages
@@ -843,9 +843,9 @@ def network():
 
 <section class="s" style="background:var(--soft)"><div class="wrap"><div class="eb">Fabrication hubs</div><h2>Should the scope go to China, Vietnam or Mexico?</h2>
 <div class="pcards p3">
-<figure><img src="img-hub-china.jpg" alt="China fabrication and engineering hub" loading="lazy"><figcaption><b>China</b><p>Full fabrication, heavy yard and mega module assembly. Over 200,000 dia-inches a month and modules to 3,000 tons.</p><p style="margin-top:10px"><a href="hub-china.html" style="color:var(--green-d);font-weight:600">China hub ›</a></p></figcaption></figure>
-<figure><img src="img-structural.jpg" alt="Heavy structural module fabricated and painted for load out" loading="lazy"><figcaption><b>Vietnam</b><p>Heavy structural work of the kind the Vietnam yard runs, on a 195,000 m² yard with a 312 m private jetty. Tariff resilient.</p><p style="margin-top:10px"><a href="hub-vietnam.html" style="color:var(--green-d);font-weight:600">Vietnam hub ›</a></p></figcaption></figure>
-<figure><img src="img-hub-mexico.jpg" alt="Mexico fabrication hub at Monterrey" loading="lazy"><figcaption><b>Mexico</b><p>Monterrey spooling and coating, 1.5 hours from the Texas border, inside USMCA. Nearshore for North America.</p><p style="margin-top:10px"><a href="hub-mexico.html" style="color:var(--green-d);font-weight:600">Mexico hub ›</a></p></figcaption></figure>
+<figure><img src="img-hub-china.jpg" alt="China fabrication and engineering hub" loading="lazy"><figcaption><b>China</b><p>Full fabrication, heavy yard and mega module assembly. Over 200,000 dia-inches a month and modules to 3,000 tons.</p><p style="margin-top:10px"><a href="hub-china.html" style="color:var(--green-d);font-weight:600">China hub</a></p></figcaption></figure>
+<figure><img src="img-structural.jpg" alt="Heavy structural module fabricated and painted for load out" loading="lazy"><figcaption><b>Vietnam</b><p>Heavy structural work of the kind the Vietnam yard runs, on a 195,000 m² yard with a 312 m private jetty. Tariff resilient.</p><p style="margin-top:10px"><a href="hub-vietnam.html" style="color:var(--green-d);font-weight:600">Vietnam hub</a></p></figcaption></figure>
+<figure><img src="img-hub-mexico.jpg" alt="Mexico fabrication hub at Monterrey" loading="lazy"><figcaption><b>Mexico</b><p>Monterrey spooling and coating, 1.5 hours from the Texas border, inside USMCA. Nearshore for North America.</p><p style="margin-top:10px"><a href="hub-mexico.html" style="color:var(--green-d);font-weight:600">Mexico hub</a></p></figcaption></figure>
 </div></div></section>
 
 <section class="s"><div class="wrap"><div class="eb">Why three</div><h2>Why source across three regions instead of one?</h2>
@@ -868,7 +868,7 @@ def digital():
 
 <section class="s"><div class="wrap"><div class="eb">What you get</div><h2>What is reported from the shop floor, and where does it come from?</h2>
 <table><tbody>
-<tr><td>Progress and weld inch tracking</td><td>Fit up, welding and final check recorded by piece and by kilogram, read from the shop's own workbooks rather than a percentage someone types in</td></tr>
+<tr><td>Progress and weld inch tracking</td><td>Fit up, welding and final check recorded by piece and by kilogram, read from the shop’s own workbooks rather than a percentage someone types in</td></tr>
 <tr><td>Take off and quantities</td><td>Every sheet of the package read, spools and components counted, weighed and typed against the piping class, with conflicts raised before anyone prices them</td></tr>
 <tr><td>NDE and inspection</td><td>Inspection results, hold point releases and repair rates tracked against the ITP as the work happens</td></tr>
 <tr><td>Material traceability</td><td>Heat numbers, certificates and release notes tied to the piece, not filed separately and reconciled at the end</td></tr>
@@ -882,7 +882,7 @@ def digital():
 <figure class="wide"><img src="img-sys-takeoff.jpg" alt="Bid package take off with spools counted, weighed and typed against the piping class" loading="lazy">
 <figcaption><b>Take off from a bid package</b>A 69 page drawing set read sheet by sheet. Every spool typed, counted and weighed against the piping class, with the conflicts raised before pricing.</figcaption></figure>
 <figure><img src="img-sys-shopfloor.jpg" alt="Shop floor progress tracker by piece and by weight" loading="lazy">
-<figcaption><b>Shop floor</b>Progress by piece and by kilogram, fit up through final check, read from the shop's own workbooks.</figcaption></figure>
+<figcaption><b>Shop floor</b>Progress by piece and by kilogram, fit up through final check, read from the shop’s own workbooks.</figcaption></figure>
 <figure><img src="img-sys-pipeline.jpg" alt="Enquiry and package board tied to the mail threads" loading="lazy">
 <figcaption><b>Package tracking</b>Every package on one board, updated from the correspondence rather than by hand, with the response time on each.</figcaption></figure>
 </div></div></section>
@@ -911,7 +911,7 @@ def industrial_ai():
 <tr><td>RFQ intake</td><td>Inbound enquiries read, drawings sorted, scope summarised and filed to the job before anyone opens the mail</td></tr>
 <tr><td>Take off and estimating</td><td>Every sheet of a bid package read, spools and components counted and weighed, priced against your own past quotes and costs</td></tr>
 <tr><td>Pipeline and follow up</td><td>Every enquiry on one board, tied to its mail thread, with open offers and quiet accounts chased on schedule</td></tr>
-<tr><td>Shop floor</td><td>Fit up, welding and final check recorded by piece and by weight, from the shop's own workbooks</td></tr>
+<tr><td>Shop floor</td><td>Fit up, welding and final check recorded by piece and by weight, from the shop’s own workbooks</td></tr>
 <tr><td>Reporting</td><td>Pipeline, deadlines and progress in one daily brief instead of four spreadsheets</td></tr>
 </tbody></table></div></section>
 
@@ -923,7 +923,7 @@ def industrial_ai():
 <figure><img src="img-sys-pipeline.jpg" alt="Sales pipeline board tied to the mail threads" loading="lazy">
 <figcaption><b>Pipeline</b>Every enquiry on one board, updated from the mailbox rather than by hand, with first reply time on each card.</figcaption></figure>
 <figure><img src="img-sys-shopfloor.jpg" alt="Shop floor progress tracker by piece and by weight" loading="lazy">
-<figcaption><b>Shop floor</b>Progress by piece and by kilogram, fit up through final check, read from the shop's own workbooks.</figcaption></figure>
+<figcaption><b>Shop floor</b>Progress by piece and by kilogram, fit up through final check, read from the shop’s own workbooks.</figcaption></figure>
 </div></div></section>
 
 <section class="s" id="agent"><div class="wrap"><div class="eb">AI agent</div><h2>Can I run an AI agent on my own server instead of a cloud service?</h2>
@@ -1138,7 +1138,7 @@ QUALITY_STAGES = [
   ("Material traceability",
    "Material certificates are chased back to the heat number as the work proceeds. The workshops carry digital traceability on every spool, so each piece ties to its material rather than to a packing list."),
   ("Progress that can be checked",
-   "Progress comes by piece and by kilogram from the shop's own workbooks. Weld inch tracking, NDE results against the ITP and material status report in one picture across every hub."),
+   "Progress comes by piece and by kilogram from the shop’s own workbooks. Weld inch tracking, NDE results against the ITP and material status report in one picture across every hub."),
  ]),
  ("At handover", [
   ("The manufacturing record book",
@@ -1258,12 +1258,12 @@ def insights():
     posts = sorted(json.load(open("posts.json")), key=lambda p: p["date"], reverse=True)
     css = ('<style>.ig{display:grid;gap:18px}@media(min-width:800px){.ig{grid-template-columns:1fr 1fr}}'
            '.ic{display:block;border:1px solid var(--line);border-top:3px solid var(--green);background:var(--soft);padding:24px}'
-           '.ic h3{font-size:22px;margin:8px 0 10px}.ic p{color:var(--mute);margin:0 0 12px}.ic span{font-weight:600;color:var(--green-d)}'
+           '.ic h2{font-size:22px;letter-spacing:-.012em;line-height:1.14;margin:8px 0 10px}.ic p{color:var(--mute);margin:0 0 12px}.ic span{font-weight:600;color:var(--green-d)}'
            '.art p{font-size:18px;line-height:1.75;color:#2a3135;max-width:760px}'
            '.art p.byl{font-size:14px;color:var(--mute);border-bottom:1px solid var(--line);padding-bottom:16px;margin:0 0 26px}</style>')
     cards = "".join(
         f'<a class="ic" href="insight-{p["slug"]}.html"><div class="eb">{p["date"]}</div>'
-        f'<h3>{e(p["title"])}</h3><p>{e(p["summary"])}</p><span>Read ›</span></a>' for p in posts)
+        f'<h2>{e(p["title"])}</h2><p>{e(p["summary"])}</p><span>Read</span></a>' for p in posts)
     body = (banner(['<a href="index.html">Home</a>', 'Insights'], "Notes from the desk",
                    "Sourcing fabricated equipment from Asia, landed price, reading a bid package, and what the project control systems actually do.", "Insights")
             + css + f'<section class="s"><div class="wrap">{psrc()}<div class="ig" style="margin-top:22px">{cards}</div></div></section>'
@@ -1301,8 +1301,8 @@ def notfound():
     body = (banner(['<a href="index.html">Home</a>', 'Not found'], "That page is not here",
                    "The link may be from an older version of this site. The sections below cover everything on it.", "404")
             + """<section class="s"><div class="wrap"><div class="doors">
-<div class="door"><div class="eb">What we do</div><h3>Fabrication managed end to end</h3><p>Engineering, procurement, fabrication delivery and project controls for EPCs and owners.</p><div class="lk"><a href="services.html">What we do ›</a><a href="capability.html">Capability ›</a></div></div>
-<div class="door"><div class="eb">Global network</div><h3>China, Vietnam and Mexico</h3><p>Three fabrication hubs and a Houston headquarters holding the client interface.</p><div class="lk"><a href="network.html">The network ›</a><a href="contact.html">Contact ›</a></div></div>
+<div class="door"><h3>Fabrication managed end to end</h3><p>Engineering, procurement, fabrication delivery and project controls for EPCs and owners.</p><div class="lk"><a href="services.html">What we do</a><a href="capability.html">Capability</a></div></div>
+<div class="door"><h3>China, Vietnam and Mexico</h3><p>Three fabrication hubs and a Houston headquarters holding the client interface.</p><div class="lk"><a href="network.html">The network</a><a href="contact.html">Contact</a></div></div>
 </div></div></section>""")
     return page("404.html", "Page not found | Hylex Energy Consulting",
                 "That page is not on this site. Global fabrication, procurement and project delivery from Hylex Energy Consulting.", body, "")
