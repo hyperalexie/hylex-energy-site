@@ -364,6 +364,54 @@ def img_dims(src):
     return _DIM[src]
 
 
+_WEBP = {}
+
+
+def has_webp(src):
+    """True when a WebP twin of this image is on disk."""
+    if src not in _WEBP:
+        alt = os.path.splitext(src)[0] + ".webp"
+        _WEBP[src] = os.path.isfile(os.path.join(os.path.dirname(os.path.abspath(__file__)), alt))
+    return _WEBP[src]
+
+
+def make_webp():
+    """Write a WebP twin of every photo. 12 Nov audit: /capability shipped 723 KB of JPEG across
+    eight images, twice the weight of any other page. Recompressing the JPEGs saves 4 percent
+    because they are already tight; WebP takes the same eight to 521 KB with no visible change.
+    The JPEGs stay on disk, so reverting is one edit to to_webp."""
+    try:
+        from PIL import Image
+    except Exception:
+        print("  PIL missing, WebP skipped")
+        return
+    import glob
+    here = os.path.dirname(os.path.abspath(__file__))
+    made = 0
+    for src in sorted(glob.glob(os.path.join(here, "img-*.jpg"))) + [os.path.join(here, "hylex-logo.png")]:
+        if not os.path.isfile(src):
+            continue
+        dst = os.path.splitext(src)[0] + ".webp"
+        if os.path.isfile(dst) and os.path.getmtime(dst) >= os.path.getmtime(src):
+            continue
+        with Image.open(src) as im:
+            im.save(dst, "WEBP", quality=80 if src.endswith(".jpg") else 88, method=6)
+        made += 1
+    if made:
+        print(f"  {made} WebP written")
+
+
+def to_webp(doc):
+    """Point every <img> at its WebP twin where one exists. Only <img> tags: the og:image and the
+    favicons are left alone because social scrapers and older icon code want the original."""
+    def fix(tag):
+        def swap(m):
+            src = m.group(2) + "." + m.group(3)
+            return m.group(1) + m.group(2) + ".webp" + m.group(4) if has_webp(src) else m.group(0)
+        return re.sub(r'(src=")([^"]+?)\.(jpg|png)(")', swap, tag)
+    return re.sub(r'<img\b[^>]*>', lambda m: fix(m.group(0)), doc)
+
+
 def add_img_dims(doc):
     """Add width and height to any <img> that has none. 29 Oct audit: 21 images shipped without
     them, so every one of them reserved no space and shifted the layout as it loaded."""
@@ -458,6 +506,7 @@ def page(fn, title, desc, body, active, ld=None):
 </body></html>"""
     doc = re.sub(r'href="([a-z0-9-]+)\.html(#[^"]*)?"', lambda m: 'href="/' + ('' if m.group(1) == 'index' else m.group(1)) + (m.group(2) or '') + '"', doc)
     doc = add_img_dims(doc)
+    doc = to_webp(doc)
     open(fn, "w").write(doc)
     return url
 
@@ -1326,6 +1375,7 @@ def lastmod(url):
 
 
 def main():
+    make_webp()
     urls = [home(), services(), engineering(), procurement(), capability(), network(),
             hub("china"), hub("vietnam"), hub("mexico"), digital(), industrial_ai(), checklist(),
             quality(), landed_cost(), about(), faq_page(), contact()]
@@ -1361,7 +1411,7 @@ def main():
                 {"key": "Strict-Transport-Security", "value": "max-age=31536000"},
                 {"key": "Content-Security-Policy", "value": csp},
             ]},
-            {"source": "/(img-.*|hylex-logo.png|og-card.png|favicon.ico)", "headers": [
+            {"source": "/(img-.*|hylex-logo\\..*|og-card.png|favicon.ico)", "headers": [
                 {"key": "Cache-Control", "value": "public, max-age=2592000"}]},
             {"source": "/sitemap.xml", "headers": [
                 {"key": "Content-Type", "value": "text/xml; charset=utf-8"},

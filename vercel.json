@@ -32,7 +32,7 @@
       ]
     },
     {
-      "source": "/(img-.*|hylex-logo.png|og-card.png|favicon.ico)",
+      "source": "/(img-.*|hylex-logo\\..*|og-card.png|favicon.ico)",
       "headers": [
         {
           "key": "Cache-Control",

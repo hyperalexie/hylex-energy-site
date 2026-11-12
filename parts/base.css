@@ -6,7 +6,7 @@
 :root{
   --ink:#0B0F10; --ink-2:#161D1E; --ink-3:#28302F;
   --paper:#ffffff; --paper-2:#F4F6F5; --paper-3:#ECEFEE;
-  --body:#2A3432; --mute:#5C6764; --faint:#697572;
+  --body:#2A3432; --mute:#5C6764; --faint:#677370;
   --line:#E2E7E5; --line-2:#CFD6D3; --line-dk:rgba(255,255,255,.13);
   --green:#00C46A;            /* signal. fills, rules, nodes, never text on white */
   --green-t:#00753F;          /* text green on light, AA */
