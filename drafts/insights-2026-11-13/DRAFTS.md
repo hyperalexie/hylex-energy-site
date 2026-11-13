@@ -1,19 +1,20 @@
 # Five insight drafts for hylexenergy.com
 
-Written 13 November 2026. **Drafts. Nothing is published.** Publishing means moving an entry from
-`posts-draft.json` into `site-repo/posts.json` and running the build, which is one step: the post
-renderer now understands subheadings, bullet lists and the page links used here.
+Written 13 November 2026, revised the same evening on Alex's review. **Drafts. Nothing is published.**
+Publishing means moving an entry from `posts-draft.json` into `site-repo/posts.json` and running the
+build, which is one step: the post renderer now understands subheadings, bullet lists and page links.
 
-Every fact comes from a page already on the site. No case studies, no client names, no new numbers.
-The first draft answers the one buyer question already showing in Search Console.
+Every fact comes from a page already on the site. No case studies, no client names, no new numbers,
+and no claim about how many times a duty rate has moved. The first draft answers the one buyer
+question already showing in Search Console.
 
 | # | Title | Words | Lands on |
 |---|---|---|---|
-| 1 | Which manufacturers can handle fabrication, sourcing and logistics for energy projects? | 767 | /services, /contact |
-| 2 | How do you compare a landed price from Asia with a local quote? | 563 | /landed-cost, /contact |
+| 1 | Which manufacturers can handle fabrication, sourcing and logistics for energy projects? | 769 | /services, /contact |
+| 2 | How do you compare a landed price from Asia with a local quote? | 564 | /landed-cost, /contact |
 | 3 | How do you manage a fabrication program running in another country? | 529 | /digital, /contact |
 | 4 | How is QA, NDE and FAT handled on fabrication you cannot visit? | 545 | /quality, /contact |
-| 5 | Asia or Mexico: how do you choose where to fabricate? | 532 | /network, /contact |
+| 5 | Asia or Mexico: how do you choose where to fabricate? | 562 | /network, /contact |
 
 Proposed URL for each is `/insight-<slug>`.
 
@@ -22,9 +23,9 @@ Proposed URL for each is `/insight-<slug>`.
 
 ## 1. Which manufacturers can handle fabrication, sourcing and logistics for energy projects?
 
-`/insight-fabrication-sourcing-and-logistics-one-party` · 767 words · links to /services, /contact
+`/insight-fabrication-sourcing-and-logistics-one-party` · 769 words · links to /services, /contact
 
-*Summary:* Almost no single workshop covers all three. What covers them is one party that owns the sourcing, the fabrication and the delivery across several workshops and answers for all of it.
+**Summary.** Almost no single workshop covers all three. What covers them is one party that owns the sourcing, the fabrication and the delivery across several workshops and answers for all of it.
 
 Almost no single manufacturer does. A workshop fabricates. It does not qualify its own vendors, witness its own inspections, or answer for what lands on your site. What covers all three is one party that owns sourcing, fabrication and logistics across several workshops and reports on them as one job.
 
@@ -42,7 +43,7 @@ Logistics is export packing and preservation, the inland leg to the port, ocean 
 
 ### Why does a single workshop rarely cover all three?
 
-A workshop is paid to fabricate, and its accountability stops at its own gate, usually ex works. Ask it to qualify a valve supplier it has never used, or to carry the duty exposure on a tariff line that moved twice this year, and you are asking it to take a risk it has not priced and cannot control.
+A workshop is paid to fabricate, and its accountability stops at its own gate, usually ex works. Ask it to qualify a valve supplier it has never used, or to carry the duty exposure on a tariff line that can change between quote and delivery, and you are asking it to take a risk it has not priced and cannot control.
 
 The same is true in reverse. A freight forwarder will move anything you hand it and will not tell you that the record book is incomplete. A third party inspection agency will witness what the inspection and test plan tells it to witness and will not tell you the plan was written too late to carry the hold points that mattered.
 
@@ -85,12 +86,12 @@ That means scope is placed where the capacity, the trade position and the schedu
 
 ## 2. How do you compare a landed price from Asia with a local quote?
 
-`/insight-landed-price-from-asia` · 563 words · links to /landed-cost, /contact
+`/insight-landed-price-from-asia` · 564 words · links to /landed-cost, /contact
 
 **Note:** this one replaces the existing 258 word post at the same slug. Same slug, so the URL and anything Google already
 knows about it carry over. Say if you would rather keep both.
 
-*Summary:* A shop quote and a delivered price are different numbers. Here is how to put an import offer and a local quote on one basis before anyone compares them.
+**Summary.** A shop quote and a delivered price are different numbers. Here is how to put an import offer and a local quote on one basis before anyone compares them.
 
 Put both offers on the same basis first. A shop in Asia quotes ex works or FOB. A local fabricator usually quotes delivered. Until the import offer carries packing, freight, duty, brokerage, inland delivery and inspection, the two numbers are not comparable, and the gap between them is where budgets go wrong.
 
@@ -101,7 +102,7 @@ The arithmetic is not difficult. What makes it go wrong is that the missing line
 
 Eight lines sit between the shop and your site: the ex works price itself, packing and preservation, inland transport and port charges, ocean freight and insurance, United States duty, customs brokerage and entry, inland delivery from the port, and inspection and documentation.
 
-Two of them move more than people expect. Packing and freight move with the shape of the item rather than its value, so out of gauge and heavy lift pieces change that line far more than the steel price does. Duty moves with policy, and the rates changed several times during 2026, which is why the duty basis and the date it was taken belong on the face of the offer rather than inside a rate.
+Two of them move more than people expect. Packing and freight move with the shape of the item rather than its value, so out of gauge and heavy lift pieces change that line far more than the steel price does. Duty moves with policy, and the rates can change between quote and delivery, which is why the duty basis and the date it was taken belong on the face of the offer rather than inside a rate.
 
 
 ### What has to be checked per shipment?
@@ -138,7 +139,7 @@ That is a scope by scope answer, not a country by country one, which is why a pr
 
 `/insight-managing-an-overseas-fabrication-program` · 529 words · links to /digital, /contact
 
-*Summary:* The control is not visiting the shop. It is what is agreed before award and what gets reported, by piece and by weight, from the shop's own records.
+**Summary.** The control is not visiting the shop. It is what is agreed before award and what gets reported, by piece and by weight, from the shop's own records.
 
 You manage it with what was agreed before award and with what gets reported afterwards. The shop is qualified against your specification, the inspection and test plan with its hold points is settled before the first cut, and progress comes by piece and by kilogram out of the shop's own workbooks. Visits confirm that picture. They do not create it.
 
@@ -184,7 +185,7 @@ If that package is complete at handover, the fabrication stops being yours to ma
 
 `/insight-qa-nde-fat-on-imported-fabrication` · 545 words · links to /quality, /contact
 
-*Summary:* Someone has to stand in the shop on your behalf, under a plan agreed before the first cut. Here is who does what, and what the evidence looks like.
+**Summary.** Someone has to stand in the shop on your behalf, under a plan agreed before the first cut. Here is who does what, and what the evidence looks like.
 
 Someone stands in the shop on your behalf, under a plan written before the first cut. The shop is qualified against your specification before award, the inspection and test plan sets the hold and witness points, and those points are attended by your representative or by a third party inspection agency appointed alongside. The evidence is the record book.
 
@@ -230,9 +231,9 @@ The common failure here is not a bad weld. It is a certificate scope that does n
 
 ## 5. Asia or Mexico: how do you choose where to fabricate?
 
-`/insight-asia-or-mexico-where-to-fabricate` · 532 words · links to /network, /contact
+`/insight-asia-or-mexico-where-to-fabricate` · 562 words · links to /network, /contact
 
-*Summary:* Shop rate is rarely the deciding line. Freight time, tariff exposure, customs complexity and the shape of the package usually decide it before price does.
+**Summary.** Shop rate is rarely the deciding line. Freight time, tariff exposure, customs complexity and the shape of the package usually decide it before price does.
 
 Decide on the package, not the country. Asia usually wins where fabrication content is high and the piece is heavy or repetitive. Mexico usually wins where freight time, customs complexity or tariff exposure dominates, because Monterrey sits an hour and a half from the Texas border and inside USMCA. Shop rate is rarely the line that decides it.
 
@@ -244,6 +245,8 @@ China carries the heavy engineering and the modularisation: pipe spooling with a
 Vietnam covers heavy structural fabrication, modular assembly and integrated process units, with a 195,000 m2 yard, 31,000 m2 of covered workshops, 260 t gantry cranes and a 312 m private jetty with 10,000 DWT load out. It also gives an alternative trade position inside the same program.
 
 Mexico gives pipe spooling and industrial coating close to the border: 4,000 to 5,000 spools a month on a single shift, 34,000 factored dia-inches a week, an 11 hectare yard with 29,700 m2 covered, and a 100,000 sq ft coating facility with four blasting booths.
+
+Those are nameplate capacities declared by the partner workshops and checked on audit. They are capacity available to your program, not Hylex output, and Hylex does not own the yards.
 
 
 ### When does the nearshore route win?

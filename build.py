@@ -599,7 +599,7 @@ ANSWERS = {
   "two sit eight cost lines plus four things that have to be confirmed for each shipment. It is for "
   "estimators and procurement leads comparing an import offer against a local quote.", [
    "The eight lines: ex works, packing and preservation, inland transport and port charges, ocean freight and insurance, US duty, brokerage and entry, inland delivery, inspection and documentation",
-   "US duty rates moved several times in 2026, so the basis and its date belong on the face of the offer",
+   "Duty rates can change between quote and delivery, so the basis and its date belong on the face of the offer",
    "Out of gauge and heavy lift items move the packing and freight lines more than the steel price does",
    "Compare on one basis: same scope, same inspection level, same delivery date, stated validity with a tariff clause"]),
 
@@ -1445,7 +1445,7 @@ LANDED_CONFIRM = [
  ("The basis the duty applies to",
   "Whether duty is calculated on the steel content or on the full entered value changes the number materially on a fabricated item. This is confirmed per package rather than assumed."),
  ("The rate, on a date",
-  "Duty and tariff rates on steel and derivative products have changed more than once in 2026. Any figure is quoted with its source and the date it was taken, and your customs broker confirms it before award."),
+  "Duty and tariff rates on steel and derivative products can change between quote and delivery. Any figure is quoted with its source and the date it was taken, and your customs broker confirms it before award."),
 ]
 
 LANDED_Q = [
@@ -1476,7 +1476,7 @@ def landed_cost():
 <section class="s" style="background:var(--soft)"><div class="wrap"><div class="eb">To confirm</div>
 <h2>What moves, and is confirmed per shipment</h2>
 <p style="max-width:760px;color:var(--mute)">Hylex does not publish a duty rate on this page. Rates on steel and derivative
-products have moved more than once in 2026, and a number printed on a web page is the wrong place to take one from. These are
+products can change between quote and delivery, and a number printed on a web page is the wrong place to take one from. These are
 the four things that decide the figure for your package.</p>
 <div class="nlist" style="margin-top:18px">{conf}</div></div></section>
 
