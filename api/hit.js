@@ -16,6 +16,17 @@ const BOT = /bot|crawl|spider|slurp|headless|lighthouse|preview|facebookexternal
 // so it survives. A normal browser on Alex's line cannot be fingerprinted: only the edge knows the IP.
 // Set HX_OWN_IPS in Vercel to a comma separated list. Unset, nothing changes.
 const OWN = new Set((process.env.HX_OWN_IPS || "").split(",").map((v) => v.trim()).filter(Boolean));
+// A home IPv6 address rotates, and the two forms of the same address are not the same string, so an
+// exact match alone misses. Compare IPv6 on its /64, which is the part the ISP keeps stable, and trust
+// the hxown cookie once it has been set: that survives any rotation (13 Nov).
+const v6net = (v) => (v.includes(":") ? v.toLowerCase().split(":").slice(0, 4).join(":") : null);
+const OWN6 = new Set([...OWN].map(v6net).filter(Boolean));
+const isOwn = (ip) => {
+  if (!ip) return false;
+  if (OWN.has(ip)) return true;
+  const n = v6net(ip);
+  return !!n && OWN6.has(n);
+};
 const owned = () =>
   new Response(null, { status: 204, headers: { "cache-control": "no-store", "set-cookie": "hxown=1; Path=/; Max-Age=7776000; SameSite=Lax" } });
 
@@ -24,8 +35,9 @@ export async function POST(request) {
   try { b = JSON.parse(await request.text()); } catch { return ok(); }
   const ua = request.headers.get("user-agent") || "";
   if (BOT.test(ua)) return ok();
+  if (/(?:^|;\s*)hxown=1(?:;|$)/.test(request.headers.get("cookie") || "")) return ok();
   const seenIp = (request.headers.get("x-forwarded-for") || "").split(",")[0].trim();
-  if (OWN.has(seenIp)) return owned();
+  if (isOwn(seenIp)) return owned();
   const clip = (v, n) => String(v || "").slice(0, n);
   const hit = {
     t: new Date().toISOString(),

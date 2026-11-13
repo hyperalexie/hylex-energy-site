@@ -14,6 +14,13 @@ SITE = "https://www.hylexenergy.com"
 EMAIL = "amac@hylexenergy.com"
 TEL_US = "+1 (281) 789-0699"
 TEL_CN = "+86 183 2278 0729"
+# Entity signals (2026-11-13). The founder name is the canonical Hylex one from EMAIL-SIGNATURE.md,
+# which is what every Hylex email has carried since 25 Oct. No job title: nothing published states one.
+FOUNDER = "Alex Mac"
+LI_COMPANY = "https://www.linkedin.com/company/hylex-energy-consulting/"
+LI_PERSON = "https://www.linkedin.com/in/alex-mcintosh-259a81b1/"
+ORG_ID = SITE + "/#org"
+PERSON_ID = SITE + "/about#founder"
 e = html.escape
 TODAY = datetime.date.today().isoformat()
 
@@ -40,6 +47,19 @@ TAIL = open("parts/tail.html").read()
 FORM = open("parts/form.html").read()
 
 EXTRA_CSS = r"""
+/* ============ answer first block (13 Nov) ============
+   A buyer, and an assistant answering for a buyer, needs the plain answer before the argument.
+   One block type, same on every page that has it, built from the page's own published facts. */
+.ansb{background:var(--soft);border-bottom:1px solid var(--line)}
+.ansb .wrap{padding-top:clamp(24px,2.4vw,34px);padding-bottom:clamp(24px,2.4vw,34px)}
+.ansb p.lead{font-size:clamp(17px,1.4vw,19px);line-height:1.6;color:var(--body);margin:0;max-width:78ch}
+.ansb h2{font-size:15.5px;font-weight:600;color:var(--faint);margin:22px 0 0;letter-spacing:0}
+.ansb ul{list-style:none;margin:8px 0 0;padding:0;display:grid;gap:0;border-top:1px solid var(--line)}
+@media(min-width:780px){.ansb ul{grid-template-columns:1fr 1fr;gap:0 34px}}
+.ansb li{font-size:15.5px;line-height:1.5;color:var(--body);padding:12px 0;border-bottom:1px solid var(--line);
+  display:flex;gap:11px;align-items:flex-start}
+.ansb li::before{content:"";flex:0 0 auto;width:6px;height:6px;margin-top:7px;background:var(--green)}
+
 /* ============ home hero: the program traveller ============ */
 .xh2{background:var(--paper);border-bottom:1px solid var(--line);position:relative;overflow:hidden}
 .xh2::before{content:"";position:absolute;inset:0;pointer-events:none;
@@ -285,7 +305,7 @@ def psrc(dark=False):
 
 FOOTER = f"""<footer><div class="wrap"><div class="tblock">
 <div><i>Program owner</i><b>Hylex Energy Consulting</b></div>
-<div><i>Head office</i><b>Energy Corridor, Houston, Texas</b></div>
+<div><i>Head office</i><b>Energy Corridor, Houston TX</b></div>
 <div><i>Scope</i><b>Engineering, procurement, fabrication, controls</b></div>
 <div><i>Fabrication hubs</i><b>China, Vietnam, Mexico</b></div>
 </div><div class="fg">
@@ -340,7 +360,7 @@ def breadcrumb_ld(fn):
 def service_ld(name, desc, path):
     return {"@context": "https://schema.org", "@type": "Service", "name": name, "description": desc,
             "serviceType": name, "url": SITE + path,
-            "provider": {"@type": "Organization", "name": "Hylex Energy Consulting", "url": SITE + "/"},
+            "provider": {"@id": ORG_ID},
             # Australia dropped 4 Nov: nothing on the site supports it and structured data is a claim
             "areaServed": [{"@type": "Country", "name": c} for c in
                            ("United States", "Mexico", "China", "Vietnam")]}
@@ -348,6 +368,29 @@ def service_ld(name, desc, path):
 
 
 PAGE_INDEX = []
+
+# llms-full.txt (2026-11-13). The full plain text of the pages a buyer or an assistant would need to
+# answer a real question. Order is the order a reader needs it in, not the build order.
+LLMS_FULL = ["index.html", "services.html", "engineering.html", "procurement.html", "landed-cost.html",
+             "digital.html", "capability.html", "quality.html", "industrial-ai.html", "network.html",
+             "hub-china.html", "hub-vietnam.html", "hub-mexico.html", "faq.html", "about.html",
+             "contact.html"]
+PAGE_TEXT = []
+
+
+def plain(body):
+    """Readable plain text from a page body. Headings keep their own line, lists keep one item a line."""
+    t = re.sub(r"(?is)<(script|style|noscript)\b.*?</\1>", " ", body)
+    t = re.sub(r"(?i)<br\s*/?>", "\n", t)
+    t = re.sub(r"(?i)</(h[1-6]|p|li|div|section|tr|ul|ol|table)>", "\n", t)
+    t = re.sub(r"(?i)<(h[1-6])\b[^>]*>", "\n", t)
+    t = re.sub(r"(?i)<li\b[^>]*>", "- ", t)
+    t = re.sub(r"<[^>]+>", " ", t)
+    t = html.unescape(t)
+    t = re.sub(r"[ \t\xa0]+", " ", t)
+    t = "\n".join(ln.strip(" -\u00b7") if ln.strip() in ("-", "\u00b7") else ln.strip() for ln in t.split("\n"))
+    t = re.sub(r"\n{3,}", "\n\n", t)
+    return t.strip()
 
 _DIM = {}
 
@@ -472,9 +515,16 @@ SEO = {
 
 def page(fn, title, desc, body, active, ld=None):
     title, desc = SEO.get(fn, (title, desc))
+    a = ANSWERS.get(fn)
+    if a:
+        i = body.find("</section>")
+        assert i > -1, "answer block needs a banner section to sit under: " + fn
+        body = body[:i + 10] + "\n" + answer_block(*a) + body[i + 10:]
     url = f"{SITE}/" + ("" if fn == "index.html" else fn.replace(".html", ""))
     if fn != "404.html":
         PAGE_INDEX.append((title, desc, url))
+    if fn in LLMS_FULL:
+        PAGE_TEXT.append((LLMS_FULL.index(fn), title, url, plain(body)))
     blocks = list(ld or [])
     bc = breadcrumb_ld(fn)
     if bc:
@@ -509,6 +559,128 @@ def page(fn, title, desc, body, active, ld=None):
     doc = to_webp(doc)
     open(fn, "w").write(doc)
     return url
+
+
+ANSWERS = {
+ "services.html": (
+  "Hylex runs the fabrication program for EPC companies and asset owners buying fabricated equipment "
+  "they will not be standing next to. One party owns shop readiness, sourcing, QA and NDE, the "
+  "documentation and the freight, and reports on all of it. It suits a project team that would "
+  "otherwise have to add procurement, inspection and fabrication specialists to its own staff.", [
+   "Four parts: fabrication program management, procurement and vendor ownership, technical and QA oversight, project controls and reporting",
+   "Houston holds the client interface, engineering coordination, procurement and QA",
+   "Fabrication hubs in China, Vietnam and Mexico carry the capacity, the yards and the load out",
+   "Every enquiry is read by a principal and answered inside one working day"]),
+
+ "engineering.html": (
+  "Engineering for equipment that will be built in a workshop on the other side of the world. Hylex "
+  "covers front end studies, 3D modelling, detailed design and the as built record, so the output is "
+  "documentation a fabricator can build from rather than a design reworked at the shop. It is for EPC "
+  "and owner teams who want design and fabrication held by the same party.", [
+   "Front end design, 3D modelling, detailed design, process, mechanical and structural, as built and lifecycle",
+   "Pressure vessel and heat exchanger design to ASME, EN and PED",
+   "PDMS, SmartPlant and E3D, with clash detection and routing optimisation",
+   "Piping isometrics, structural fabrication drawings, equipment layouts and installation schematics"]),
+
+ "procurement.html": (
+  "Hylex sources material and equipment for a project out of China, Vietnam and Mexico and carries the "
+  "whole process, from material requisition to the documentation that arrives with the goods. Vendor "
+  "qualification, audits, negotiation, expediting, inspection coordination and logistics sit with one "
+  "party. It is for procurement teams that want the regional access without running the RFPs and the "
+  "shop audits themselves.", [
+   "Vendor qualification, auditing, commercial negotiation and compliance verification",
+   "Expediting, inspection coordination and logistics planning in one managed process",
+   "Prequalified vendor base compliant with ASME, API, PED and IEC",
+   "Direct relationships with steel mills, foundries, valve and instrumentation suppliers"]),
+
+ "landed-cost.html": (
+  "This is the cost build up Hylex prices imported fabrication on, written out so a project can check "
+  "an offer line by line. A shop quotes ex works. A project pays delivered to site, and between the "
+  "two sit eight cost lines plus four things that have to be confirmed for each shipment. It is for "
+  "estimators and procurement leads comparing an import offer against a local quote.", [
+   "The eight lines: ex works, packing and preservation, inland transport and port charges, ocean freight and insurance, US duty, brokerage and entry, inland delivery, inspection and documentation",
+   "US duty rates moved several times in 2026, so the basis and its date belong on the face of the offer",
+   "Out of gauge and heavy lift items move the packing and freight lines more than the steel price does",
+   "Compare on one basis: same scope, same inspection level, same delivery date, stated validity with a tariff clause"]),
+
+ "digital.html": (
+  "Project controls for fabrication running in more than one country. Progress is reported by piece and "
+  "by weight out of the shop's own workbooks, with NDE results read against the inspection and test "
+  "plan, so a program in three countries reads as one picture. It is for project managers currently "
+  "reconciling a separate spreadsheet from every shop.", [
+   "Fit up, welding and final check recorded by piece and by kilogram",
+   "NDE results reported against the ITP, so an examination that did not happen is visible",
+   "Material certificates tied back to the heat number as the work proceeds",
+   "Digital manufacturing record book and as built data at handover"]),
+
+ "capability.html": (
+  "What the workshops in the Hylex network can build: pipe spools, pressure vessels and columns, "
+  "structural steel and platework, and pre assembled modules. Every figure on this page is nameplate "
+  "capacity declared by the partner workshops and checked on audit, which means capacity available to "
+  "a Hylex managed program rather than Hylex output. It is for engineers checking whether a package "
+  "fits the network before they send it.", [
+   "Pipe spooling with CNC cutting and beveling, automated welding, hydrotesting and digital traceability on every spool",
+   "Pressure vessels, exchangers and columns, ASME, PED and API certified fabrication and testing",
+   "Structural steel and platework: pipe racks, structures and platforms, with load out quays",
+   "Pre assembled modules and complete process packages",
+   "Fabricated and tested to ASME, API, PED, EN, ISO, NORSOK M-501 and ISO 12944"]),
+
+ "quality.html": (
+  "Quality control on fabrication nobody from your team is standing next to. The shop is qualified "
+  "against your specification before award, the inspection and test plan with its hold points is agreed "
+  "before the first cut, and those points are attended by Hylex or by a third party appointed alongside. "
+  "It is for owners and EPCs who need the evidence to leave with the steel.", [
+   "Shop qualification against your specification before award, not against a capability statement",
+   "WPS and PQR reviewed and accepted by Hylex, with the qualification records staying with the manufacturer",
+   "VT, MT, PT, RT, UT and PMI against the agreed ITP, hold points and FAT witnessed on your behalf",
+   "A third party inspection agency can be appointed alongside at your option",
+   "Record book at handover: material certificates, WPS and PQR, the signed ITP with its NDE reports, hydrotest and FAT records, dimensional and coating records, as built drawings"]),
+
+ "industrial-ai.html": (
+  "A separate line of work from the fabrication programs. Hylex builds the estimating, RFQ intake, "
+  "pipeline and shop floor systems it runs its own desk on, and sets the same systems up for "
+  "fabricators, suppliers and distributors on their own servers. It is for an industrial business that "
+  "wants these systems on its own infrastructure rather than another subscription.", [
+   "RFQ intake, take off and estimating, pipeline and follow up, shop floor recording, daily reporting",
+   "Bid packages read sheet by sheet, with spools and components counted and weighed",
+   "Priced against your own past quotes and costs rather than a generic rate book",
+   "A private agent on your own server, so the data stays inside the business"]),
+
+ "hub-china.html": (
+  "China is the backbone of the network: pipe spooling, vessels, structural steel and modularisation at "
+  "a scale that is hard to match elsewhere. It carries the heavy engineering and the module work, and "
+  "it is the route most packages take unless tariff exposure or schedule points somewhere else.", [
+   "Pipe spooling with automated cutting, welding and hydrotesting, full digital traceability",
+   "Vessels and exchangers to 8 m diameter and 150 mm wall, single units over 300 tons",
+   "ASME, PED and API certified fabrication and testing",
+   "Large scale pipe racks, modules and steel frameworks"]),
+
+ "hub-vietnam.html": (
+  "Vietnam covers heavy structural fabrication, modular assembly and integrated process units, with its "
+  "own deep water load out. It gives an EPC an alternative to China based supply inside the same "
+  "program, which matters when the risk is tariff exposure or a trade decision rather than the welding.", [
+   "195,000 m2 yard with 31,000 m2 of covered workshops and 22 m hook height in the assembly bays",
+   "260 t heavy lift gantry crane capacity",
+   "312 m private jetty, 10,000 DWT load out, 20 t per m2 quay bearing",
+   "Structural steel over 20,000 tons a year and pipe spooling over 180,000 dia-inches a year",
+   "Process skids and modular units, over 60 units a year"]),
+
+ "hub-mexico.html": (
+  "Monterrey gives a North American project pipe spooling and industrial coating capacity an hour and a "
+  "half from the Texas border, inside USMCA. It is the nearshore route when customs complexity, freight "
+  "time or tariff exposure decides the sourcing rather than the shop rate.", [
+   "4,000 to 5,000 spools a month on a single shift, 34,000 factored dia-inches a week",
+   "11 hectare yard with 29,700 m2 of covered production space",
+   "100,000 sq ft coating facility with four blasting booths",
+   "CNC cutting and beveling, multi process and automated welding, NDE and heat treatment",
+   "Spoolgen detailing with SAM material tracking and allocation"]),
+}
+
+
+def answer_block(lead, facts):
+    return ('<section class="ansb"><div class="wrap">'
+            f'<p class="lead">{e(lead)}</p><h2>Key facts</h2><ul>'
+            + "".join(f"<li>{e(x)}</li>" for x in facts) + "</ul></div></section>")
 
 
 def banner(crumb, h1, p, eyebrow):
@@ -637,17 +809,21 @@ def home():
 
 {end_band("Send us the scope", "Drawings, datasheets and specification. We reply within one working day.")}"""
     ld = [
-        {"@context": "https://schema.org", "@type": "Organization", "name": "Hylex Energy Consulting",
-         "alternateName": "Hylex Energy",
+        {"@context": "https://schema.org", "@type": "Organization", "@id": ORG_ID,
+         "name": "Hylex Energy Consulting", "alternateName": "Hylex Energy",
+         "sameAs": [LI_COMPANY],
+         "founder": {"@type": "Person", "@id": PERSON_ID, "name": FOUNDER,
+                     "url": SITE + "/about", "sameAs": [LI_PERSON]},
          # logo is the wordmark, not the 512 px app icon. streetAddress dropped: "Energy Corridor" is a
          # district, not a street, and a wrong address in schema is worse than none (4 Nov).
          "url": SITE + "/", "logo": f"{SITE}/hylex-logo.png", "email": EMAIL, "telephone": TEL_US,
          "address": {"@type": "PostalAddress",
                      "addressLocality": "Houston", "addressRegion": "TX", "addressCountry": "US"},
          "description": "Global fabrication, procurement, engineering and project delivery for EPC companies and asset owners."},
-        {"@context": "https://schema.org", "@type": "WebSite", "name": "Hylex Energy Consulting",
+        {"@context": "https://schema.org", "@type": "WebSite", "@id": SITE + "/#website",
+         "name": "Hylex Energy Consulting",
          "alternateName": "Hylex Energy", "url": SITE + "/", "inLanguage": "en",
-         "publisher": {"@type": "Organization", "name": "Hylex Energy Consulting", "url": SITE + "/"}},
+         "publisher": {"@id": ORG_ID}},
     ]
     return page("index.html", "Hylex Energy Consulting | Global fabrication, procurement and project delivery",
                 "End to end fabrication program management for EPC companies and asset owners. Engineering, global procurement, fabrication and project controls through hubs in China, Vietnam and Mexico.",
@@ -870,7 +1046,13 @@ def hub(key):
 </div></div></section>
 
 {end_band("Send a scope for " + h["name"], "Drawings, line lists or an equipment schedule. We come back with capacity, route and lead time.")}"""
-    return page(f"hub-{key}.html", f"{h['title']} | Hylex Energy Consulting", h["desc"], body, f"hub-{key}.html")
+    hub_country = {"china": "China", "vietnam": "Vietnam", "mexico": "Mexico"}[key]
+    ld = [{"@context": "https://schema.org", "@type": "Service",
+           "name": h["title"], "description": h["desc"], "serviceType": "Fabrication and engineering",
+           "url": f"{SITE}/hub-{key}", "provider": {"@id": ORG_ID},
+           "areaServed": [{"@type": "Country", "name": c} for c in ("United States", hub_country)]}]
+    return page(f"hub-{key}.html", f"{h['title']} | Hylex Energy Consulting", h["desc"], body,
+                f"hub-{key}.html", ld)
 
 
 def network():
@@ -1052,7 +1234,8 @@ def about():
 <section class="s"><div class="wrap"><div class="aig">
 <div><p class="aip" style="margin:0 0 14px">We work with EPC companies and asset owners on fabrication and supply for energy, mining and process projects. Hylex takes complete ownership of fabrication execution from day one, acting as an embedded extension of your organisation.</p>
 <p class="aip" style="margin:0 0 14px">That removes the need for in house subject matter experts, vendor management overhead, and the coordination cost that sits between an engineering team and a workshop on the other side of the world.</p>
-<p class="aip" style="margin:0">Every enquiry is handled by a principal, from first drawing to delivery.</p></div>
+<p class="aip" style="margin:0 0 14px">Every enquiry is handled by a principal, from first drawing to delivery.</p>
+<p class="aip" style="margin:0;font-size:16px;color:var(--mute)">{FOUNDER}, principal, Hylex Energy Consulting. <a href="{LI_PERSON}" rel="me noopener" target="_blank" style="color:var(--green-d);font-weight:600">LinkedIn profile</a> · <a href="{LI_COMPANY}" rel="noopener" target="_blank" style="color:var(--green-d);font-weight:600">Company page</a></p></div>
 <ul class="cv"><li>Fabrication program management for EPCs and owners</li><li>Engineering, procurement and project controls</li><li>Hubs in China, Vietnam and Mexico</li><li>Chemical, LNG, downstream, power, mining and semiconductor</li><li>Energy Corridor, Houston TX</li></ul></div></div></section>
 
 <section class="s" style="background:var(--soft)"><div class="wrap"><div class="eb">How we work</div><h2>What you can hold us to</h2>
@@ -1064,9 +1247,15 @@ def about():
 {CODES}</div></section>
 
 {end_band("Let us build the future together", "Developing a project, optimising a fabrication strategy, or exploring global sourcing. Send the scope.")}"""
+    ld = [{"@context": "https://schema.org", "@type": "Person", "@id": PERSON_ID,
+           "name": FOUNDER, "url": SITE + "/about", "sameAs": [LI_PERSON],
+           "worksFor": {"@id": ORG_ID}},
+          {"@context": "https://schema.org", "@type": "Organization", "@id": ORG_ID,
+           "name": "Hylex Energy Consulting", "url": SITE + "/", "sameAs": [LI_COMPANY],
+           "founder": {"@id": PERSON_ID}}]
     return page("about.html", "About | Hylex Energy Consulting",
                 "Hylex Energy Consulting, Energy Corridor, Houston TX. End to end fabrication program management for EPC companies and asset owners through a global fabrication network.",
-                body, "about.html")
+                body, "about.html", ld)
 
 
 def contact():
@@ -1221,7 +1410,10 @@ def quality():
           "Hylex comes back with the qualification route, the inspection and test plan and who witnesses what.")}"""
     ld = [{"@context": "https://schema.org", "@type": "FAQPage",
            "mainEntity": [{"@type": "Question", "name": q,
-                           "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in QUALITY_Q]}]
+                           "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in QUALITY_Q]},
+          service_ld("Quality assurance and verification on overseas fabrication",
+                     "Shop qualification before award, an inspection and test plan with hold points, NDE and FAT witnessed on the buyer's behalf, material traceability to the heat number and a complete digital manufacturing record book at handover.",
+                     "/quality")]
     return page("quality.html", "Quality and Verification on Overseas Fabrication | Hylex",
                 "How Hylex qualifies an overseas workshop before award, runs the ITP and NDE, witnesses FAT on your behalf and hands over a complete digital record book.",
                 body, "quality.html", ld)
@@ -1298,7 +1490,10 @@ the four things that decide the figure for your package.</p>
           "Hylex comes back with a landed figure, line by line, with the duty basis and the date it was taken on the face of it.")}"""
     ld = [{"@context": "https://schema.org", "@type": "FAQPage",
            "mainEntity": [{"@type": "Question", "name": q,
-                           "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in LANDED_Q]}]
+                           "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in LANDED_Q]},
+          service_ld("Landed cost estimating for imported fabrication",
+                     "A delivered price built line by line from ex works to site: packing and preservation, inland transport and port charges, ocean freight and insurance, US duty with its basis and date, brokerage and entry, inland delivery, inspection and documentation.",
+                     "/landed-cost")]
     return page("landed-cost.html", "Landed Cost of Fabrication from Asia | Hylex Energy",
                 "The eight lines between an ex works quote and a delivered price from Asia, and the four things a buyer confirms per shipment before the figure is real.",
                 body, "landed-cost.html", ld)
@@ -1309,7 +1504,11 @@ def insights():
            '.ic{display:block;border:1px solid var(--line);border-top:3px solid var(--green);background:var(--soft);padding:24px}'
            '.ic h2{font-size:22px;letter-spacing:-.012em;line-height:1.14;margin:8px 0 10px}.ic p{color:var(--mute);margin:0 0 12px}.ic span{font-weight:600;color:var(--green-d)}'
            '.art p{font-size:18px;line-height:1.75;color:#2a3135;max-width:760px}'
-           '.art p.byl{font-size:14px;color:var(--mute);border-bottom:1px solid var(--line);padding-bottom:16px;margin:0 0 26px}</style>')
+           '.art p.byl{font-size:14px;color:var(--mute);border-bottom:1px solid var(--line);padding-bottom:16px;margin:0 0 26px}'
+           '.art h2{font-size:clamp(21px,2vw,25px);letter-spacing:-.012em;line-height:1.2;margin:34px 0 12px;max-width:760px}'
+           '.art ul.al{list-style:none;margin:0 0 18px;padding:0;max-width:760px}'
+           '.art ul.al li{font-size:17px;line-height:1.6;color:#2a3135;padding:9px 0 9px 20px;position:relative}'
+           '.art ul.al li::before{content:"";position:absolute;left:0;top:17px;width:6px;height:6px;background:var(--green)}</style>')
     cards = "".join(
         f'<a class="ic" href="insight-{p["slug"]}.html"><div class="eb">{p["date"]}</div>'
         f'<h2>{e(p["title"])}</h2><p>{e(p["summary"])}</p><span>Read</span></a>' for p in posts)
@@ -1320,8 +1519,31 @@ def insights():
     urls = [page("insights.html", "Insights | Hylex Energy Consulting",
                  "Notes on sourcing fabricated equipment from Asia, landed pricing, bid packages and project control systems.",
                  body, "insights.html")]
+    # Body items: "## " is a subheading, "- " is a list item, anything else is a paragraph.
+    # Added 13 Nov so an approved draft publishes by dropping it into posts.json, with no code change.
+    def render_body(items):
+        out, bullets = [], []
+        def flush():
+            if bullets:
+                out.append("<ul class=\"al\">" + "".join(f"<li>{e(b)}</li>" for b in bullets) + "</ul>")
+                bullets.clear()
+        for x in items:
+            if x.startswith("## "):
+                flush(); out.append(f"<h2>{e(x[3:])}</h2>")
+            elif x.startswith("- "):
+                bullets.append(x[2:])
+            else:
+                flush(); out.append(f"<p>{e(x)}</p>")
+        flush()
+        return "".join(out)
+
+    LINK_NAMES = {"services": "What we do", "engineering": "Engineering", "procurement": "Procurement",
+                  "landed-cost": "Landed cost", "digital": "Project controls", "capability": "Capability",
+                  "quality": "Quality and verification", "industrial-ai": "Industrial AI",
+                  "network": "The global network", "contact": "Send an enquiry"}
+
     for p in posts:
-        art = "".join(f"<p>{e(x)}</p>" for x in p["body"])
+        art = render_body(p["body"])
         url = f'{SITE}/insight-{p["slug"]}'
         shown = datetime.date.fromisoformat(p["date"]).strftime("%-d %B %Y")
         pb = (banner(['<a href="index.html">Home</a>', '<a href="insights.html">Insights</a>', e(p["date"])],
@@ -1329,8 +1551,13 @@ def insights():
               + css + f'<section class="s"><div class="wrap art">'
               f'<p class="byl">Hylex Energy Consulting, Houston · Published <time datetime="{p["date"]}">{shown}</time></p>'
               f'{art}'
-              f'<p style="margin-top:28px"><a class="btn p" href="contact.html">Send us your scope</a> '
-              f'<a class="btn" href="insights.html">All insights</a></p></div></section>')
+              + (('<p style="margin-top:28px">' + " ".join(
+                    f'<a class="btn{" p" if k == "contact" else ""}" href="{k}.html">{e(LINK_NAMES.get(k, k))}</a>'
+                    for k in p["links"]) + ' <a class="btn" href="insights.html">All insights</a></p>')
+                 if p.get("links") else
+                 '<p style="margin-top:28px"><a class="btn p" href="contact.html">Send us your scope</a> '
+                 '<a class="btn" href="insights.html">All insights</a></p>')
+              + '</div></section>')
         ld = [{"@context": "https://schema.org", "@type": "BlogPosting",
                "headline": p["title"], "description": p["summary"],
                "mainEntityOfPage": {"@type": "WebPage", "@id": url},
@@ -1338,9 +1565,9 @@ def insights():
                "datePublished": p["date"], "dateModified": p["date"],
                "wordCount": sum(len(x.split()) for x in p["body"]),
                "image": OG,
-               "author": {"@type": "Organization", "name": "Hylex Energy Consulting", "url": SITE + "/"},
-               "publisher": {"@type": "Organization", "name": "Hylex Energy Consulting", "url": SITE + "/",
-                             "logo": {"@type": "ImageObject", "url": f"{SITE}/hylex-logo.png"}}}]
+               "author": {"@type": "Person", "@id": PERSON_ID, "name": FOUNDER,
+                          "url": SITE + "/about", "sameAs": [LI_PERSON]},
+               "publisher": {"@id": ORG_ID}}]
         urls.append(page(f'insight-{p["slug"]}.html', f'{p["title"]} | Hylex Energy Consulting', p["summary"],
                          pb, "insights.html", ld))
     return urls
@@ -1489,8 +1716,19 @@ def main():
     open("sitemap.txt", "w").write("\n".join(urls) + "\n")
 
     open("llms.txt", "w").write(LLMS_HEAD + "\n## Pages\n" + "".join(
-        f"- [{t}]({u}): {d}\n" for t, d, u in PAGE_INDEX) + "\n## Contact\n"
+        f"- [{t}]({u}): {d}\n" for t, d, u in PAGE_INDEX)
+        + f"\n## Full text\n- [Every page above as one plain text file]({SITE}/llms-full.txt)\n"
+        + "\n## Contact\n"
         f"- Email {EMAIL}\n- United States {TEL_US}, Energy Corridor, Houston TX\n- China {TEL_CN}, Tianjin\n")
+
+    full = [LLMS_HEAD.rstrip() + "\n",
+            f"Full plain text of the main pages of {SITE}, generated {TODAY}. "
+            "Every figure here is also on the page it came from.\n"]
+    for _i, t, u, txt in sorted(PAGE_TEXT):
+        full.append("\n\n" + "=" * 78 + f"\n# {t}\nURL: {u}\n" + "=" * 78 + "\n\n" + txt + "\n")
+    full.append(f"\n\n## Contact\n- Email {EMAIL}\n- United States {TEL_US}, Energy Corridor, Houston TX\n"
+                f"- China {TEL_CN}, Tianjin\n")
+    open("llms-full.txt", "w").write("".join(full))
 
     csp = ("default-src 'self'; img-src 'self' data: https://www.gstatic.com" + (" https://*.google-analytics.com https://*.googletagmanager.com" if GA_ID else "") + "; "
            "style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; "
@@ -1519,12 +1757,24 @@ def main():
                 {"key": "Content-Disposition", "value": "inline"}]},
             {"source": "/llms.txt", "headers": [
                 {"key": "Content-Type", "value": "text/plain; charset=utf-8"}]},
+            {"source": "/llms-full.txt", "headers": [
+                {"key": "Content-Type", "value": "text/plain; charset=utf-8"}]},
         ],
         # The catch-all redirect that used to live here sent every unknown URL to a 307 at "/", so the
         # site had no 404 at all and a crawler saw an unlimited number of valid pages. Four of the seven
         # 29 Oct checks flagged it independently. Vercel serves 404.html with a real 404 without it.
     }
     open("vercel.json", "w").write(json.dumps(cfg, indent=2) + "\n")
+
+    # What changed, for IndexNow. deploy.sh compares this against .build-manifest.json from the last
+    # deploy, submits only the URLs whose bytes moved, then promotes it (13 Nov).
+    import hashlib
+    man = {}
+    for u in urls:
+        fn = (u[len(SITE) + 1:] or "index") + ".html"
+        if os.path.exists(fn):
+            man[u] = hashlib.sha256(open(fn, "rb").read()).hexdigest()
+    open(".build-manifest.json.new", "w").write(json.dumps(man, indent=0, sort_keys=True) + "\n")
     print("pages", len(urls) + 1)
     for u in urls:
         print("  ", u)

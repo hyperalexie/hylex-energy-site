@@ -402,6 +402,19 @@ footer :where(a,button):focus-visible{outline-color:var(--green)}
 
 header.open ~ .chatb,header.open ~ .chatp{display:none}
 
+/* ============ answer first block (13 Nov) ============
+   A buyer, and an assistant answering for a buyer, needs the plain answer before the argument.
+   One block type, same on every page that has it, built from the page's own published facts. */
+.ansb{background:var(--soft);border-bottom:1px solid var(--line)}
+.ansb .wrap{padding-top:clamp(24px,2.4vw,34px);padding-bottom:clamp(24px,2.4vw,34px)}
+.ansb p.lead{font-size:clamp(17px,1.4vw,19px);line-height:1.6;color:var(--body);margin:0;max-width:78ch}
+.ansb h2{font-size:15.5px;font-weight:600;color:var(--faint);margin:22px 0 0;letter-spacing:0}
+.ansb ul{list-style:none;margin:8px 0 0;padding:0;display:grid;gap:0;border-top:1px solid var(--line)}
+@media(min-width:780px){.ansb ul{grid-template-columns:1fr 1fr;gap:0 34px}}
+.ansb li{font-size:15.5px;line-height:1.5;color:var(--body);padding:12px 0;border-bottom:1px solid var(--line);
+  display:flex;gap:11px;align-items:flex-start}
+.ansb li::before{content:"";flex:0 0 auto;width:6px;height:6px;margin-top:7px;background:var(--green)}
+
 /* ============ home hero: the program traveller ============ */
 .xh2{background:var(--paper);border-bottom:1px solid var(--line);position:relative;overflow:hidden}
 .xh2::before{content:"";position:absolute;inset:0;pointer-events:none;
@@ -585,10 +598,11 @@ nav .nd{position:relative}
 </style><script async src="https://www.googletagmanager.com/gtag/js?id=G-TX77X57GTH"></script><script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('consent','default',{ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied',analytics_storage:'granted'});gtag('js',new Date());gtag('config','G-TX77X57GTH');document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a');if(!a)return;var h=a.getAttribute('href')||'';if(h.indexOf('mailto:')===0)gtag('event','email_click');else if(h.indexOf('tel:')===0)gtag('event','phone_click');else if(h.indexOf('wa.me')>-1)gtag('event','whatsapp_click')},true);</script><script async src="https://news.google.com/swg/js/v1/publisher.js"></script></head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://www.hylexenergy.com/"},{"@type":"ListItem","position":2,"name":"Global network","item":"https://www.hylexenergy.com/network"},{"@type":"ListItem","position":3,"name":"China hub","item":"https://www.hylexenergy.com/hub-china"}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Service","name":"China fabrication and engineering hub","description":"China fabrication and engineering hub: over 200,000 dia-inches of pipe spooling a month, 40,000 tons a year of structural steel, vessels to 8 m diameter and modules to 3,000 tons.","serviceType":"Fabrication and engineering","url":"https://www.hylexenergy.com/hub-china","provider":{"@id":"https://www.hylexenergy.com/#org"},"areaServed":[{"@type":"Country","name":"United States"},{"@type":"Country","name":"China"}]}</script><script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://www.hylexenergy.com/"},{"@type":"ListItem","position":2,"name":"Global network","item":"https://www.hylexenergy.com/network"},{"@type":"ListItem","position":3,"name":"China hub","item":"https://www.hylexenergy.com/hub-china"}]}</script>
 <header><div class="wrap"><a class="logo" href="/"><img src="hylex-logo.webp" alt="Hylex Energy Consulting" width="300" height="88"></a><nav id="nav"><div class="nd"><a href="/services">What we do</a><div class="dd"><a href="/services">Fabrication programs</a><a href="/engineering">Engineering</a><a href="/procurement">Procurement</a><a href="/landed-cost">Landed cost</a><a href="/digital">Project controls</a></div></div><div class="nd"><a href="/capability">Capability</a><div class="dd"><a href="/capability">Fabrication scope</a><a href="/quality">Quality and verification</a><a href="/capability#sectors">Sectors</a></div></div><div class="nd"><a href="/network" class="on">Global network</a><div class="dd"><a href="/network">Overview</a><a href="/hub-china">China hub</a><a href="/hub-vietnam">Vietnam hub</a><a href="/hub-mexico">Mexico hub</a><a href="/network#houston">Houston</a></div></div><div class="nd"><a href="/industrial-ai">Industrial AI</a></div><div class="nd"><a href="/about">About</a><div class="dd"><a href="/about">Company</a><a href="/faq">FAQ</a></div></div><div class="nd"><a href="/insights">Insights</a></div><div class="nd"><a href="/contact">Contact</a></div></nav><div class="hr"><a class="btn p" href="/contact">Send an enquiry</a><button type="button" class="burger" aria-label="Menu" aria-expanded="false" aria-controls="nav"><i></i><i></i><i></i></button></div></div></header>
 <main id="main">
 <section class="pb"><div class="wrap"><div class="crumb"><a href="/">Home</a> · <a href="/network">Global network</a> · China</div><div class="eb" style="margin-top:14px">Fabrication hub</div><h1>China fabrication and engineering hub</h1><p>China is the backbone of the delivery platform, combining fabrication capacity, heavy engineering and modularisation at a scale and flexibility that is hard to match elsewhere.</p></div></section>
+<section class="ansb"><div class="wrap"><p class="lead">China is the backbone of the network: pipe spooling, vessels, structural steel and modularisation at a scale that is hard to match elsewhere. It carries the heavy engineering and the module work, and it is the route most packages take unless tariff exposure or schedule points somewhere else.</p><h2>Key facts</h2><ul><li>Pipe spooling with automated cutting, welding and hydrotesting, full digital traceability</li><li>Vessels and exchangers to 8 m diameter and 150 mm wall, single units over 300 tons</li><li>ASME, PED and API certified fabrication and testing</li><li>Large scale pipe racks, modules and steel frameworks</li></ul></div></section>
 
 <section class="s"><div class="wrap"><div class="kpi k4"><div><b>200,000+</b><span>Dia-inches of pipe spooling per month</span></div><div><b>40,000+</b><span>Tons a year of structural steel and platework</span></div><div><b>to 3,000 tons</b><span>Pre assembled module weight</span></div><div><b>30 to 50%</b><span>Indicative saving against Western markets, priced per scope</span></div></div></div></section>
 
@@ -607,7 +621,7 @@ nav .nd{position:relative}
 </main>
 <footer><div class="wrap"><div class="tblock">
 <div><i>Program owner</i><b>Hylex Energy Consulting</b></div>
-<div><i>Head office</i><b>Energy Corridor, Houston, Texas</b></div>
+<div><i>Head office</i><b>Energy Corridor, Houston TX</b></div>
 <div><i>Scope</i><b>Engineering, procurement, fabrication, controls</b></div>
 <div><i>Fabrication hubs</i><b>China, Vietnam, Mexico</b></div>
 </div><div class="fg">

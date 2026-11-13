@@ -402,6 +402,19 @@ footer :where(a,button):focus-visible{outline-color:var(--green)}
 
 header.open ~ .chatb,header.open ~ .chatp{display:none}
 
+/* ============ answer first block (13 Nov) ============
+   A buyer, and an assistant answering for a buyer, needs the plain answer before the argument.
+   One block type, same on every page that has it, built from the page's own published facts. */
+.ansb{background:var(--soft);border-bottom:1px solid var(--line)}
+.ansb .wrap{padding-top:clamp(24px,2.4vw,34px);padding-bottom:clamp(24px,2.4vw,34px)}
+.ansb p.lead{font-size:clamp(17px,1.4vw,19px);line-height:1.6;color:var(--body);margin:0;max-width:78ch}
+.ansb h2{font-size:15.5px;font-weight:600;color:var(--faint);margin:22px 0 0;letter-spacing:0}
+.ansb ul{list-style:none;margin:8px 0 0;padding:0;display:grid;gap:0;border-top:1px solid var(--line)}
+@media(min-width:780px){.ansb ul{grid-template-columns:1fr 1fr;gap:0 34px}}
+.ansb li{font-size:15.5px;line-height:1.5;color:var(--body);padding:12px 0;border-bottom:1px solid var(--line);
+  display:flex;gap:11px;align-items:flex-start}
+.ansb li::before{content:"";flex:0 0 auto;width:6px;height:6px;margin-top:7px;background:var(--green)}
+
 /* ============ home hero: the program traveller ============ */
 .xh2{background:var(--paper);border-bottom:1px solid var(--line);position:relative;overflow:hidden}
 .xh2::before{content:"";position:absolute;inset:0;pointer-events:none;
@@ -614,7 +627,7 @@ if(j.ok){m.textContent=j.partial?j.error:'Thank you. We reply within one working
 </main>
 <footer><div class="wrap"><div class="tblock">
 <div><i>Program owner</i><b>Hylex Energy Consulting</b></div>
-<div><i>Head office</i><b>Energy Corridor, Houston, Texas</b></div>
+<div><i>Head office</i><b>Energy Corridor, Houston TX</b></div>
 <div><i>Scope</i><b>Engineering, procurement, fabrication, controls</b></div>
 <div><i>Fabrication hubs</i><b>China, Vietnam, Mexico</b></div>
 </div><div class="fg">

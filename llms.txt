@@ -45,6 +45,9 @@
 - [What Should a Landed Price from Asia Include? | Hylex](https://www.hylexenergy.com/insight-landed-price-from-asia): Seven cost lines that separate a real delivered price from a shop quote, and how to compare offers from Asia fairly before you award the fabrication.
 - [How Do You Read a 300 Page Bid Package in a Day? | Hylex](https://www.hylexenergy.com/insight-reading-a-bid-package): AI reads every page and cites it, a person checks the result, and what comes out is a scope sheet a fabricator can actually price without a second pass.
 
+## Full text
+- [Every page above as one plain text file](https://www.hylexenergy.com/llms-full.txt)
+
 ## Contact
 - Email amac@hylexenergy.com
 - United States +1 (281) 789-0699, Energy Corridor, Houston TX

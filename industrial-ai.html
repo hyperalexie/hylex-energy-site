@@ -402,6 +402,19 @@ footer :where(a,button):focus-visible{outline-color:var(--green)}
 
 header.open ~ .chatb,header.open ~ .chatp{display:none}
 
+/* ============ answer first block (13 Nov) ============
+   A buyer, and an assistant answering for a buyer, needs the plain answer before the argument.
+   One block type, same on every page that has it, built from the page's own published facts. */
+.ansb{background:var(--soft);border-bottom:1px solid var(--line)}
+.ansb .wrap{padding-top:clamp(24px,2.4vw,34px);padding-bottom:clamp(24px,2.4vw,34px)}
+.ansb p.lead{font-size:clamp(17px,1.4vw,19px);line-height:1.6;color:var(--body);margin:0;max-width:78ch}
+.ansb h2{font-size:15.5px;font-weight:600;color:var(--faint);margin:22px 0 0;letter-spacing:0}
+.ansb ul{list-style:none;margin:8px 0 0;padding:0;display:grid;gap:0;border-top:1px solid var(--line)}
+@media(min-width:780px){.ansb ul{grid-template-columns:1fr 1fr;gap:0 34px}}
+.ansb li{font-size:15.5px;line-height:1.5;color:var(--body);padding:12px 0;border-bottom:1px solid var(--line);
+  display:flex;gap:11px;align-items:flex-start}
+.ansb li::before{content:"";flex:0 0 auto;width:6px;height:6px;margin-top:7px;background:var(--green)}
+
 /* ============ home hero: the program traveller ============ */
 .xh2{background:var(--paper);border-bottom:1px solid var(--line);position:relative;overflow:hidden}
 .xh2::before{content:"";position:absolute;inset:0;pointer-events:none;
@@ -585,10 +598,11 @@ nav .nd{position:relative}
 </style><script async src="https://www.googletagmanager.com/gtag/js?id=G-TX77X57GTH"></script><script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('consent','default',{ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied',analytics_storage:'granted'});gtag('js',new Date());gtag('config','G-TX77X57GTH');document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a');if(!a)return;var h=a.getAttribute('href')||'';if(h.indexOf('mailto:')===0)gtag('event','email_click');else if(h.indexOf('tel:')===0)gtag('event','phone_click');else if(h.indexOf('wa.me')>-1)gtag('event','whatsapp_click')},true);</script><script async src="https://news.google.com/swg/js/v1/publisher.js"></script></head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"Service","name":"Industrial AI systems","description":"Estimating and take off, sales pipeline, shop floor tracking and a private AI agent, set up for fabricators, suppliers and distributors.","serviceType":"Industrial AI systems","url":"https://www.hylexenergy.com/industrial-ai","provider":{"@type":"Organization","name":"Hylex Energy Consulting","url":"https://www.hylexenergy.com/"},"areaServed":[{"@type":"Country","name":"United States"},{"@type":"Country","name":"Mexico"},{"@type":"Country","name":"China"},{"@type":"Country","name":"Vietnam"}]}</script><script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://www.hylexenergy.com/"},{"@type":"ListItem","position":2,"name":"Industrial AI","item":"https://www.hylexenergy.com/industrial-ai"}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Service","name":"Industrial AI systems","description":"Estimating and take off, sales pipeline, shop floor tracking and a private AI agent, set up for fabricators, suppliers and distributors.","serviceType":"Industrial AI systems","url":"https://www.hylexenergy.com/industrial-ai","provider":{"@id":"https://www.hylexenergy.com/#org"},"areaServed":[{"@type":"Country","name":"United States"},{"@type":"Country","name":"Mexico"},{"@type":"Country","name":"China"},{"@type":"Country","name":"Vietnam"}]}</script><script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://www.hylexenergy.com/"},{"@type":"ListItem","position":2,"name":"Industrial AI","item":"https://www.hylexenergy.com/industrial-ai"}]}</script>
 <header><div class="wrap"><a class="logo" href="/"><img src="hylex-logo.webp" alt="Hylex Energy Consulting" width="300" height="88"></a><nav id="nav"><div class="nd"><a href="/services">What we do</a><div class="dd"><a href="/services">Fabrication programs</a><a href="/engineering">Engineering</a><a href="/procurement">Procurement</a><a href="/landed-cost">Landed cost</a><a href="/digital">Project controls</a></div></div><div class="nd"><a href="/capability">Capability</a><div class="dd"><a href="/capability">Fabrication scope</a><a href="/quality">Quality and verification</a><a href="/capability#sectors">Sectors</a></div></div><div class="nd"><a href="/network">Global network</a><div class="dd"><a href="/network">Overview</a><a href="/hub-china">China hub</a><a href="/hub-vietnam">Vietnam hub</a><a href="/hub-mexico">Mexico hub</a><a href="/network#houston">Houston</a></div></div><div class="nd"><a href="/industrial-ai" class="on">Industrial AI</a></div><div class="nd"><a href="/about">About</a><div class="dd"><a href="/about">Company</a><a href="/faq">FAQ</a></div></div><div class="nd"><a href="/insights">Insights</a></div><div class="nd"><a href="/contact">Contact</a></div></nav><div class="hr"><a class="btn p" href="/contact">Send an enquiry</a><button type="button" class="burger" aria-label="Menu" aria-expanded="false" aria-controls="nav"><i></i><i></i><i></i></button></div></div></header>
 <main id="main">
 <section class="pb"><div class="wrap"><div class="crumb"><a href="/">Home</a> · Industrial AI</div><div class="eb" style="margin-top:14px">Industrial AI</div><h1>The systems an industrial desk runs on</h1><p>A separate line of work. We build and run the estimating, sales and shop floor systems behind our own fabrication programs, and we set the same systems up for fabricators, suppliers and distributors on their own servers.</p></div></section>
+<section class="ansb"><div class="wrap"><p class="lead">A separate line of work from the fabrication programs. Hylex builds the estimating, RFQ intake, pipeline and shop floor systems it runs its own desk on, and sets the same systems up for fabricators, suppliers and distributors on their own servers. It is for an industrial business that wants these systems on its own infrastructure rather than another subscription.</p><h2>Key facts</h2><ul><li>RFQ intake, take off and estimating, pipeline and follow up, shop floor recording, daily reporting</li><li>Bid packages read sheet by sheet, with spools and components counted and weighed</li><li>Priced against your own past quotes and costs rather than a generic rate book</li><li>A private agent on your own server, so the data stays inside the business</li></ul></div></section>
 
 <section class="s"><div class="wrap"><div class="eb">What we build</div><h2>What does an industrial AI consultant actually build?</h2>
 <table><tbody>
@@ -635,7 +649,7 @@ nav .nd{position:relative}
 </main>
 <footer><div class="wrap"><div class="tblock">
 <div><i>Program owner</i><b>Hylex Energy Consulting</b></div>
-<div><i>Head office</i><b>Energy Corridor, Houston, Texas</b></div>
+<div><i>Head office</i><b>Energy Corridor, Houston TX</b></div>
 <div><i>Scope</i><b>Engineering, procurement, fabrication, controls</b></div>
 <div><i>Fabrication hubs</i><b>China, Vietnam, Mexico</b></div>
 </div><div class="fg">

@@ -402,6 +402,19 @@ footer :where(a,button):focus-visible{outline-color:var(--green)}
 
 header.open ~ .chatb,header.open ~ .chatp{display:none}
 
+/* ============ answer first block (13 Nov) ============
+   A buyer, and an assistant answering for a buyer, needs the plain answer before the argument.
+   One block type, same on every page that has it, built from the page's own published facts. */
+.ansb{background:var(--soft);border-bottom:1px solid var(--line)}
+.ansb .wrap{padding-top:clamp(24px,2.4vw,34px);padding-bottom:clamp(24px,2.4vw,34px)}
+.ansb p.lead{font-size:clamp(17px,1.4vw,19px);line-height:1.6;color:var(--body);margin:0;max-width:78ch}
+.ansb h2{font-size:15.5px;font-weight:600;color:var(--faint);margin:22px 0 0;letter-spacing:0}
+.ansb ul{list-style:none;margin:8px 0 0;padding:0;display:grid;gap:0;border-top:1px solid var(--line)}
+@media(min-width:780px){.ansb ul{grid-template-columns:1fr 1fr;gap:0 34px}}
+.ansb li{font-size:15.5px;line-height:1.5;color:var(--body);padding:12px 0;border-bottom:1px solid var(--line);
+  display:flex;gap:11px;align-items:flex-start}
+.ansb li::before{content:"";flex:0 0 auto;width:6px;height:6px;margin-top:7px;background:var(--green)}
+
 /* ============ home hero: the program traveller ============ */
 .xh2{background:var(--paper);border-bottom:1px solid var(--line);position:relative;overflow:hidden}
 .xh2::before{content:"";position:absolute;inset:0;pointer-events:none;
@@ -585,10 +598,11 @@ nav .nd{position:relative}
 </style><script async src="https://www.googletagmanager.com/gtag/js?id=G-TX77X57GTH"></script><script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('consent','default',{ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied',analytics_storage:'granted'});gtag('js',new Date());gtag('config','G-TX77X57GTH');document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a');if(!a)return;var h=a.getAttribute('href')||'';if(h.indexOf('mailto:')===0)gtag('event','email_click');else if(h.indexOf('tel:')===0)gtag('event','phone_click');else if(h.indexOf('wa.me')>-1)gtag('event','whatsapp_click')},true);</script><script async src="https://news.google.com/swg/js/v1/publisher.js"></script></head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"Service","name":"Global procurement and sourcing","description":"Vendor qualification, audits, commercial negotiation, expediting and logistics across China, Vietnam and Mexico.","serviceType":"Global procurement and sourcing","url":"https://www.hylexenergy.com/procurement","provider":{"@type":"Organization","name":"Hylex Energy Consulting","url":"https://www.hylexenergy.com/"},"areaServed":[{"@type":"Country","name":"United States"},{"@type":"Country","name":"Mexico"},{"@type":"Country","name":"China"},{"@type":"Country","name":"Vietnam"}]}</script><script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://www.hylexenergy.com/"},{"@type":"ListItem","position":2,"name":"What we do","item":"https://www.hylexenergy.com/services"},{"@type":"ListItem","position":3,"name":"Procurement","item":"https://www.hylexenergy.com/procurement"}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Service","name":"Global procurement and sourcing","description":"Vendor qualification, audits, commercial negotiation, expediting and logistics across China, Vietnam and Mexico.","serviceType":"Global procurement and sourcing","url":"https://www.hylexenergy.com/procurement","provider":{"@id":"https://www.hylexenergy.com/#org"},"areaServed":[{"@type":"Country","name":"United States"},{"@type":"Country","name":"Mexico"},{"@type":"Country","name":"China"},{"@type":"Country","name":"Vietnam"}]}</script><script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://www.hylexenergy.com/"},{"@type":"ListItem","position":2,"name":"What we do","item":"https://www.hylexenergy.com/services"},{"@type":"ListItem","position":3,"name":"Procurement","item":"https://www.hylexenergy.com/procurement"}]}</script>
 <header><div class="wrap"><a class="logo" href="/"><img src="hylex-logo.webp" alt="Hylex Energy Consulting" width="300" height="88"></a><nav id="nav"><div class="nd"><a href="/services" class="on">What we do</a><div class="dd"><a href="/services">Fabrication programs</a><a href="/engineering">Engineering</a><a href="/procurement">Procurement</a><a href="/landed-cost">Landed cost</a><a href="/digital">Project controls</a></div></div><div class="nd"><a href="/capability">Capability</a><div class="dd"><a href="/capability">Fabrication scope</a><a href="/quality">Quality and verification</a><a href="/capability#sectors">Sectors</a></div></div><div class="nd"><a href="/network">Global network</a><div class="dd"><a href="/network">Overview</a><a href="/hub-china">China hub</a><a href="/hub-vietnam">Vietnam hub</a><a href="/hub-mexico">Mexico hub</a><a href="/network#houston">Houston</a></div></div><div class="nd"><a href="/industrial-ai">Industrial AI</a></div><div class="nd"><a href="/about">About</a><div class="dd"><a href="/about">Company</a><a href="/faq">FAQ</a></div></div><div class="nd"><a href="/insights">Insights</a></div><div class="nd"><a href="/contact">Contact</a></div></nav><div class="hr"><a class="btn p" href="/contact">Send an enquiry</a><button type="button" class="burger" aria-label="Menu" aria-expanded="false" aria-controls="nav"><i></i><i></i><i></i></button></div></div></header>
 <main id="main">
 <section class="pb"><div class="wrap"><div class="crumb"><a href="/">Home</a> · <a href="/services">What we do</a> · Procurement</div><div class="eb" style="margin-top:14px">Procurement</div><h1>Global sourcing without the procurement overhead</h1><p>Comprehensive sourcing across China, Vietnam, Mexico and other manufacturing regions, so every project has the right materials and equipment, on time, on budget and compliant with international standards.</p></div></section>
+<section class="ansb"><div class="wrap"><p class="lead">Hylex sources material and equipment for a project out of China, Vietnam and Mexico and carries the whole process, from material requisition to the documentation that arrives with the goods. Vendor qualification, audits, negotiation, expediting, inspection coordination and logistics sit with one party. It is for procurement teams that want the regional access without running the RFPs and the shop audits themselves.</p><h2>Key facts</h2><ul><li>Vendor qualification, auditing, commercial negotiation and compliance verification</li><li>Expediting, inspection coordination and logistics planning in one managed process</li><li>Prequalified vendor base compliant with ASME, API, PED and IEC</li><li>Direct relationships with steel mills, foundries, valve and instrumentation suppliers</li></ul></div></section>
 
 <section class="s"><div class="wrap">
 <div class="kpi k3"><div><b>500+</b><span>Prequalified manufacturers and OEMs across piping, structural, mechanical, E&amp;I and specialty equipment</span></div><div><b>20 to 40%</b><span>Indicative saving against local procurement through strategic sourcing, priced per scope against your own baseline</span></div><div><b>3 regions</b><span>China, Vietnam and Mexico, so tariff and trade exposure is not single sourced</span></div></div>
@@ -613,7 +627,7 @@ nav .nd{position:relative}
 </main>
 <footer><div class="wrap"><div class="tblock">
 <div><i>Program owner</i><b>Hylex Energy Consulting</b></div>
-<div><i>Head office</i><b>Energy Corridor, Houston, Texas</b></div>
+<div><i>Head office</i><b>Energy Corridor, Houston TX</b></div>
 <div><i>Scope</i><b>Engineering, procurement, fabrication, controls</b></div>
 <div><i>Fabrication hubs</i><b>China, Vietnam, Mexico</b></div>
 </div><div class="fg">

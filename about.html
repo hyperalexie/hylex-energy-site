@@ -402,6 +402,19 @@ footer :where(a,button):focus-visible{outline-color:var(--green)}
 
 header.open ~ .chatb,header.open ~ .chatp{display:none}
 
+/* ============ answer first block (13 Nov) ============
+   A buyer, and an assistant answering for a buyer, needs the plain answer before the argument.
+   One block type, same on every page that has it, built from the page's own published facts. */
+.ansb{background:var(--soft);border-bottom:1px solid var(--line)}
+.ansb .wrap{padding-top:clamp(24px,2.4vw,34px);padding-bottom:clamp(24px,2.4vw,34px)}
+.ansb p.lead{font-size:clamp(17px,1.4vw,19px);line-height:1.6;color:var(--body);margin:0;max-width:78ch}
+.ansb h2{font-size:15.5px;font-weight:600;color:var(--faint);margin:22px 0 0;letter-spacing:0}
+.ansb ul{list-style:none;margin:8px 0 0;padding:0;display:grid;gap:0;border-top:1px solid var(--line)}
+@media(min-width:780px){.ansb ul{grid-template-columns:1fr 1fr;gap:0 34px}}
+.ansb li{font-size:15.5px;line-height:1.5;color:var(--body);padding:12px 0;border-bottom:1px solid var(--line);
+  display:flex;gap:11px;align-items:flex-start}
+.ansb li::before{content:"";flex:0 0 auto;width:6px;height:6px;margin-top:7px;background:var(--green)}
+
 /* ============ home hero: the program traveller ============ */
 .xh2{background:var(--paper);border-bottom:1px solid var(--line);position:relative;overflow:hidden}
 .xh2::before{content:"";position:absolute;inset:0;pointer-events:none;
@@ -585,7 +598,7 @@ nav .nd{position:relative}
 </style><script async src="https://www.googletagmanager.com/gtag/js?id=G-TX77X57GTH"></script><script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('consent','default',{ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied',analytics_storage:'granted'});gtag('js',new Date());gtag('config','G-TX77X57GTH');document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a');if(!a)return;var h=a.getAttribute('href')||'';if(h.indexOf('mailto:')===0)gtag('event','email_click');else if(h.indexOf('tel:')===0)gtag('event','phone_click');else if(h.indexOf('wa.me')>-1)gtag('event','whatsapp_click')},true);</script><script async src="https://news.google.com/swg/js/v1/publisher.js"></script></head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://www.hylexenergy.com/"},{"@type":"ListItem","position":2,"name":"About","item":"https://www.hylexenergy.com/about"}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","@id":"https://www.hylexenergy.com/about#founder","name":"Alex Mac","url":"https://www.hylexenergy.com/about","sameAs":["https://www.linkedin.com/in/alex-mcintosh-259a81b1/"],"worksFor":{"@id":"https://www.hylexenergy.com/#org"}}</script><script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","@id":"https://www.hylexenergy.com/#org","name":"Hylex Energy Consulting","url":"https://www.hylexenergy.com/","sameAs":["https://www.linkedin.com/company/hylex-energy-consulting/"],"founder":{"@id":"https://www.hylexenergy.com/about#founder"}}</script><script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://www.hylexenergy.com/"},{"@type":"ListItem","position":2,"name":"About","item":"https://www.hylexenergy.com/about"}]}</script>
 <header><div class="wrap"><a class="logo" href="/"><img src="hylex-logo.webp" alt="Hylex Energy Consulting" width="300" height="88"></a><nav id="nav"><div class="nd"><a href="/services">What we do</a><div class="dd"><a href="/services">Fabrication programs</a><a href="/engineering">Engineering</a><a href="/procurement">Procurement</a><a href="/landed-cost">Landed cost</a><a href="/digital">Project controls</a></div></div><div class="nd"><a href="/capability">Capability</a><div class="dd"><a href="/capability">Fabrication scope</a><a href="/quality">Quality and verification</a><a href="/capability#sectors">Sectors</a></div></div><div class="nd"><a href="/network">Global network</a><div class="dd"><a href="/network">Overview</a><a href="/hub-china">China hub</a><a href="/hub-vietnam">Vietnam hub</a><a href="/hub-mexico">Mexico hub</a><a href="/network#houston">Houston</a></div></div><div class="nd"><a href="/industrial-ai">Industrial AI</a></div><div class="nd"><a href="/about" class="on">About</a><div class="dd"><a href="/about">Company</a><a href="/faq">FAQ</a></div></div><div class="nd"><a href="/insights">Insights</a></div><div class="nd"><a href="/contact">Contact</a></div></nav><div class="hr"><a class="btn p" href="/contact">Send an enquiry</a><button type="button" class="burger" aria-label="Menu" aria-expanded="false" aria-controls="nav"><i></i><i></i><i></i></button></div></div></header>
 <main id="main">
 <section class="pb"><div class="wrap"><div class="crumb"><a href="/">Home</a> · About</div><div class="eb" style="margin-top:14px">About</div><h1>Fabrication as a managed program, not a purchase order</h1><p>Hylex Energy Consulting provides end to end project execution support for complex industrial developments, through a global fabrication network, strategic procurement and engineering run out of Houston.</p></div></section>
@@ -593,7 +606,8 @@ nav .nd{position:relative}
 <section class="s"><div class="wrap"><div class="aig">
 <div><p class="aip" style="margin:0 0 14px">We work with EPC companies and asset owners on fabrication and supply for energy, mining and process projects. Hylex takes complete ownership of fabrication execution from day one, acting as an embedded extension of your organisation.</p>
 <p class="aip" style="margin:0 0 14px">That removes the need for in house subject matter experts, vendor management overhead, and the coordination cost that sits between an engineering team and a workshop on the other side of the world.</p>
-<p class="aip" style="margin:0">Every enquiry is handled by a principal, from first drawing to delivery.</p></div>
+<p class="aip" style="margin:0 0 14px">Every enquiry is handled by a principal, from first drawing to delivery.</p>
+<p class="aip" style="margin:0;font-size:16px;color:var(--mute)">Alex Mac, principal, Hylex Energy Consulting. <a href="https://www.linkedin.com/in/alex-mcintosh-259a81b1/" rel="me noopener" target="_blank" style="color:var(--green-d);font-weight:600">LinkedIn profile</a> · <a href="https://www.linkedin.com/company/hylex-energy-consulting/" rel="noopener" target="_blank" style="color:var(--green-d);font-weight:600">Company page</a></p></div>
 <ul class="cv"><li>Fabrication program management for EPCs and owners</li><li>Engineering, procurement and project controls</li><li>Hubs in China, Vietnam and Mexico</li><li>Chemical, LNG, downstream, power, mining and semiconductor</li><li>Energy Corridor, Houston TX</li></ul></div></div></section>
 
 <section class="s" style="background:var(--soft)"><div class="wrap"><div class="eb">How we work</div><h2>What you can hold us to</h2>
@@ -608,7 +622,7 @@ nav .nd{position:relative}
 </main>
 <footer><div class="wrap"><div class="tblock">
 <div><i>Program owner</i><b>Hylex Energy Consulting</b></div>
-<div><i>Head office</i><b>Energy Corridor, Houston, Texas</b></div>
+<div><i>Head office</i><b>Energy Corridor, Houston TX</b></div>
 <div><i>Scope</i><b>Engineering, procurement, fabrication, controls</b></div>
 <div><i>Fabrication hubs</i><b>China, Vietnam, Mexico</b></div>
 </div><div class="fg">
