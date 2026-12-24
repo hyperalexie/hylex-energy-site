@@ -4,11 +4,13 @@
 <label>Offer needed by<input name="deadline" placeholder="e.g. 30 Oct"></label><label>Files link<input name="link" placeholder="Dropbox, Drive or WeTransfer link"></label>
 <label class="full">Attachment (max 4 MB)<input type="file" name="file"></label></div>
 <input type="hidden" name="type" value="Enquiry"><input type="hidden" name="lang" value="en">
-<button class="btn p" type="submit">Send enquiry</button><p id="inqmsg" class="inqmsg" aria-live="polite"></p></form></div></section>
+<button class="btn p" type="submit">Send enquiry</button><p id="inqmsg" class="inqmsg" aria-live="polite"></p></form>
 <style>.inq .fg{display:grid;grid-template-columns:1fr;gap:14px;max-width:820px;margin-bottom:18px}@media(min-width:700px){.inq .fg{grid-template-columns:1fr 1fr}}
 .inq label{display:flex;flex-direction:column;font-size:14px;font-weight:600;color:var(--mute);gap:6px}.inq .full{grid-column:1/-1}
 .inq label{min-width:0}.inq input,.inq textarea{width:100%;box-sizing:border-box;min-width:0;font:inherit;font-size:16px;border:1px solid #cfd3d6;border-radius:4px;padding:11px 12px;color:var(--ink)}.inqmsg{margin-top:12px;font-weight:600}</style>
 <script>(function(){var f=document.getElementById('inq'),m=document.getElementById('inqmsg');f.addEventListener('submit',async function(e){e.preventDefault();
 if(!f.name.value.trim()||!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(f.email.value)||!f.message.value.trim()){m.textContent='Please give your name, a valid email and a short description.';return}
-m.textContent='Sending...';try{var r=await fetch('/api/inquiry',{method:'POST',body:new FormData(f)});var j=await r.json();
-if(j.ok){m.textContent=j.partial?j.error:'Thank you. We reply within one working day.';f.reset()}else m.textContent=j.error||'Could not send. Please email amac@hylexenergy.com.'}catch(x){m.textContent='Could not send. Please email amac@hylexenergy.com.'}})})();</script>
+var sb=f.querySelector('button[type=submit]');if(sb.disabled)return;sb.disabled=true;
+var fd=new FormData(f),fl=f.file.files[0],big=fl&&fl.size>4194304;if(big)fd.delete('file');
+m.textContent=big?'The attachment is over 4 MB, so it was left off. Sending your message...':'Sending...';try{var r=await fetch('/api/inquiry',{method:'POST',body:fd});var j=await r.json();
+if(j.ok){window.hxSent&&hxSent();m.textContent=j.partial?j.error:(big?'Message sent. The attachment was over 4 MB, so please email the drawings to amac@hylexenergy.com.':'Thank you. We reply within one working day.');f.reset()}else m.textContent=j.error||'Could not send. Please email amac@hylexenergy.com.'}catch(x){m.textContent='Could not send. Please email amac@hylexenergy.com.'}sb.disabled=false})})();</script>

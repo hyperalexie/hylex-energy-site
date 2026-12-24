@@ -47,6 +47,9 @@ TAIL = open("parts/tail.html").read()
 FORM = open("parts/form.html").read()
 
 EXTRA_CSS = r"""
+.ig{display:grid;gap:18px}@media(min-width:800px){.ig{grid-template-columns:1fr 1fr}}
+.ic{display:block;border:1px solid var(--line);border-top:3px solid var(--green);background:var(--soft);padding:24px}
+.ic h2,.ic h3{font-size:22px;letter-spacing:-.012em;line-height:1.14;margin:8px 0 10px}.ic p{color:var(--mute);margin:0 0 12px}.ic span{font-weight:600;color:var(--green-d)}
 /* ============ answer first block (13 Nov) ============
    A buyer, and an assistant answering for a buyer, needs the plain answer before the argument.
    One block type, same on every page that has it, built from the page's own published facts. */
@@ -284,7 +287,7 @@ def header(active):
         else:
             items += f'<div class="nd"><a href="{href}"{on}>{e(label)}</a></div>'
     return ('<header><div class="wrap">'
-            '<a class="logo" href="index.html"><img src="hylex-logo.png" alt="Hylex Energy Consulting" width="300" height="88"></a>'
+            '<a class="logo" href="index.html"><img src="hylex-logo.260.png" alt="Hylex Energy Consulting" width="260" height="88"></a>'
             f'<nav id="nav">{items}</nav>'
             '<div class="hr"><a class="btn p" href="contact.html">Send an enquiry</a>'
             '<button type="button" class="burger" aria-label="Menu" aria-expanded="false" aria-controls="nav"><i></i><i></i><i></i></button>'
@@ -312,7 +315,7 @@ FOOTER = f"""<footer><div class="wrap"><div class="tblock">
 <div><b>What we do</b><a href="services.html">Fabrication programs</a><a href="engineering.html">Engineering</a><a href="procurement.html">Procurement</a><a href="landed-cost.html">Landed cost</a><a href="digital.html">Project controls</a></div>
 <div><b>Capability</b><a href="capability.html">Fabrication scope</a><a href="quality.html">Quality and verification</a><a href="capability.html#sectors">Sectors</a><a href="faq.html">FAQ</a></div>
 <div><b>Global network</b><a href="hub-china.html">China hub</a><a href="hub-vietnam.html">Vietnam hub</a><a href="hub-mexico.html">Mexico hub</a><a href="network.html#houston">Houston</a><a href="industrial-ai.html">Industrial AI</a></div>
-<div><b>Contact</b><a href="mailto:{EMAIL}">{EMAIL}</a><a href="tel:+12817890699">{TEL_US}</a><a href="tel:+8618322780729">{TEL_CN}</a><span>Energy Corridor, Houston TX</span><span>Tianjin, China</span></div>
+<div><b>Contact</b><a href="mailto:{EMAIL}">{EMAIL}</a><a href="tel:+12817890699">{TEL_US}</a><a href="tel:+8618322780729">{TEL_CN}</a><span>Energy Corridor, Houston TX</span></div>
 </div><div class="fb">{psrc(dark=True)}<span>© 2026 Hylex Energy Consulting</span><span class="fl"><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a></span></div></div></footer>"""
 
 
@@ -339,6 +342,7 @@ TRAILS = {
     "hub-mexico.html": [("Home", "/"), ("Global network", "/network"), ("Mexico hub", "/hub-mexico")],
     "industrial-ai.html": [("Home", "/"), ("Industrial AI", "/industrial-ai")],
     "checklist.html": [("Home", "/"), ("Industrial AI", "/industrial-ai"), ("RFQ checklist", "/checklist")],
+    "playbook.html": [("Home", "/"), ("Industrial AI", "/industrial-ai"), ("AI playbook", "/playbook")],
     "about.html": [("Home", "/"), ("About", "/about")],
     "contact.html": [("Home", "/"), ("Contact", "/contact")],
     "faq.html": [("Home", "/"), ("FAQ", "/faq")],
@@ -472,7 +476,7 @@ def add_img_dims(doc):
 # padded or cut, one keyword per page and no two pages sharing a title. Written 2026-10-20 after
 # the usp-china.com traffic review: both sites were ranking on nothing.
 SEO = {
- "index.html": ("Global Fabrication and Procurement for EPCs | Hylex Energy",
+ "index.html": ("Overseas Steel and Pipe Spool Fabrication, Managed from Houston | Hylex",
   "End to end fabrication program management for EPC companies and asset owners: engineering, procurement, fabrication and project controls in Asia and Mexico."),
  "services.html": ("Fabrication Sourcing and Project Delivery | Hylex Energy",
   "Fabrication program management, procurement and vendor ownership, technical and QA oversight, and project controls for EPC companies and asset owners."),
@@ -482,11 +486,11 @@ SEO = {
   "Global sourcing with vendor qualification, audits, expediting and logistics across China, Vietnam and Mexico, compliant to ASME, API, PED and IEC standards."),
  "capability.html": ("Fabrication Capability: Spools, Vessels, Modules | Hylex",
   "Pipe spooling, structural steel, pressure vessels to 8 m diameter and modules over 1,000 tons, with integrated QA, NDE and digital progress reporting."),
- "hub-china.html": ("China Fabrication and Engineering Hub | Hylex Energy",
+ "hub-china.html": ("Pipe Spool, Vessel and Structural Fabrication in China | Hylex",
   "The China hub: over 200,000 dia-inches of pipe spooling a month, 40,000 tons a year of structural steel, vessels to 8 m diameter and modules to 3,000 tons."),
- "hub-vietnam.html": ("Vietnam Fabrication and Engineering Hub | Hylex Energy",
+ "hub-vietnam.html": ("Structural Steel and Module Fabrication in Vietnam | Hylex",
   "The Vietnam hub: a 195,000 m² yard with a 312 m private jetty, 260 t gantry cranes, 20,000 tons a year of structural steel and 180,000 dia-inches of spooling."),
- "hub-mexico.html": ("Mexico Fabrication Hub at Monterrey | Hylex Energy",
+ "hub-mexico.html": ("Pipe Spool Fabrication and Coating in Monterrey, Mexico | Hylex",
   "The Monterrey hub: 4,000 to 5,000 spools a month, 34,000 factored dia-inches a week, an 11 hectare yard and a 100,000 sq ft coating facility, inside USMCA."),
  "network.html": ("Global Fabrication Network, Houston to Asia | Hylex",
   "Houston headquarters with fabrication and engineering hubs in China, Vietnam and Mexico: capacity, yards, load out and trade position for EPC and owner work."),
@@ -494,27 +498,59 @@ SEO = {
   "Weld inch tracking, progress by piece and by weight from the shop records, NDE against the ITP, material traceability and a digital manufacturing record book."),
  "checklist.html": ("Free RFQ Go / No-Go Checklist for Fabricators | Hylex",
   "Nine questions to answer before anyone spends an hour estimating: scope, certificates, weld procedures, incoterms, terms and the date. Free one page PDF."),
+ "playbook.html": ("Industrial AI Playbook for Plants and Fab Shops | Hylex",
+  "100 AI prompts, 12 skills and 12 agent blueprints for plants and fab shops, covering planning, NCRs, maintenance, safety and purchasing. Free download."),
  "industrial-ai.html": ("Industrial AI for Fabrication and Procurement | Hylex",
-  "Estimating and take off, sales pipeline, shop floor tracking and a private AI agent on your own server, set up for fabricators, suppliers and distributors."),
+  "Three desks for an industrial business: estimating and take off, sales and follow up, marketing and search, with a private AI agent on your own server."),
  "about.html": ("About Hylex Energy Consulting | Houston, Texas",
   "Hylex Energy Consulting, Energy Corridor, Houston TX: end to end fabrication program management for EPC companies and asset owners through a global network."),
  "contact.html": ("Contact Hylex Energy | Request a Fabrication Quote",
-  "Houston TX and Tianjin, China. Send drawings, specifications or a material list for fabrication and procurement pricing, and we reply within one working day."),
+  "Energy Corridor, Houston TX. Send drawings, specifications or a material list for fabrication and procurement pricing, and we reply within one working day."),
  "faq.html": ("FAQ for EPCs and Owners | Hylex Energy Consulting",
   "What a fabrication program manager does, how quality is controlled in a shop you do not own, what an overseas fabricator owes you, and how Hylex prices."),
  "insights.html": ("Insights on Fabrication Sourcing | Hylex Energy",
   "Notes on sourcing fabricated equipment from Asia and Mexico: landed pricing, reading bid packages, vendor qualification and project control systems."),
- "insight-landed-price-from-asia.html": ("What Should a Landed Price from Asia Include? | Hylex",
-  "Seven cost lines that separate a real delivered price from a shop quote, and how to compare offers from Asia fairly before you award the fabrication."),
- "insight-reading-a-bid-package.html": ("How Do You Read a 300 Page Bid Package in a Day? | Hylex",
-  "AI reads every page and cites it, a person checks the result, and what comes out is a scope sheet a fabricator can actually price without a second pass."),
  "404.html": ("Page not found | Hylex Energy Consulting",
   "That page is not on this site. Find global fabrication, procurement and project delivery for EPC companies and asset owners from Hylex Energy Consulting."),
 }
 
 
+POSTS = sorted(json.load(open("posts.json")), key=lambda p: p["date"], reverse=True)
+POST_BY = {p["slug"]: p for p in POSTS}
+
+# Each page links the posts that answer its buyers' questions (24 Dec sweep: every post had one
+# inbound link, from /insights). Home takes the newest three in home().
+BUYER_Q = {
+    "hub-mexico.html": ["asia-or-mexico-where-to-fabricate", "tariffs-on-fabricated-steel-imported-into-the-us-2026",
+                        "how-to-source-pipe-spools-to-asme-b31-3-from-asia-or-mexico"],
+    "hub-china.html": ["how-to-source-pipe-spools-to-asme-b31-3-from-asia-or-mexico",
+                       "how-to-source-structural-steel-fabrication-overseas", "tariffs-on-fabricated-steel-imported-into-the-us-2026"],
+    "hub-vietnam.html": ["how-to-source-structural-steel-fabrication-overseas", "asia-or-mexico-where-to-fabricate"],
+    "capability.html": ["how-to-keep-fabrication-off-a-data-center-critical-path", "how-to-source-structural-steel-fabrication-overseas",
+                        "how-to-source-pipe-spools-to-asme-b31-3-from-asia-or-mexico"],
+    "quality.html": ["qa-nde-fat-on-imported-fabrication", "managing-an-overseas-fabrication-program"],
+    "landed-cost.html": ["tariffs-on-fabricated-steel-imported-into-the-us-2026", "landed-price-from-asia"],
+    "services.html": ["fabrication-sourcing-and-logistics-one-party", "managing-an-overseas-fabrication-program"],
+    "procurement.html": ["fabrication-sourcing-and-logistics-one-party", "managing-an-overseas-fabrication-program"],
+    "network.html": ["asia-or-mexico-where-to-fabricate", "tariffs-on-fabricated-steel-imported-into-the-us-2026"],
+    "digital.html": ["managing-an-overseas-fabrication-program"],
+    "industrial-ai.html": ["reading-a-bid-package"],
+}
+
+
+def buyer_q(slugs):
+    cards = "".join(f'<a class="ic" href="insight-{s}.html"><h3>{e(POST_BY[s]["title"])}</h3>'
+                    f'<p>{e(POST_BY[s]["summary"])}</p><span>Read the answer</span></a>' for s in slugs)
+    return (f'<section class="s"><div class="wrap"><div class="eb">Insights</div><h2>Questions buyers ask</h2>'
+            f'<div class="ig">{cards}</div></div></section>')
+
+
 def page(fn, title, desc, body, active, ld=None):
     title, desc = SEO.get(fn, (title, desc))
+    if fn in BUYER_Q:
+        i = body.rfind('<section class="end">')
+        assert i > -1, "buyer questions sit above the end band: " + fn
+        body = body[:i] + buyer_q(BUYER_Q[fn]) + "\n\n" + body[i:]
     a = ANSWERS.get(fn)
     if a:
         i = body.find("</section>")
@@ -523,8 +559,9 @@ def page(fn, title, desc, body, active, ld=None):
     url = f"{SITE}/" + ("" if fn == "index.html" else fn.replace(".html", ""))
     if fn != "404.html":
         PAGE_INDEX.append((title, desc, url))
-    if fn in LLMS_FULL:
-        PAGE_TEXT.append((LLMS_FULL.index(fn), title, url, plain(body)))
+    if fn in LLMS_FULL or fn.startswith("insight-"):
+        order = LLMS_FULL.index(fn) if fn in LLMS_FULL else len(LLMS_FULL) + len(PAGE_TEXT)
+        PAGE_TEXT.append((order, title, url, plain(body)))
     blocks = list(ld or [])
     bc = breadcrumb_ld(fn)
     if bc:
@@ -637,13 +674,13 @@ ANSWERS = {
    "Record book at handover: material certificates, WPS and PQR, the signed ITP with its NDE reports, hydrotest and FAT records, dimensional and coating records, as built drawings"]),
 
  "industrial-ai.html": (
-  "A separate line of work from the fabrication programs. Hylex builds the estimating, RFQ intake, "
-  "pipeline and shop floor systems it runs its own desk on, and sets the same systems up for "
-  "fabricators, suppliers and distributors on their own servers. It is for an industrial business that "
-  "wants these systems on its own infrastructure rather than another subscription.", [
-   "RFQ intake, take off and estimating, pipeline and follow up, shop floor recording, daily reporting",
-   "Bid packages read sheet by sheet, with spools and components counted and weighed",
-   "Priced against your own past quotes and costs rather than a generic rate book",
+  "A separate line of work from the fabrication programs. Hylex builds the estimating, sales and "
+  "marketing systems it runs its own desk on, and sets the same systems up for fabricators, suppliers "
+  "and distributors on their own servers. It is for an industrial business that wants these systems on "
+  "its own infrastructure rather than another subscription.", [
+   "Three desks: estimating and take off, sales and follow up, marketing and search",
+   "Bid packages read sheet by sheet, with spools and components counted, weighed and typed",
+   "Priced against your own settled jobs rather than a generic rate book, with the error band measured",
    "A private agent on your own server, so the data stays inside the business"]),
 
  "hub-china.html": (
@@ -787,6 +824,8 @@ def home():
 </ol></div>
 </div>
 <div class="cta" style="margin-top:38px"><a class="btn" href="network.html"><span>The global network</span></a></div></div></section>
+
+{buyer_q([p["slug"] for p in POSTS[:3]])}
 
 <section class="s book"><div class="wrap"><div class="eb">The record book</div>
 <div class="bhead"><h2>At load out you get this, not a coordination problem</h2>
@@ -951,6 +990,21 @@ def capability():
 <figure><img src="img-platework.jpg" alt="Access platform and handrail assembly" loading="lazy"><figcaption><b>Platework and secondary steel</b><ul><li>Access platforms, handrails, gratings and ladders</li><li>Pipe supports, guides, anchors, shoes and trunnions</li><li>Engineered to the process and load case</li></ul></figcaption></figure>
 </div></div></section>
 
+<section class="s" id="package"><div class="wrap"><div class="eb">On a package</div><h2>What can we meet on your package?</h2>
+<p style="max-width:68ch">Send the requirements as you wrote them. We answer each one, and say plainly where we cannot.</p>
+<ul class="chk" style="max-width:68ch">
+<li>Basic and detailed engineering, with native model files and non native exports</li>
+<li>PE stamped design in the project state, through our engineering partner, for structural packages</li>
+<li>Fabrication at a shop certified to the code and specification the package calls for</li>
+<li>Material to the ASTM or ASME grades specified, with no substitution unless you approve it</li>
+<li>Galvanizing or paint system as specified, by area</li>
+<li>Delivery to site, sequenced to your construction plan</li>
+</ul>
+<h3 style="margin-top:28px">Stick built or modular?</h3>
+<p style="max-width:68ch">We price both and you compare them on cost and schedule. Shipping empty modules often does not pay, because you are paying to move air. Modules start to win when they arrive with the pipe, cable tray or equipment already installed, and we will price that option too.</p>
+<p style="max-width:68ch">If you need an NDA before you share drawings, send it and we will sign it.</p>
+</div></section>
+
 <section class="s" id="qa"><div class="wrap"><div class="split rev">
 <div><div class="eb">Quality</div><h2>How is quality controlled across the hubs?</h2>
 <p>Comprehensive inspection and test plans, non destructive examination covering VT, MT, PT, RT, UT and PMI, factory acceptance testing and complete documentation packages.</p>
@@ -968,6 +1022,7 @@ def capability():
 <div>Power<span>Boiler steel, ducting and balance of plant.</span></div>
 <div>Mining<span>Processing structures, chutes, tanks and platework.</span></div>
 <div>Semiconductor<span>High purity piping, skids and clean utility packages.</span></div>
+<div>Data centers<span>Structural steel, pipe racks, cooling skids and module frames.</span></div>
 </div></div></section>
 
 {end_band("Send a fabrication scope", "Drawings, line lists or an equipment schedule. We come back with capacity, route and lead time.")}"""
@@ -978,7 +1033,7 @@ def capability():
 
 HUBS = {
     "china": dict(
-        name="China", title="China fabrication and engineering hub", img="img-hub-china.jpg",
+        name="China", title="Pipe spool, vessel and structural fabrication in China", img="img-hub-china.jpg",
         lead="China is the backbone of the delivery platform, combining fabrication capacity, heavy engineering and modularisation at a scale and flexibility that is hard to match elsewhere.",
         kpi=[("200,000+", "Dia-inches of pipe spooling per month"),
              ("40,000+", "Tons a year of structural steel and platework"),
@@ -994,7 +1049,7 @@ HUBS = {
         ],
         desc="China fabrication and engineering hub: over 200,000 dia-inches of pipe spooling a month, 40,000 tons a year of structural steel, vessels to 8 m diameter and modules to 3,000 tons."),
     "vietnam": dict(
-        name="Vietnam", title="Vietnam fabrication and engineering hub", img="img-structural.jpg",
+        name="Vietnam", title="Structural steel and module fabrication in Vietnam", img="img-structural.jpg",
         imgalt="Heavy structural module fabricated and painted for load out",
         lead="Vietnam covers heavy structural fabrication, modular assembly and integrated process units, with deep water load out and a trade position that gives EPCs an alternative to China based supply.",
         kpi=[("195,000 m²", "Total yard area, 136,000 m² outdoor fabrication and laydown"),
@@ -1005,11 +1060,11 @@ HUBS = {
             ("Production capacity", ["Structural steel over 20,000 tons a year", "Pipe spooling over 180,000 dia-inches a year", "Process skids and modular units, over 60 units a year"]),
             ("Integrated facilities", ["Machining, cutting, rolling, cap forming and hot induction bending", "Dedicated blasting, painting and coating halls to ISO 12944 and NORSOK M-501", "Pressure vessel fabrication, piping, outfitting and pre dressing"]),
             ("Logistics and load out", ["Direct deep sea access from the private jetty", "Heavy haul SPMT handling and sea fastening engineering"]),
-            ("Trade position", ["Favourable trade status with North America, Europe and Australia", "Lets EPCs diversify sourcing and reduce trade exposure without losing cost position"]),
+            ("Trade position", ["Section 301 is a China measure and does not apply to Vietnam origin. Section 232 still applies to covered steel articles", "Lets EPCs diversify sourcing and reduce trade exposure without losing cost position"]),
         ],
         desc="Vietnam fabrication hub: 195,000 m² yard, 312 m private jetty, 260 t gantry cranes, over 20,000 tons a year of structural steel and 180,000 dia-inches of pipe spooling."),
     "mexico": dict(
-        name="Mexico", title="Mexico fabrication and engineering hub", img="img-hub-mexico.jpg",
+        name="Mexico", title="Pipe spool fabrication and coating in Monterrey, Mexico", img="img-hub-mexico.jpg",
         lead="Monterrey gives North American projects pipe spooling and industrial coating capacity an hour and a half from the Texas border, inside USMCA, with direct port and rail connections.",
         kpi=[("4,000 to 5,000", "Spools a month on a single shift"),
              ("34,000", "Factored dia-inches a week of welding throughput"),
@@ -1019,7 +1074,7 @@ HUBS = {
             ("Pipe spool fabrication", ["CNC cutting and beveling, multi process and automated welding", "Spoolgen detailing and SAM material tracking and allocation", "NDE and heat treatment services", "Real time spool tracking and data analytics"]),
             ("Blasting and coating", ["Ultra high solids and liquid coatings, thermal spray aluminium", "Climate controlled blasting and painting environments", "7,400 m² painting area, 3,350 m² weekly painting output"]),
             ("Structural pipe supports", ["Shop attached and field supports, guides, anchors, shoes, trunnions, base plates and dummy legs", "Engineered to the specific process and load requirement"]),
-            ("Trade and workforce", ["USMCA tariff and customs advantage for North American projects", "Direct port and rail connections for rapid export", "Licensed and accredited local workforce"]),
+            ("Trade and workforce", ["Inside USMCA, an hour and a half from the Texas border", "Section 232 still applies to covered steel articles from Mexico unless an exemption applies, so we confirm the HTS line and origin basis for each package with your customs broker", '<a href="insight-tariffs-on-fabricated-steel-imported-into-the-us-2026.html" style="color:var(--green-d);font-weight:600">What tariffs apply in 2026</a>', "Direct port and rail connections for rapid export", "Licensed and accredited local workforce"]),
         ],
         desc="Mexico fabrication hub at Monterrey: 4,000 to 5,000 spools a month, 34,000 factored dia-inches a week, an 11 hectare yard and a 100,000 sq ft coating facility, inside USMCA."),
 }
@@ -1133,17 +1188,113 @@ def digital():
                 body, "digital.html", [service_ld("Project controls and reporting", "Weld inch tracking, progress by piece and weight, NDE against the ITP, material traceability and digital manufacturing record books.", "/digital")])
 
 
+SHOWCASE_FLOWS = json.load(open("parts/showcase-flows.json"))
+STEP_TAG = {"trigger": "Starts", "tool": "Script", "ai": "AI", "gate": "Person decides", "output": "Result"}
+
+
+def flow_steps(f):
+    """One flow as numbered step cards; a gate may carry a plain note on what each answer does."""
+    cards = []
+    for i, n in enumerate(f["nodes"], 1):
+        br = f'<p class="br">{e(n["note"])}</p>' if n.get("note") else ""
+        cards.append(f'<div role="listitem" class="{n["type"]}"><span>{i:02d}</span><i>{STEP_TAG[n["type"]]}</i>'
+                     f'<b>{e(n["label"])}</b><p>{e(n["sub"])}</p>{br}</div>')
+    return f'<div class="steps flow" role="list">{"".join(cards)}</div>'
+
+
+def showcase():
+    desks = zip(("Desk one", "Desk two", "Desk three"), ("Estimating", "Sales", "Marketing"), SHOWCASE_FLOWS)
+    flows = "".join(f'<div class="fl"><div class="eb">{d} · {k}</div><h3>{e(f["name"])}</h3><p>{e(f["summary"])}</p>{flow_steps(f)}</div>'
+                    for d, k, f in desks)
+    legend = " ".join(f"<i>{t}</i>" for t in STEP_TAG.values())
+    return f"""<section class="s" id="showcase"><div class="wrap"><div class="eb">See it run</div><h2>Three jobs, step by step</h2>
+<p class="lead">Each desk is a set of fixed steps. Scripts do the counting, the model does the reading, and a person makes every decision that leaves the building.</p>
+<p class="flow-key">{legend}</p>
+{flows}</div></section>"""
+
+
 def industrial_ai():
-    body = f"""{banner(['<a href="index.html">Home</a>', 'Industrial AI'], "The systems an industrial desk runs on",
-        "A separate line of work. We build and run the estimating, sales and shop floor systems behind our own fabrication programs, and we set the same systems up for fabricators, suppliers and distributors on their own servers.", "Industrial AI")}
+    body = f"""{banner(['<a href="index.html">Home</a>', 'Industrial AI'], "More bids out, nothing dropped, found when buyers look",
+        "A separate line of work. We build and run the estimating, sales and marketing systems behind our own fabrication programs, then set the same ones up for fabricators, suppliers and distributors on their own servers. Send one bid package and you get the take off and the clarification list back, so you can judge the work before you commit to anything.", "Industrial AI")}
 
 <section class="s"><div class="wrap"><div class="eb">What we build</div><h2>What does an industrial AI consultant actually build?</h2>
+<p class="lead">Three desks. Estimating turns a bid package into a priced offer. Sales keeps every enquiry answered and every account warm. Marketing gets you found by the buyer and by the assistant the buyer asks.</p>
+<div class="doors">
+<div class="door"><div class="eb"><b>Desk one</b></div><h3>Estimating and take off</h3>
+<p>From the drawing set to the submission pack, priced against your own settled jobs rather than a generic rate book.</p></div>
+<div class="door"><div class="eb"><b>Desk two</b></div><h3>Sales and follow up</h3>
+<p>Every enquiry on one board, every promise closed, every quiet account chased on schedule.</p></div>
+<div class="door"><div class="eb"><b>Desk three</b></div><h3>Marketing and search</h3>
+<p>Found when a buyer searches, and cited when a buyer asks an AI assistant instead.</p></div>
+<div class="door"><div class="eb"><b>Underneath</b></div><h3>A private agent</h3>
+<p>On your own server, reading your own systems, working with your team in the chat app they already use.</p></div>
+</div></div></section>
+
+{showcase()}
+
+<section class="s" id="estimating" style="background:var(--soft)"><div class="wrap"><div class="eb">Desk one</div><h2>Estimating and take off</h2>
+<div class="nlist">
+<div><b>Bid pack intake</b><ul>
+<li>Drawings, specifications, data sheets, bills of quantity in Excel, Word documents and zipped packages read sheet by sheet</li>
+<li>An intake brief, a scope and item table and the clarification list, before anyone opens a spreadsheet</li>
+<li>A go or no go screen first, so estimating hours are not spent on a job you were never going to win</li></ul></div>
+<div><b>Take off</b><ul>
+<li>Pipe spools counted, weighed and typed against the piping class: dia inch and weld inches, B16.9 fittings, B16.5 flanges, B36.10 weights, radiography, hydrotest, post weld heat treatment and paint</li>
+<li>Structural steel by section and weight band, with galvanising or paint area and non destructive testing</li>
+<li>Platework and liners: chutes, bins, hoppers, ducting and spill trays, with wear plate, rubber, ceramic, polyurethane and UHMWPE separated</li>
+<li>Vessels, tanks, header boxes and process skids split into frame, spools, supports and assembly</li>
+<li>Conflicts and missing information raised as a flag register rather than assumed into a rate</li></ul></div>
+<div><b>Pricing</b><ul>
+<li>Priced against your own quoted, sent and settled jobs, with the error band measured before you trust it</li>
+<li>Supplier and subcontract quotes benchmarked against your own price book, with the source shown</li>
+<li>A fixed check every number passes before it leaves: terms, risk, rate source, cost floor, heavy wall, alloy, exchange rate, arithmetic and attachments</li>
+<li>Revisions handled when the client asks for a discount, sends a draft purchase order or pushes terms</li></ul></div>
+<div><b>Submission</b><ul>
+<li>The client price schedule filled, the cover letter that leads with the offer, clarifications and deviations, delivery and payment schedules</li>
+<li>One pack, assembled and checked, in your own house style</li></ul></div>
+</div></div></section>
+
+<section class="s" id="sales"><div class="wrap"><div class="eb">Desk two</div><h2>Sales and follow up</h2>
+<div class="nlist">
+<div><b>Nothing waits</b><ul>
+<li>Who is owed a reply, across every mailbox, and what is overdue</li>
+<li>Open loops found and closed: promises made and not kept, questions unanswered for days</li>
+<li>Quiet accounts chased on schedule, with the silence verified against the live mailbox instead of a local log</li>
+<li>Stale and at risk deals listed by days since the last real contact</li></ul></div>
+<div><b>Before you call</b><ul>
+<li>A one screen brief on the company: history, past enquiries, what was quoted, what went wrong last time</li>
+<li>Account plans on the targets that matter, with the buying units and the people mapped</li>
+<li>Prospect lists built from a profile you set, checked against who you already know</li>
+<li>The warmest way in to a company you have never sold to</li></ul></div>
+<div><b>After the meeting</b><ul>
+<li>Calls joined, recorded and transcribed, then turned into a recap with the next actions</li>
+<li>Follow up drafted on the thread it belongs to, for a person to release</li>
+<li>Prequalification forms, vendor registrations and buyer questions answered from your own approved documents only</li></ul></div>
+</div></div></section>
+
+<section class="s" id="marketing" style="background:var(--soft)"><div class="wrap"><div class="eb">Desk three</div><h2>Marketing and search</h2>
+<div class="nlist">
+<div><b>Found</b><ul>
+<li>Technical audit of the site: titles, structured data, speed, crawl, the pages a buyer actually searches for</li>
+<li>Whether you appear when a buyer asks an AI assistant about your trade, scored against the rivals you name</li>
+<li>Drift watched after every change, so a release does not quietly cost you the ranking you had</li></ul></div>
+<div><b>Written like you</b><ul>
+<li>Drafts rewritten so they read like a person in your business wrote them, in English or Chinese</li>
+<li>Every claim on a deck or a page checked against a source before it ships, with the unprovable ones pulled</li>
+<li>Client decks built in your own template from your verified facts and your own photographs</li></ul></div>
+<div><b>Watching</b><ul>
+<li>Competitor pages snapshotted and compared, material changes only, silence when nothing moved</li>
+<li>Sourced and dated research on a market, a buyer or a technology, with the date on every claim</li></ul></div>
+</div></div></section>
+
+<section class="s"><div class="wrap"><div class="eb">What you receive</div><h2>What lands in your hands</h2>
 <table><tbody>
-<tr><td>RFQ intake</td><td>Inbound enquiries read, drawings sorted, scope summarised and filed to the job before anyone opens the mail</td></tr>
-<tr><td>Take off and estimating</td><td>Every sheet of a bid package read, spools and components counted and weighed, priced against your own past quotes and costs</td></tr>
-<tr><td>Pipeline and follow up</td><td>Every enquiry on one board, tied to its mail thread, with open offers and quiet accounts chased on schedule</td></tr>
-<tr><td>Shop floor</td><td>Fit up, welding and final check recorded by piece and by weight, from the shop’s own workbooks</td></tr>
-<tr><td>Reporting</td><td>Pipeline, deadlines and progress in one daily brief instead of four spreadsheets</td></tr>
+<tr><td>Take off workbook</td><td>Every line with its quantity, weight and source, in Excel, ready for your estimator to price or to check</td></tr>
+<tr><td>Priced sheet</td><td>The offer with its assumptions on the face of it, not buried inside a rate</td></tr>
+<tr><td>Clarification list</td><td>What the package did not say, written as questions you can send to the client</td></tr>
+<tr><td>Flag register</td><td>Conflicts, missing dimensions and anything that needed a decision, listed rather than assumed</td></tr>
+<tr><td>Submission pack</td><td>Price schedule, cover letter, deviations and schedules, assembled and checked as one pack</td></tr>
+<tr><td>Daily brief</td><td>Pipeline, deadlines and what is overdue, in one message instead of four spreadsheets</td></tr>
 </tbody></table></div></section>
 
 <section class="s" style="background:var(--soft)"><div class="wrap"><div class="eb">In use</div><h2>Running systems, not screenshots of a demo</h2>
@@ -1170,19 +1321,32 @@ def industrial_ai():
 <div class="nlist">
 <div><b>01 · Trial</b><p>Send one bid package. We return the take off and the clarification list, so you can judge the work before committing to anything.</p></div>
 <div><b>02 · Your data</b><p>Past quotes, cost history and the mailbox connected, read only, on your own server.</p></div>
-<div><b>03 · One desk first</b><p>Estimating or sales, whichever is costing you most. Running in weeks, not a programme.</p></div>
-<div><b>04 · Then the rest</b><p>Shop floor, reporting and the agent added once the first desk is relied on.</p></div>
+<div><b>03 · One desk first</b><p>Estimating, sales or marketing, whichever is costing you most. Running in weeks, not a programme.</p></div>
+<div><b>04 · Then the rest</b><p>The second and third desks, the reporting and the agent, added once the first one is relied on.</p></div>
+</div></div></section>
+
+<section class="s" id="limits"><div class="wrap"><div class="eb">Straight about it</div><h2>What this does not do</h2>
+<div class="nlist">
+<div><b>Not engineering</b><p>No detailing, no connection design, no stamped calculations. The take off reads the drawings you already have.</p></div>
+<div><b>Not a code checker</b><p>It does not sign a design off against AISC, AWS D1.1 or ACI 318, and it does not qualify a weld procedure. What it cannot resolve goes on the flag register for your engineer.</p></div>
+<div><b>Not automatic pricing</b><p>Rates and margin stay yours. Every price is an input a person sets, and a person releases every document that leaves the building.</p></div>
+<div><b>Not nesting or CAM</b><p>No plate nesting, no cut lists out of the model, no link into your machines.</p></div>
+<div><b>Not a replacement for your estimator</b><p>It hands them the take off, the flags and the checks. The judgement stays theirs.</p></div>
 </div></div></section>
 
 <section class="s" id="checklist"><div class="wrap"><div class="eb">Free download</div><h2>The RFQ go / no-go checklist</h2>
 <p class="aip" style="max-width:720px;margin:0 0 22px">Nine questions to answer before anyone spends an hour estimating. One page, no newsletter signup.</p>
 <a class="btn p" href="checklist.html">Get the checklist</a></div></section>
 
+<section class="s" id="playbook" style="background:var(--soft)"><div class="wrap"><div class="eb">Free download</div><h2>The Industrial AI Playbook</h2>
+<p class="aip" style="max-width:720px;margin:0 0 22px">100 prompts, 12 skills and 12 agents for plants and fab shops, with a 30-day quick start. A PDF and a filterable spreadsheet.</p>
+<a class="btn p" href="playbook.html">Get the free playbook</a></div></section>
+
 {end_band("Send us one bid package", "We return the take off and a clarification list, so you can judge the work. No system access needed to start.",
           ("Send a package", "contact.html"), ("Ask about a setup", f"mailto:{EMAIL}?subject=Industrial%20AI%20setup"))}"""
     return page("industrial-ai.html", "Industrial AI | Hylex Energy Consulting",
-                "Estimating and take off, sales pipeline, shop floor tracking and a private AI agent on your own server, set up for fabricators, suppliers and distributors.",
-                body, "industrial-ai.html", [service_ld("Industrial AI systems", "Estimating and take off, sales pipeline, shop floor tracking and a private AI agent, set up for fabricators, suppliers and distributors.", "/industrial-ai")])
+                "Three desks for an industrial business: estimating and take off, sales and follow up, marketing and search, with a private AI agent on your own server.",
+                body, "industrial-ai.html", [service_ld("Industrial AI systems", "Estimating and take off, sales and follow up, marketing and search, with a private AI agent on your own server, set up for fabricators, suppliers and distributors.", "/industrial-ai")])
 
 
 def checklist():
@@ -1202,10 +1366,11 @@ def checklist():
 <script>(function(){var f=document.getElementById('gf'),m=document.getElementById('gm'),d=document.getElementById('gd');
 f.addEventListener('submit',async function(e){e.preventDefault();
 if(!f.name.value.trim()||!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(f.email.value)){m.textContent='Please give your name and a valid work email.';return}
+var sb=f.querySelector('button');if(sb.disabled)return;sb.disabled=true;
 m.textContent='Sending...';try{var r=await fetch('/api/inquiry',{method:'POST',body:new FormData(f)});var j=await r.json();
-if(j.ok){m.textContent='Here it is. The download is below, and a copy of your details is with us.';d.hidden=false;f.querySelector('button').style.display='none'}
-else m.textContent=j.error||'Could not send. Please email amac@hylexenergy.com for the checklist.'}
-catch(x){m.textContent='Could not send. Please email amac@hylexenergy.com for the checklist.'}})})();</script>"""
+if(j.ok){window.hxSent&&hxSent();m.textContent='Here it is. The download is below, and a copy of your details is with us.';d.hidden=false;sb.style.display='none'}
+else{sb.disabled=false;m.textContent=j.error||'Could not send. Please email amac@hylexenergy.com for the checklist.'}}
+catch(x){sb.disabled=false;m.textContent='Could not send. Please email amac@hylexenergy.com for the checklist.'}})})();</script>"""
 
     body = f"""{banner(['<a href="index.html">Home</a>', '<a href="industrial-ai.html">Industrial AI</a>', 'RFQ checklist'],
         "The RFQ go / no-go checklist",
@@ -1225,6 +1390,96 @@ catch(x){m.textContent='Could not send. Please email amac@hylexenergy.com for th
     return page("checklist.html", "RFQ go / no-go checklist | Hylex Energy Consulting",
                 "Nine questions to answer before anyone spends an hour estimating, as a free one page PDF for fabricators.",
                 body, "industrial-ai.html")
+
+
+PLAYBOOK_FAQ = [
+ ("Who is this for?", "Plant managers, operations and production managers, quality and maintenance leads, EHS coordinators, buyers and manufacturing engineers in industrial companies."),
+ ("Do I need special software?", "No. You need an AI tool your company has approved and the ability to export data from your existing systems."),
+ ("Is my data safe?", "The playbook does not collect your data. It includes rules on what to paste and what to keep out, so you can use it within your company's policies."),
+ ("Is it really free?", "Yes. You get the full playbook after filling in the short form."),
+ ("What is the AI process audit?", "A free 30-minute call where Hylex looks at one process in your plant with you and shows what an agent with a human checkpoint could look like for it. There is no obligation."),
+]
+
+
+def playbook():
+    benefits = """<div><b>Built for job shops and heavy industry.</b><p>Prompts speak the language of fabrication, machining, process equipment, oilfield and energy supply, and plant maintenance: mill certs, weld repairs, hold points, burn tables, PM backlogs.</p></div>
+<div><b>Clear inputs, finished outputs.</b><p>Every prompt tells you exactly what to paste in and what you get back, such as a ranked list, a draft NCR, or a customer-ready status note.</p></div>
+<div><b>Works with the systems you already have.</b><p>If you can export a table from your ERP, MES, CMMS or a spreadsheet, you can use it today in your company-approved AI tool.</p></div>
+<div><b>Human review built in.</b><p>Every agent blueprint stops at a named human checkpoint, and the governance section covers data handling and accuracy checks.</p></div>
+<div><b>A 30-day plan to get started.</b><p>One area, one owner, real data, and a clear decision on day 30.</p></div>"""
+    inside = """<div><b>100 prompts</b><p>Across 10 areas: production planning, shop floor and OEE, quality and NCR/CAPA, maintenance and reliability, safety and EHS, purchasing and suppliers, cost and variance (actual vs. standard), workforce, engineering changes, and customer orders and on-time delivery.</p></div>
+<div><b>12 reusable skills</b><p>Such as a shop data normalizer, a tolerance and units checker and a root cause interviewer.</p></div>
+<div><b>12 agent blueprints</b><p>With trigger, inputs, steps, systems touched, deliverable and human checkpoint.</p></div>
+<div><b>30-day quick start</b><p>Laid out week by week.</p></div>
+<div><b>Governance rules</b><p>For data handling, human review and accuracy.</p></div>
+<div><b>Two files</b><p>Delivered as a PDF and a filterable spreadsheet.</p></div>"""
+    roles = ["Plant or General Manager", "Operations or Production", "Quality", "Maintenance or Reliability", "EHS",
+             "Purchasing or Supply Chain", "Engineering", "Owner or Executive", "Other"]
+    sizes = ["1 to 49", "50 to 199", "200 to 499", "500 to 999", "1,000 or more"]
+    opts = lambda xs: '<option value="">Choose one</option>' + "".join(f"<option>{e(x)}</option>" for x in xs)
+    form = f"""<form id="pf" class="inq" method="post">
+<p class="aip" style="max-width:700px;margin:0 0 26px">Fill in the short form and the download appears on this page.</p>
+<input type="text" name="website" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px">
+<div class="fg"><label>First name*<input name="first_name" autocomplete="given-name" required pattern=".*\\S.*"></label><label>Last name*<input name="last_name" autocomplete="family-name" required pattern=".*\\S.*"></label>
+<label>Work email*<input type="email" name="email" autocomplete="email" required></label><label>Company*<input name="company" autocomplete="organization" required></label>
+<label>Role*<select name="role" required>{opts(roles)}</select></label><label>Company size (employees)*<select name="size" required>{opts(sizes)}</select></label>
+<label class="full">Biggest bottleneck right now (optional)<textarea name="bottleneck" rows="3"></textarea></label></div>
+<input type="hidden" name="name"><input type="hidden" name="type" value="Guide"><input type="hidden" name="lang" value="en"><input type="hidden" name="guide" value="playbook">
+<button class="btn p" type="submit">Send me the playbook</button>
+<p class="src">By submitting, you agree that Hylex Energy may email you about the playbook. We do not share your details.</p>
+<p id="pm" class="inqmsg" aria-live="polite"></p></form>
+<div id="pd" hidden><h3 tabindex="-1">Your playbook is ready</h3>
+<div class="cta"><a class="btn p" href="/Hylex-Industrial-AI-Playbook.pdf" download>Download the PDF</a><a class="btn" href="/Hylex-Industrial-AI-Playbook.xlsx" download>Download the spreadsheet</a></div>
+<h3>Where to start</h3><p>Open the Quick Start sheet and pick one area with a visible pain point. Run five prompts from that category on real data this week.</p>
+<h3>Want help picking the first process?</h3><p>Book a free 30-minute AI process audit with Hylex.</p>
+<button id="pa" class="btn p" type="button">Request the free audit</button>
+<p id="pam" class="inqmsg" aria-live="polite" tabindex="-1"></p></div>
+<style>.inq .fg{{display:grid;grid-template-columns:1fr;gap:14px;max-width:820px;margin-bottom:18px}}@media(min-width:700px){{.inq .fg{{grid-template-columns:1fr 1fr}}}}
+.inq label{{display:flex;flex-direction:column;font-size:14px;font-weight:600;color:var(--mute);gap:6px;min-width:0}}.inq .full{{grid-column:1/-1}}
+.inq input,.inq select,.inq textarea{{width:100%;box-sizing:border-box;min-width:0;font:inherit;font-size:16px;border:1px solid #cfd3d6;border-radius:4px;padding:11px 12px;color:var(--ink);background:#fff}}
+.inqmsg{{margin-top:12px;font-weight:600}}#pd h3{{margin:28px 0 8px}}#pd h3:first-child{{margin-top:0}}#pd .cta{{margin:18px 0 8px}}#pd p{{max-width:68ch}}</style>
+<script>(function(){{var f=document.getElementById('pf'),m=document.getElementById('pm'),d=document.getElementById('pd'),
+a=document.getElementById('pa'),am=document.getElementById('pam'),x=f.elements,
+fail='Could not send. Please email {EMAIL} and we will send the playbook.',afail='Could not send. Please email {EMAIL} to book the audit.';
+async function post(b){{return (await fetch('/api/inquiry',{{method:'POST',body:b}})).json()}}
+f.addEventListener('submit',async function(e){{e.preventDefault();
+x.namedItem('name').value=x.first_name.value.trim()+' '+x.last_name.value.trim();
+var sb=f.querySelector('button[type=submit]');if(sb.disabled)return;sb.disabled=true;
+m.textContent='Sending...';try{{var j=await post(new FormData(f));
+if(j.ok){{window.hxSent&&hxSent();f.hidden=true;d.hidden=false;d.querySelector('h3').focus()}}else{{sb.disabled=false;m.textContent=j.error||fail}}}}catch(_){{sb.disabled=false;m.textContent=fail}}}});
+a.addEventListener('click',async function(){{var b=new FormData(f);b.set('type','Enquiry');b.delete('guide');
+b.set('message','Requests the free 30-minute AI process audit after downloading the playbook.');
+a.disabled=true;am.textContent='Sending...';try{{var j=await post(b);
+if(j.ok){{a.style.display='none';am.textContent='Thanks. We have your request and will be in touch.';am.focus()}}else{{a.disabled=false;am.textContent=j.error||afail}}}}
+catch(_){{a.disabled=false;am.textContent=afail}}}})}})();</script>"""
+    faq = "".join(f'<div><h3>{e(q)}</h3><p>{e(a)}</p></div>' for q, a in PLAYBOOK_FAQ)
+
+    body = f"""{banner(['<a href="index.html">Home</a>', '<a href="industrial-ai.html">Industrial AI</a>', 'AI playbook'],
+        "The Industrial AI Playbook: 100 prompts, 12 skills and 12 agents for plants and fab shops",
+        "Ready-to-run AI prompts for the work that fills your week: schedules, shift reports, NCRs, maintenance backlogs, safety documents, purchasing and receiving, and customer order status. Written for build-to-order manufacturers, not consumer goods lines. Free download.", "Free download")}
+
+<section class="s" id="benefits"><div class="wrap"><div class="eb">Benefits</div><h2>Written for build-to-order manufacturers</h2>
+<div class="nlist">{benefits}</div>
+<div class="cta" style="margin-top:28px"><a class="btn p" href="#get">Get the free playbook</a></div></div></section>
+
+<section class="s" id="inside" style="background:var(--soft)"><div class="wrap"><div class="eb">What's inside</div><h2>100 prompts, 12 skills and 12 agent blueprints</h2>
+<div class="nlist">{inside}</div></div></section>
+
+<section class="s" id="get"><div class="wrap"><div class="eb">Get the playbook</div><h2>Get the free playbook</h2>
+{form}</div></section>
+
+<section class="s" id="faq" style="background:var(--soft)"><div class="wrap"><div class="eb">FAQ</div><h2>Before you download</h2>
+<div class="faq">{faq}</div></div></section>
+
+{end_band("Want these running as real agents in your plant?",
+          "Book a free 30-minute AI process audit with Hylex.",
+          ("Book the free audit", f"mailto:{EMAIL}?subject=AI%20process%20audit"), ("Get the free playbook", "#get"))}"""
+    ld = [{"@context": "https://schema.org", "@type": "FAQPage",
+           "mainEntity": [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}}
+                          for q, a in PLAYBOOK_FAQ]}]
+    return page("playbook.html", "Industrial AI Playbook | Hylex Energy Consulting",
+                "100 prompts, 12 skills and 12 agents for plants and fab shops, as a free PDF and spreadsheet.",
+                body, "industrial-ai.html", ld)
 
 
 def about():
@@ -1266,12 +1521,12 @@ def contact():
 
 <section class="s" style="background:var(--soft)"><div class="wrap"><div class="eb">Direct</div><h2>Other ways to reach us</h2>
 <div class="tags">
-<div>Email<span><a href="mailto:{EMAIL}" style="color:var(--green-d);font-weight:600">{EMAIL}</a></span></div>
-<div>United States<span><a href="tel:+12817890699" style="color:var(--green-d);font-weight:600">{TEL_US}</a><br>Energy Corridor, Houston TX</span></div>
-<div>China<span><a href="tel:+8618322780729" style="color:var(--green-d);font-weight:600">{TEL_CN}</a><br>Tianjin</span></div>
+<div>Email<span><a href="mailto:{EMAIL}" style="color:var(--green-d);font-weight:600;display:inline-block;padding:12px 0">{EMAIL}</a></span></div>
+<div>United States<span><a href="tel:+12817890699" style="color:var(--green-d);font-weight:600;display:inline-block;padding:12px 0">{TEL_US}</a><br>Energy Corridor, Houston TX</span></div>
+<div>China<span><a href="tel:+8618322780729" style="color:var(--green-d);font-weight:600;display:inline-block;padding:12px 0">{TEL_CN}</a></span></div>
 </div></div></section>"""
     return page("contact.html", "Contact | Hylex Energy Consulting",
-                "Contact Hylex Energy Consulting. Energy Corridor, Houston TX and Tianjin, China. Send drawings, specifications or a material list and we reply within one working day.",
+                "Contact Hylex Energy Consulting. Energy Corridor, Houston TX. Send drawings, specifications or a material list and we reply within one working day.",
                 body, "contact.html")
 
 
@@ -1308,9 +1563,9 @@ FAQ = [
   ("Where does the work ship from?",
    "Hylex ships from China and Vietnam by sea, including a 312 m private jetty with 10,000 DWT load out and 20 t/m² quay bearing at the Vietnam yard. Mexico serves North American projects by road and rail from Monterrey, an hour and a half from the Texas border."),
   ("Should fabrication go to China, Vietnam or Mexico?",
-   "It depends on the package rather than on a standing preference. China gives volume, heavy yard capacity and short lead times. Vietnam carries favourable trade status with North America, Europe and Australia and has the jetty for modules. Mexico sits inside USMCA and is nearest for North American spools. Hylex returns the routing with the offer."),
+   "It depends on the package rather than on a standing preference. China gives volume, heavy yard capacity and short lead times. Vietnam has the jetty for modules, and Section 301 is a China measure that does not apply to Vietnam origin, though Section 232 still applies to covered articles. Mexico sits inside USMCA and is nearest for North American spools. Hylex returns the routing with the offer."),
   ("How do you deal with tariffs and trade risk?",
-   "By sourcing across three regions rather than one. Vietnam carries favourable trade status with North America, Europe and Australia, Mexico sits inside USMCA, and China gives volume and lead time. A trade decision in one region does not reprice a whole Hylex package."),
+   "By sourcing across three regions rather than one. Section 232 still applies to covered steel articles from all three. Section 301 is a China measure and does not apply to Vietnam origin, Mexico sits inside USMCA, and China gives volume and lead time. A trade decision in one region does not reprice a whole Hylex package."),
   ("Does USMCA cover fabricated steel from Mexico?",
    "Treatment turns on rules of origin and on the tariff classification of the finished item, not on the fabrication address alone, so it is confirmed per package rather than assumed. Hylex fabricates in Monterrey for North American projects and sets out the origin and classification basis with the offer so your customs broker can confirm the duty position."),
  ]),
@@ -1500,10 +1755,7 @@ the four things that decide the figure for your package.</p>
 
 def insights():
     posts = sorted(json.load(open("posts.json")), key=lambda p: p["date"], reverse=True)
-    css = ('<style>.ig{display:grid;gap:18px}@media(min-width:800px){.ig{grid-template-columns:1fr 1fr}}'
-           '.ic{display:block;border:1px solid var(--line);border-top:3px solid var(--green);background:var(--soft);padding:24px}'
-           '.ic h2{font-size:22px;letter-spacing:-.012em;line-height:1.14;margin:8px 0 10px}.ic p{color:var(--mute);margin:0 0 12px}.ic span{font-weight:600;color:var(--green-d)}'
-           '.art p{font-size:18px;line-height:1.75;color:#2a3135;max-width:760px}'
+    css = ('<style>.art p{font-size:18px;line-height:1.75;color:#2a3135;max-width:760px}'
            '.art p.byl{font-size:14px;color:var(--mute);border-bottom:1px solid var(--line);padding-bottom:16px;margin:0 0 26px}'
            '.art h2{font-size:clamp(21px,2vw,25px);letter-spacing:-.012em;line-height:1.2;margin:34px 0 12px;max-width:760px}'
            '.art ul.al{list-style:none;margin:0 0 18px;padding:0;max-width:760px}'
@@ -1568,7 +1820,7 @@ def insights():
                "author": {"@type": "Person", "@id": PERSON_ID, "name": FOUNDER,
                           "url": SITE + "/about", "sameAs": [LI_PERSON]},
                "publisher": {"@id": ORG_ID}}]
-        urls.append(page(f'insight-{p["slug"]}.html', f'{p["title"]} | Hylex Energy Consulting', p["summary"],
+        urls.append(page(f'insight-{p["slug"]}.html', f'{p["title"]} | Hylex', p["summary"],
                          pb, "insights.html", ld))
     return urls
 
@@ -1599,10 +1851,11 @@ def privacy():
 </div></section>
 
 <section class="s"><div class="wrap"><h2>When you contact us</h2>
-<p style="max-width:68ch">The enquiry form, the call request, the chat and the checklist download all reach us as a message, and a copy is kept in a private log so an enquiry cannot be lost.</p>
+<p style="max-width:68ch">The enquiry form, the call request, the chat and the free downloads all reach us as a message, and a copy is kept in a private log so an enquiry cannot be lost.</p>
 <table><tbody>
 <tr><td>Enquiry or call request</td><td>Your name, company, email, phone, country, the scope, material or code, quantity, the dates you need, any link you give, your message, and a file if you attach one up to 4 MB</td></tr>
-<tr><td>Checklist download</td><td>Your name and email only</td></tr>
+<tr><td>Checklist download</td><td>Your name and email, and your company and what you fabricate if you give them</td></tr>
+<tr><td>Playbook download</td><td>Your first and last name, work email, company, role and company size, and your biggest bottleneck if you give it</td></tr>
 <tr><td>Chat</td><td>What you type, and your name and email if you give them</td></tr>
 <tr><td>Recorded with all of them</td><td>Date and time, IP address, country and city, and the page you were on</td></tr>
 </tbody></table>
@@ -1704,7 +1957,7 @@ def lastmod(url):
 def main():
     make_webp()
     urls = [home(), services(), engineering(), procurement(), capability(), network(),
-            hub("china"), hub("vietnam"), hub("mexico"), digital(), industrial_ai(), checklist(),
+            hub("china"), hub("vietnam"), hub("mexico"), digital(), industrial_ai(), checklist(), playbook(),
             quality(), landed_cost(), about(), faq_page(), contact()]
     urls += [privacy(), terms()]
     urls += insights()
@@ -1719,7 +1972,7 @@ def main():
         f"- [{t}]({u}): {d}\n" for t, d, u in PAGE_INDEX)
         + f"\n## Full text\n- [Every page above as one plain text file]({SITE}/llms-full.txt)\n"
         + "\n## Contact\n"
-        f"- Email {EMAIL}\n- United States {TEL_US}, Energy Corridor, Houston TX\n- China {TEL_CN}, Tianjin\n")
+        f"- Email {EMAIL}\n- United States {TEL_US}, Energy Corridor, Houston TX\n- China {TEL_CN}\n")
 
     full = [LLMS_HEAD.rstrip() + "\n",
             f"Full plain text of the main pages of {SITE}, generated {TODAY}. "
@@ -1727,7 +1980,7 @@ def main():
     for _i, t, u, txt in sorted(PAGE_TEXT):
         full.append("\n\n" + "=" * 78 + f"\n# {t}\nURL: {u}\n" + "=" * 78 + "\n\n" + txt + "\n")
     full.append(f"\n\n## Contact\n- Email {EMAIL}\n- United States {TEL_US}, Energy Corridor, Houston TX\n"
-                f"- China {TEL_CN}, Tianjin\n")
+                f"- China {TEL_CN}\n")
     open("llms-full.txt", "w").write("".join(full))
 
     csp = ("default-src 'self'; img-src 'self' data: https://www.gstatic.com" + (" https://*.google-analytics.com https://*.googletagmanager.com" if GA_ID else "") + "; "

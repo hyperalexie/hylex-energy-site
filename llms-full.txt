@@ -19,11 +19,11 @@
 - Sectors: chemical, LNG terminals, downstream, power, mining and semiconductor
 - Separate line of work: industrial AI systems for estimating, sales pipeline, shop floor tracking and a private agent on the client's own server
 - Every enquiry is handled by a principal, answered within one working day
-Full plain text of the main pages of https://www.hylexenergy.com, generated 2026-11-13. Every figure here is also on the page it came from.
+Full plain text of the main pages of https://www.hylexenergy.com, generated 2026-12-24. Every figure here is also on the page it came from.
 
 
 ==============================================================================
-# Global Fabrication and Procurement for EPCs | Hylex Energy
+# Overseas Steel and Pipe Spool Fabrication, Managed from Houston | Hylex
 URL: https://www.hylexenergy.com/
 ==============================================================================
 
@@ -125,6 +125,20 @@ The network Who does what, and where
 
 The global network
 
+Insights
+
+Questions buyers ask
+
+How do you keep fabrication off a data center's critical path?
+Settle frame sizes, connections and part counts with the fabricator before design freeze, book shop slots early, and qualify a second fabricator before you need one.
+Read the answer
+What tariffs apply to fabricated steel imported into the US in 2026?
+Section 232 at 50 percent on the full entered value of covered steel articles is the base case. Origin then decides what stacks on top. Last checked 10 December 2026.
+Read the answer
+How do you source structural steel fabrication from overseas?
+Qualify the shop against your specification, agree the inspection plan before the first cut, and price to a landed figure. The shop rate is the last thing to compare.
+Read the answer
+
 The record book
 
 At load out you get this, not a coordination problem
@@ -221,6 +235,17 @@ Optimised outcomes A qualified global network instead of whoever is already on t
 Predictable reporting One progress picture, not a spreadsheet from every shop.
 
 Clean handover Digital record books, as built data and maintenance packages at completion.
+
+Insights
+
+Questions buyers ask
+
+Which manufacturers can handle fabrication, sourcing and logistics for energy projects?
+Almost no single workshop covers all three. What covers them is one party that owns the sourcing, the fabrication and the delivery across several workshops and answers for all of it.
+Read the answer
+How do you manage a fabrication program running in another country?
+The control is not visiting the shop. It is what is agreed before award and what gets reported, by piece and by weight, from the shop's own records.
+Read the answer
 
 Put a scope in front of us
 Send the drawings and the specification. We come back with the execution plan, not just a price.
@@ -338,6 +363,17 @@ Packing, freight and documentation are planned with the fabrication schedule rat
 
 Send a material list
 
+Insights
+
+Questions buyers ask
+
+Which manufacturers can handle fabrication, sourcing and logistics for energy projects?
+Almost no single workshop covers all three. What covers them is one party that owns the sourcing, the fabrication and the delivery across several workshops and answers for all of it.
+Read the answer
+How do you manage a fabrication program running in another country?
+The control is not visiting the shop. It is what is agreed before award and what gets reported, by piece and by weight, from the shop's own records.
+Read the answer
+
 Send a material list or a vendor scope
 We come back with sourcing options by region, with the cost and the lead time against each.
 
@@ -418,6 +454,17 @@ Long enough to award, with a stated validity and a clause that says what happens
 The article version of this
 How quality is verified
 
+Insights
+
+Questions buyers ask
+
+What tariffs apply to fabricated steel imported into the US in 2026?
+Section 232 at 50 percent on the full entered value of covered steel articles is the base case. Origin then decides what stacks on top. Last checked 10 December 2026.
+Read the answer
+How do you compare a landed price from Asia with a local quote?
+A shop quote and a delivered price are different numbers. Here is how to put an import offer and a local quote on one basis before anyone compares them.
+Read the answer
+
 Send the scope and the delivery address
 Hylex comes back with a landed figure, line by line, with the duty basis and the date it was taken on the face of it.
 
@@ -483,6 +530,14 @@ Why the numbers hold up
 
 04 One picture Three hubs, one report. You do not reconcile three formats to find out where the program stands.
 
+Insights
+
+Questions buyers ask
+
+How do you manage a fabrication program running in another country?
+The control is not visiting the shop. It is what is agreed before award and what gets reported, by piece and by weight, from the shop's own records.
+Read the answer
+
 Ask for a sample progress report
 We will show you what the weekly looks like on a live package, with the names taken out.
 
@@ -542,6 +597,30 @@ Platework and secondary steel - Access platforms, handrails, gratings and ladder
 - Pipe supports, guides, anchors, shoes and trunnions
 - Engineered to the process and load case
 
+On a package
+
+What can we meet on your package?
+
+Send the requirements as you wrote them. We answer each one, and say plainly where we cannot.
+
+- Basic and detailed engineering, with native model files and non native exports
+
+- PE stamped design in the project state, through our engineering partner, for structural packages
+
+- Fabrication at a shop certified to the code and specification the package calls for
+
+- Material to the ASTM or ASME grades specified, with no substitution unless you approve it
+
+- Galvanizing or paint system as specified, by area
+
+- Delivery to site, sequenced to your construction plan
+
+Stick built or modular?
+
+We price both and you compare them on cost and schedule. Shipping empty modules often does not pay, because you are paying to move air. Modules start to win when they arrive with the pipe, cable tray or equipment already installed, and we will price that option too.
+
+If you need an NDA before you share drawings, send it and we will sign it.
+
 Quality
 
 How is quality controlled across the hubs?
@@ -569,6 +648,22 @@ Power Boiler steel, ducting and balance of plant.
 Mining Processing structures, chutes, tanks and platework.
 
 Semiconductor High purity piping, skids and clean utility packages.
+
+Data centers Structural steel, pipe racks, cooling skids and module frames.
+
+Insights
+
+Questions buyers ask
+
+How do you keep fabrication off a data center's critical path?
+Settle frame sizes, connections and part counts with the fabricator before design freeze, book shop slots early, and qualify a second fabricator before you need one.
+Read the answer
+How do you source structural steel fabrication from overseas?
+Qualify the shop against your specification, agree the inspection plan before the first cut, and price to a landed figure. The shop rate is the last thing to compare.
+Read the answer
+How do you source pipe spool fabrication to ASME B31.3 from Asia or Mexico?
+Write the code, the fluid service and your specification into the package, qualify the shop's procedures against them, and let destination and duty decide the route.
+Read the answer
 
 Send a fabrication scope
 Drawings, line lists or an equipment schedule. We come back with capacity, route and lead time.
@@ -635,6 +730,17 @@ The problems usually sit in the paperwork rather than the welding: a certificate
 Who is accountable if an inspection is missed?
 Hylex is. The inspection and test plan is Hylex's to run, hold points are attended by Hylex or by the third party agency appointed alongside, and the record book delivered at handover is the evidence. A shop reporting on its own work is not a control.
 
+Insights
+
+Questions buyers ask
+
+How is QA, NDE and FAT handled on fabrication you cannot visit?
+Someone has to stand in the shop on your behalf, under a plan agreed before the first cut. Here is who does what, and what the evidence looks like.
+Read the answer
+How do you manage a fabrication program running in another country?
+The control is not visiting the shop. It is what is agreed before award and what gets reported, by piece and by weight, from the shop's own records.
+Read the answer
+
 Send the specification and the quality requirement
 Hylex comes back with the qualification route, the inspection and test plan and who witnesses what.
 
@@ -649,30 +755,217 @@ URL: https://www.hylexenergy.com/industrial-ai
 Home · Industrial AI
 Industrial AI
 
-The systems an industrial desk runs on
-A separate line of work. We build and run the estimating, sales and shop floor systems behind our own fabrication programs, and we set the same systems up for fabricators, suppliers and distributors on their own servers.
+More bids out, nothing dropped, found when buyers look
+A separate line of work. We build and run the estimating, sales and marketing systems behind our own fabrication programs, then set the same ones up for fabricators, suppliers and distributors on their own servers. Send one bid package and you get the take off and the clarification list back, so you can judge the work before you commit to anything.
 
-A separate line of work from the fabrication programs. Hylex builds the estimating, RFQ intake, pipeline and shop floor systems it runs its own desk on, and sets the same systems up for fabricators, suppliers and distributors on their own servers. It is for an industrial business that wants these systems on its own infrastructure rather than another subscription.
+A separate line of work from the fabrication programs. Hylex builds the estimating, sales and marketing systems it runs its own desk on, and sets the same systems up for fabricators, suppliers and distributors on their own servers. It is for an industrial business that wants these systems on its own infrastructure rather than another subscription.
 
 Key facts
-- RFQ intake, take off and estimating, pipeline and follow up, shop floor recording, daily reporting
-- Bid packages read sheet by sheet, with spools and components counted and weighed
-- Priced against your own past quotes and costs rather than a generic rate book
+- Three desks: estimating and take off, sales and follow up, marketing and search
+- Bid packages read sheet by sheet, with spools and components counted, weighed and typed
+- Priced against your own settled jobs rather than a generic rate book, with the error band measured
 - A private agent on your own server, so the data stays inside the business
 
 What we build
 
 What does an industrial AI consultant actually build?
 
-RFQ intake Inbound enquiries read, drawings sorted, scope summarised and filed to the job before anyone opens the mail
+Three desks. Estimating turns a bid package into a priced offer. Sales keeps every enquiry answered and every account warm. Marketing gets you found by the buyer and by the assistant the buyer asks.
 
-Take off and estimating Every sheet of a bid package read, spools and components counted and weighed, priced against your own past quotes and costs
+Desk one
 
-Pipeline and follow up Every enquiry on one board, tied to its mail thread, with open offers and quiet accounts chased on schedule
+Estimating and take off
 
-Shop floor Fit up, welding and final check recorded by piece and by weight, from the shop’s own workbooks
+From the drawing set to the submission pack, priced against your own settled jobs rather than a generic rate book.
 
-Reporting Pipeline, deadlines and progress in one daily brief instead of four spreadsheets
+Desk two
+
+Sales and follow up
+
+Every enquiry on one board, every promise closed, every quiet account chased on schedule.
+
+Desk three
+
+Marketing and search
+
+Found when a buyer searches, and cited when a buyer asks an AI assistant instead.
+
+Underneath
+
+A private agent
+
+On your own server, reading your own systems, working with your team in the chat app they already use.
+
+See it run
+
+Three jobs, step by step
+
+Each desk is a set of fixed steps. Scripts do the counting, the model does the reading, and a person makes every decision that leaves the building.
+
+Starts Script AI Person decides Result
+
+Desk one · Estimating
+
+RFQ intake
+A bid package comes in and leaves as a one screen brief, an item table, a list of questions for the client and a quote skeleton.
+01 Starts Bid package arrives drawings, specs, data sheets
+
+02 Script Index every file done once, reused on every later read
+
+03 Script Pull out text, tables and drawings scanned pages are read too
+
+04 AI Suggest the fit in scope, part scope or outside it, with the reason
+
+05 AI Write the one screen brief client, scope, dates, commercial terms
+
+06 AI List the clarifications numbered questions for the client
+
+07 Result Item table and quote skeleton saved beside the package
+
+08 Person decides A person releases it nothing goes to the client without their word
+
+Desk two · Sales
+
+Follow up
+Finds the contacts who never replied, checks the silence against the live mailbox, and sends the next message once a person approves it.
+01 Starts Follow up asked for one campaign, one company or days of silence
+
+02 Script List who never replied from the record of what was sent
+
+03 Script Check the live mailbox every folder, so a reply is never missed
+
+04 AI Take out replies and dead addresses out of office does not count as a reply
+
+05 AI Draft the next message something new each time, never a repeat
+
+06 Person decides A person approves the draft they see the list, the removals and the full text
+Approve and it is sent. Ask for changes and it goes back to the draft.
+
+07 Script Send in small batches spread out, and safe to resume if interrupted
+
+08 Result Report the counts sent, skipped and why
+
+Desk three · Marketing
+
+AI search visibility
+Checks whether buyers find your site when they search or ask an AI assistant, and picks the one page worth writing next.
+01 Starts Check asked for monthly, or for one search term
+
+02 Script Load the buyer questions a fixed list, with the competitors you named
+
+03 AI Search each question record where your site appears
+
+04 Script Score the results one table, kept month by month
+
+05 AI Pick one gap a question no competitor answers yet
+
+06 Result Brief for the writer built only from your approved facts
+
+07 Person decides A person approves the brief before any page is written from it
+
+Desk one
+
+Estimating and take off
+
+Bid pack intake
+- Drawings, specifications, data sheets, bills of quantity in Excel, Word documents and zipped packages read sheet by sheet
+
+- An intake brief, a scope and item table and the clarification list, before anyone opens a spreadsheet
+
+- A go or no go screen first, so estimating hours are not spent on a job you were never going to win
+
+Take off
+- Pipe spools counted, weighed and typed against the piping class: dia inch and weld inches, B16.9 fittings, B16.5 flanges, B36.10 weights, radiography, hydrotest, post weld heat treatment and paint
+
+- Structural steel by section and weight band, with galvanising or paint area and non destructive testing
+
+- Platework and liners: chutes, bins, hoppers, ducting and spill trays, with wear plate, rubber, ceramic, polyurethane and UHMWPE separated
+
+- Vessels, tanks, header boxes and process skids split into frame, spools, supports and assembly
+
+- Conflicts and missing information raised as a flag register rather than assumed into a rate
+
+Pricing
+- Priced against your own quoted, sent and settled jobs, with the error band measured before you trust it
+
+- Supplier and subcontract quotes benchmarked against your own price book, with the source shown
+
+- A fixed check every number passes before it leaves: terms, risk, rate source, cost floor, heavy wall, alloy, exchange rate, arithmetic and attachments
+
+- Revisions handled when the client asks for a discount, sends a draft purchase order or pushes terms
+
+Submission
+- The client price schedule filled, the cover letter that leads with the offer, clarifications and deviations, delivery and payment schedules
+
+- One pack, assembled and checked, in your own house style
+
+Desk two
+
+Sales and follow up
+
+Nothing waits
+- Who is owed a reply, across every mailbox, and what is overdue
+
+- Open loops found and closed: promises made and not kept, questions unanswered for days
+
+- Quiet accounts chased on schedule, with the silence verified against the live mailbox instead of a local log
+
+- Stale and at risk deals listed by days since the last real contact
+
+Before you call
+- A one screen brief on the company: history, past enquiries, what was quoted, what went wrong last time
+
+- Account plans on the targets that matter, with the buying units and the people mapped
+
+- Prospect lists built from a profile you set, checked against who you already know
+
+- The warmest way in to a company you have never sold to
+
+After the meeting
+- Calls joined, recorded and transcribed, then turned into a recap with the next actions
+
+- Follow up drafted on the thread it belongs to, for a person to release
+
+- Prequalification forms, vendor registrations and buyer questions answered from your own approved documents only
+
+Desk three
+
+Marketing and search
+
+Found
+- Technical audit of the site: titles, structured data, speed, crawl, the pages a buyer actually searches for
+
+- Whether you appear when a buyer asks an AI assistant about your trade, scored against the rivals you name
+
+- Drift watched after every change, so a release does not quietly cost you the ranking you had
+
+Written like you
+- Drafts rewritten so they read like a person in your business wrote them, in English or Chinese
+
+- Every claim on a deck or a page checked against a source before it ships, with the unprovable ones pulled
+
+- Client decks built in your own template from your verified facts and your own photographs
+
+Watching
+- Competitor pages snapshotted and compared, material changes only, silence when nothing moved
+
+- Sourced and dated research on a market, a buyer or a technology, with the date on every claim
+
+What you receive
+
+What lands in your hands
+
+Take off workbook Every line with its quantity, weight and source, in Excel, ready for your estimator to price or to check
+
+Priced sheet The offer with its assumptions on the face of it, not buried inside a rate
+
+Clarification list What the package did not say, written as questions you can send to the client
+
+Flag register Conflicts, missing dimensions and anything that needed a decision, listed rather than assumed
+
+Submission pack Price schedule, cover letter, deviations and schedules, assembled and checked as one pack
+
+Daily brief Pipeline, deadlines and what is overdue, in one message instead of four spreadsheets
 
 In use
 
@@ -708,9 +1001,23 @@ From one bid package to a working desk
 
 02 · Your data Past quotes, cost history and the mailbox connected, read only, on your own server.
 
-03 · One desk first Estimating or sales, whichever is costing you most. Running in weeks, not a programme.
+03 · One desk first Estimating, sales or marketing, whichever is costing you most. Running in weeks, not a programme.
 
-04 · Then the rest Shop floor, reporting and the agent added once the first desk is relied on.
+04 · Then the rest The second and third desks, the reporting and the agent, added once the first one is relied on.
+
+Straight about it
+
+What this does not do
+
+Not engineering No detailing, no connection design, no stamped calculations. The take off reads the drawings you already have.
+
+Not a code checker It does not sign a design off against AISC, AWS D1.1 or ACI 318, and it does not qualify a weld procedure. What it cannot resolve goes on the flag register for your engineer.
+
+Not automatic pricing Rates and margin stay yours. Every price is an input a person sets, and a person releases every document that leaves the building.
+
+Not nesting or CAM No plate nesting, no cut lists out of the model, no link into your machines.
+
+Not a replacement for your estimator It hands them the take off, the flags and the checks. The judgement stays theirs.
 
 Free download
 
@@ -719,6 +1026,22 @@ The RFQ go / no-go checklist
 Nine questions to answer before anyone spends an hour estimating. One page, no newsletter signup.
 
 Get the checklist
+
+Free download
+
+The Industrial AI Playbook
+
+100 prompts, 12 skills and 12 agents for plants and fab shops, with a 30-day quick start. A PDF and a filterable spreadsheet.
+
+Get the free playbook
+
+Insights
+
+Questions buyers ask
+
+How do you read a 300 page bid package in a day?
+AI reads every page and cites it; a person checks the result. What comes out is a scope sheet a fabricator can price.
+Read the answer
 
 Send us one bid package
 We return the take off and a clarification list, so you can judge the work. No system access needed to start.
@@ -776,6 +1099,17 @@ Schedule Capacity found where the yard is free, not where the enquiry happened t
 
 Load out Deep water jetty for modules, nearshore rail and road for North American spools.
 
+Insights
+
+Questions buyers ask
+
+Asia or Mexico: how do you choose where to fabricate?
+Shop rate is rarely the deciding line. Freight time, tariff exposure, customs complexity and the shape of the package usually decide it before price does.
+Read the answer
+What tariffs apply to fabricated steel imported into the US in 2026?
+Section 232 at 50 percent on the full entered value of covered steel articles is the base case. Origin then decides what stacks on top. Last checked 10 December 2026.
+Read the answer
+
 Not sure which hub fits?
 Send the scope. Routing, capacity and lead time come back with the offer.
 
@@ -783,14 +1117,14 @@ Send an enquiry Email about a call
 
 
 ==============================================================================
-# China Fabrication and Engineering Hub | Hylex Energy
+# Pipe Spool, Vessel and Structural Fabrication in China | Hylex
 URL: https://www.hylexenergy.com/hub-china
 ==============================================================================
 
 Home · Global network · China
 Fabrication hub
 
-China fabrication and engineering hub
+Pipe spool, vessel and structural fabrication in China
 China is the backbone of the delivery platform, combining fabrication capacity, heavy engineering and modularisation at a scale and flexibility that is hard to match elsewhere.
 
 China is the backbone of the network: pipe spooling, vessels, structural steel and modularisation at a scale that is hard to match elsewhere. It carries the heavy engineering and the module work, and it is the route most packages take unless tariff exposure or schedule points somewhere else.
@@ -838,6 +1172,20 @@ Scope is placed where the capacity, the trade position and the schedule fit, and
 
 The global network
 
+Insights
+
+Questions buyers ask
+
+How do you source pipe spool fabrication to ASME B31.3 from Asia or Mexico?
+Write the code, the fluid service and your specification into the package, qualify the shop's procedures against them, and let destination and duty decide the route.
+Read the answer
+How do you source structural steel fabrication from overseas?
+Qualify the shop against your specification, agree the inspection plan before the first cut, and price to a landed figure. The shop rate is the last thing to compare.
+Read the answer
+What tariffs apply to fabricated steel imported into the US in 2026?
+Section 232 at 50 percent on the full entered value of covered steel articles is the base case. Origin then decides what stacks on top. Last checked 10 December 2026.
+Read the answer
+
 Send a scope for China
 Drawings, line lists or an equipment schedule. We come back with capacity, route and lead time.
 
@@ -845,14 +1193,14 @@ Send an enquiry Email about a call
 
 
 ==============================================================================
-# Vietnam Fabrication and Engineering Hub | Hylex Energy
+# Structural Steel and Module Fabrication in Vietnam | Hylex
 URL: https://www.hylexenergy.com/hub-vietnam
 ==============================================================================
 
 Home · Global network · Vietnam
 Fabrication hub
 
-Vietnam fabrication and engineering hub
+Structural steel and module fabrication in Vietnam
 Vietnam covers heavy structural fabrication, modular assembly and integrated process units, with deep water load out and a trade position that gives EPCs an alternative to China based supply.
 
 Vietnam covers heavy structural fabrication, modular assembly and integrated process units, with its own deep water load out. It gives an EPC an alternative to China based supply inside the same program, which matters when the risk is tariff exposure or a trade decision rather than the welding.
@@ -884,7 +1232,7 @@ Integrated facilities - Machining, cutting, rolling, cap forming and hot inducti
 Logistics and load out - Direct deep sea access from the private jetty
 - Heavy haul SPMT handling and sea fastening engineering
 
-Trade position - Favourable trade status with North America, Europe and Australia
+Trade position - Section 301 is a China measure and does not apply to Vietnam origin. Section 232 still applies to covered steel articles
 - Lets EPCs diversify sourcing and reduce trade exposure without losing cost position
 
 Fabricated and tested to ASME API PED EN ISO NORSOK M-501 ISO 12944
@@ -897,6 +1245,17 @@ Scope is placed where the capacity, the trade position and the schedule fit, and
 
 The global network
 
+Insights
+
+Questions buyers ask
+
+How do you source structural steel fabrication from overseas?
+Qualify the shop against your specification, agree the inspection plan before the first cut, and price to a landed figure. The shop rate is the last thing to compare.
+Read the answer
+Asia or Mexico: how do you choose where to fabricate?
+Shop rate is rarely the deciding line. Freight time, tariff exposure, customs complexity and the shape of the package usually decide it before price does.
+Read the answer
+
 Send a scope for Vietnam
 Drawings, line lists or an equipment schedule. We come back with capacity, route and lead time.
 
@@ -904,14 +1263,14 @@ Send an enquiry Email about a call
 
 
 ==============================================================================
-# Mexico Fabrication Hub at Monterrey | Hylex Energy
+# Pipe Spool Fabrication and Coating in Monterrey, Mexico | Hylex
 URL: https://www.hylexenergy.com/hub-mexico
 ==============================================================================
 
 Home · Global network · Mexico
 Fabrication hub
 
-Mexico fabrication and engineering hub
+Pipe spool fabrication and coating in Monterrey, Mexico
 Monterrey gives North American projects pipe spooling and industrial coating capacity an hour and a half from the Texas border, inside USMCA, with direct port and rail connections.
 
 Monterrey gives a North American project pipe spooling and industrial coating capacity an hour and a half from the Texas border, inside USMCA. It is the nearshore route when customs complexity, freight time or tariff exposure decides the sourcing rather than the shop rate.
@@ -944,7 +1303,9 @@ Blasting and coating - Ultra high solids and liquid coatings, thermal spray alum
 Structural pipe supports - Shop attached and field supports, guides, anchors, shoes, trunnions, base plates and dummy legs
 - Engineered to the specific process and load requirement
 
-Trade and workforce - USMCA tariff and customs advantage for North American projects
+Trade and workforce - Inside USMCA, an hour and a half from the Texas border
+- Section 232 still applies to covered steel articles from Mexico unless an exemption applies, so we confirm the HTS line and origin basis for each package with your customs broker
+- What tariffs apply in 2026
 - Direct port and rail connections for rapid export
 - Licensed and accredited local workforce
 
@@ -957,6 +1318,20 @@ One program, routed to the right yard
 Scope is placed where the capacity, the trade position and the schedule fit, and the whole package still reports to one team in Houston. The other hubs cover what this one does not.
 
 The global network
+
+Insights
+
+Questions buyers ask
+
+Asia or Mexico: how do you choose where to fabricate?
+Shop rate is rarely the deciding line. Freight time, tariff exposure, customs complexity and the shape of the package usually decide it before price does.
+Read the answer
+What tariffs apply to fabricated steel imported into the US in 2026?
+Section 232 at 50 percent on the full entered value of covered steel articles is the base case. Origin then decides what stacks on top. Last checked 10 December 2026.
+Read the answer
+How do you source pipe spool fabrication to ASME B31.3 from Asia or Mexico?
+Write the code, the fluid service and your specification into the package, qualify the shop's procedures against them, and let destination and duty decide the route.
+Read the answer
 
 Send a scope for Mexico
 Drawings, line lists or an equipment schedule. We come back with capacity, route and lead time.
@@ -1021,10 +1396,10 @@ Where does the work ship from?
 Hylex ships from China and Vietnam by sea, including a 312 m private jetty with 10,000 DWT load out and 20 t/m² quay bearing at the Vietnam yard. Mexico serves North American projects by road and rail from Monterrey, an hour and a half from the Texas border.
 
 Should fabrication go to China, Vietnam or Mexico?
-It depends on the package rather than on a standing preference. China gives volume, heavy yard capacity and short lead times. Vietnam carries favourable trade status with North America, Europe and Australia and has the jetty for modules. Mexico sits inside USMCA and is nearest for North American spools. Hylex returns the routing with the offer.
+It depends on the package rather than on a standing preference. China gives volume, heavy yard capacity and short lead times. Vietnam has the jetty for modules, and Section 301 is a China measure that does not apply to Vietnam origin, though Section 232 still applies to covered articles. Mexico sits inside USMCA and is nearest for North American spools. Hylex returns the routing with the offer.
 
 How do you deal with tariffs and trade risk?
-By sourcing across three regions rather than one. Vietnam carries favourable trade status with North America, Europe and Australia, Mexico sits inside USMCA, and China gives volume and lead time. A trade decision in one region does not reprice a whole Hylex package.
+By sourcing across three regions rather than one. Section 232 still applies to covered steel articles from all three. Section 301 is a China measure and does not apply to Vietnam origin, Mexico sits inside USMCA, and China gives volume and lead time. A trade decision in one region does not reprice a whole Hylex package.
 
 Does USMCA cover fabricated steel from Mexico?
 Treatment turns on rules of origin and on the tariff classification of the finished item, not on the fabrication address alone, so it is confirmed per package rather than assumed. Hylex fabricates in Monterrey for North American projects and sets out the origin and classification basis with the offer so your customs broker can confirm the duty position.
@@ -1122,10 +1497,403 @@ United States +1 (281) 789-0699
 Energy Corridor, Houston TX
 
 China +86 183 2278 0729
-Tianjin
+
+
+==============================================================================
+# How do you keep fabrication off a data center's critical path? | Hylex
+URL: https://www.hylexenergy.com/insight-how-to-keep-fabrication-off-a-data-center-critical-path
+==============================================================================
+
+Home · Insights · 2026-12-17
+Insights
+
+How do you keep fabrication off a data center's critical path?
+Settle frame sizes, connections and part counts with the fabricator before design freeze, book shop slots early, and qualify a second fabricator before you need one.
+
+Hylex Energy Consulting, Houston · Published 17 December 2026
+Bring the fabricator in before design freeze, not after it. Settle frame sizes, connection types and part counts with the shop while the design can still move, book shop capacity against the schedule, and qualify a second fabricator before the first one is full. On a data center the steel, the pipe racks, the cooling skids and the module frames are a small share of the cost and a large share of the schedule risk.
+
+Why does fabrication end up on the critical path?
+Power and cooling equipment is now ordered early because everyone has learned its lead times. The steel and skids that carry that equipment are often still tendered after design freeze. A few weeks of bidding then meets a fabrication queue that has grown with every new campus, and a finished building waits for frames, racks and skids.
+
+What should be settled with the shop before design freeze?
+Frame and module sizes that fit the shop, the trailer and the route to site. Bolted or welded connections, and where the field splices go. Standard part counts repeated across halls, so the shop builds the same skid many times instead of many different skids once. The coating system, the inspection and test plan, and the documents each package ships with. Every one of these is cheap to change on paper and expensive to change once steel is cut.
+
+How early should shop capacity be booked?
+As soon as the scope and the tonnage or skid count are known, even before final drawings. A shop can hold a slot against a scope brief and a budget price, then refine the price when drawings issue. Waiting for issued for construction drawings before asking for a slot is how a fifteen week package becomes a year long wait.
+
+Why qualify a second fabricator?
+One shop is a single point of failure. A second qualified shop, in a different region, gives you capacity when the first is full, a real price check, and a fallback if a tariff or freight change moves the cost of one route. Qualification takes time: procedure and welder records, a shop audit, a first article. Doing it before you need the capacity is what makes it useful.
+
+Asia, Mexico or the US for data center steel and skids?
+Decide per package. Repetitive skids and module frames with high shop content often suit Asia. Packages where freight time, schedule risk or duty exposure dominate often suit Mexico. Small or urgent work is usually better bought close to site. Section 232 duty applies to steel from most origins, so compare landed cost, not shop price.
+
+What should the owner or EPC ask for?
+- A shop slot and lead time against a scope brief, before final drawings.
+- A list of what the shop needs fixed early: frame sizes, connections, part counts.
+- A second qualified fabricator for the same scope.
+- Landed cost by route, with duty and freight shown, not just a shop price.
+
+Capability The global network Landed cost Send an enquiry All insights
+
+
+==============================================================================
+# What tariffs apply to fabricated steel imported into the US in 2026? | Hylex
+URL: https://www.hylexenergy.com/insight-tariffs-on-fabricated-steel-imported-into-the-us-2026
+==============================================================================
+
+Home · Insights · 2026-12-10
+Insights
+
+What tariffs apply to fabricated steel imported into the US in 2026?
+Section 232 at 50 percent on the full entered value of covered steel articles is the base case. Origin then decides what stacks on top. Last checked 10 December 2026.
+
+Hylex Energy Consulting, Houston · Published 10 December 2026
+Fabricated steel entering the US pays Section 232 duty. Since 6 April 2026 covered steel articles pay 50 percent, charged on the full entered value of the item rather than only its steel content, and some listed derivative products pay 25 percent. Origin then decides what is added on top, and the HTS line decides which list the item sits on. Confirm the HTS line with a customs broker before you compare offers.
+Last checked 10 December 2026. Duty rules on steel have changed several times this year, so read this as a starting point and date your own check.
+
+What is the Section 232 rate on fabricated steel?
+50 percent on covered steel articles, on the full customs value, for goods entered on or after 6 April 2026. Certain derivative steel products sit on a separate list at 25 percent. The August 2026 position was that the 50 percent steel duties remain in place and that the list of covered derivative products keeps growing.
+Whether a fabricated item is a covered article, a listed derivative or outside both lists depends on its HTS classification. A pipe rack, a spool and a skid can land on different lines. Ask the broker for the line before you ask a shop for a price.
+
+What applies by origin?
+- China: Section 232 applies. Section 301 duty applies to Chinese origin on top of it, at a rate set by the HTS line and its list. Confirm the line and the rate with your customs broker.
+- Mexico: Section 232 applies to covered articles. Do not assume USMCA origin removes it. Confirm the line, any exclusion and the rate with your customs broker.
+- Vietnam: Section 232 applies to covered articles. Section 301 is a China measure and does not apply. Check whether an anti dumping or countervailing duty order names your product from Vietnam, and confirm it with your customs broker.
+- Domestic fabrication: no import duty on the fabricated item. Plate and sections the shop imports carry their own duty, which shows up inside the shop price.
+
+Why does entered value matter so much?
+Because the duty is charged on the whole value of the fabricated piece, the fabrication hours, coating and testing are taxed along with the steel. A low shop rate abroad can lose its margin at the border on a labour heavy item. Put the duty into the landed price line by line rather than as a percentage added at the end.
+
+How do you keep the number honest?
+Get the HTS line from your broker per item. Price each offer to a delivered figure that carries duty, freight, insurance, clearance and the cost of time. Date the duty check on the comparison, because the rate you priced in may not be the rate on the day of entry.
+
+Sources
+- Foley and Lardner, 27 May 2026: What every multinational should know about the new rules for Section 232 tariffs on steel, aluminum and copper derivatives.
+- Wiley, 22 August 2026: A whirlwind year for trade sets up a consequential Steel Summit.
+
+Key takeaways
+- Section 232 at 50 percent on full entered value is the base case for covered steel articles since 6 April 2026.
+- The HTS line decides the list and the rate. Get it from a customs broker per item.
+- Section 301 adds to Chinese origin. AD and CVD orders can add to others.
+- Compare offers on a dated landed price, not on the shop quote.
+
+Landed cost The global network Send an enquiry All insights
+
+
+==============================================================================
+# How do you source structural steel fabrication from overseas? | Hylex
+URL: https://www.hylexenergy.com/insight-how-to-source-structural-steel-fabrication-overseas
+==============================================================================
+
+Home · Insights · 2026-12-10
+Insights
+
+How do you source structural steel fabrication from overseas?
+Qualify the shop against your specification, agree the inspection plan before the first cut, and price to a landed figure. The shop rate is the last thing to compare.
+
+Hylex Energy Consulting, Houston · Published 10 December 2026
+Place the package, not the tonnage. Pipe racks, modules, building and process structure, data center steel, conveyor galleries and platforms all go overseas, and each one is decided by its weight, its shape, its connection design, its coating and its delivery date. Qualify the shop against your specification before award, agree the inspection and test plan before the first cut, and compare offers on a landed price rather than a shop rate.
+
+What has to be settled before a shop can price it?
+Drawings at a state a fabricator can detail from, the governing codes, the connection design responsibility, the coating system, the inspection level and the delivery sequence. A shop that prices from a general arrangement drawing is pricing its own assumptions, and those come back as variations.
+Say who produces the shop drawings and who checks them. Detailing done in the shop and checked late is where most of the schedule goes.
+
+How do you choose the shop?
+Audit it against this package: certification scope, welding procedures for the grades and thicknesses on your drawings, NDE capability, coating facilities, crane capacity, yard loading and load out. A capability brochure tells you what a shop has built. The audit tells you whether it can build yours this quarter.
+Size matters in both directions. A module or heavy frame that has to be pre assembled and loaded out complete needs the yard, the crane and the quay. Light secondary steel is often better placed close to site, where freight does not eat the saving.
+
+What does quality control look like?
+An inspection and test plan with hold and witness points agreed before cutting starts. Dimensional checks and trial fit on the pieces that have to meet on site. Visual and non destructive examination of welds as the specification requires. Coating checked for surface preparation, film thickness and adhesion. Material certificates traced to the heat number on the piece.
+The evidence is the record book at load out, complete, not assembled after shipment.
+
+What goes into the landed price?
+Fabrication, coating, packing and marking, inland freight to port, ocean freight, insurance, import duty and clearance, and delivery to site. Structural steel is bulky for its value, so freight and packing can move the comparison more than the shop rate does. Steel imported into the US carries Section 232 duty on top.
+
+Where does Hylex sit in this?
+Hylex runs the fabrication program for EPC companies and asset owners: engineering, global procurement, fabrication and project controls under one owner. The workshops in the Hylex network build structural steel and platework, pipe racks, structures and platforms, heavy frameworks and pre assembled modules, with load out quays. The network declares over 50,000 tons a year of structural steel and platework across the hubs. That is nameplate capacity checked on audit and available to a program, not Hylex output.
+
+Key takeaways
+- Decide per package. Weight, shape, connection design, coating and date decide more than the shop rate.
+- Settle drawings, codes and connection design responsibility before asking for a price.
+- Audit the shop against this package, and agree the inspection plan before the first cut.
+- Compare on a landed price that carries freight, packing and duty.
+
+Capability Quality and verification Send an enquiry All insights
+
+
+==============================================================================
+# How do you source pipe spool fabrication to ASME B31.3 from Asia or Mexico? | Hylex
+URL: https://www.hylexenergy.com/insight-how-to-source-pipe-spools-to-asme-b31-3-from-asia-or-mexico
+==============================================================================
+
+Home · Insights · 2026-12-10
+Insights
+
+How do you source pipe spool fabrication to ASME B31.3 from Asia or Mexico?
+Write the code, the fluid service and your specification into the package, qualify the shop's procedures against them, and let destination and duty decide the route.
+
+Hylex Energy Consulting, Houston · Published 10 December 2026
+Put ASME B31.3, the fluid service categories and your project specification into the package, qualify the shop's welding procedures and welders against them before award, and agree the examination and test regime in an inspection and test plan before the first weld. Then choose the route by destination, schedule and duty. Asia usually wins on large volumes where fabrication content dominates. Mexico usually wins where freight time, customs complexity or tariff exposure dominates.
+
+What does the shop need to price spools properly?
+Isometrics or a line list, the material specification, the fluid service category per line, the examination extent your specification calls for, heat treatment requirements, coating, and the packing and marking rules. Pricing by the dia-inch is only fair when every shop is pricing the same examination and the same material.
+
+What does B31.3 put on the shop?
+Welding procedures and welder qualifications to ASME Section IX for the materials and thicknesses on the drawings. Examination of welds to the extent the code requires for the fluid service, raised to whatever your specification adds. Heat treatment where the code requires it for the material and thickness. A leak test of the piping as the code and your specification set out. Records that show each of these was done on each spool.
+Check the procedure qualification records against the materials you are buying. A shop qualified on carbon steel is not qualified on stainless, duplex or alloy by default.
+
+How is quality held on a shop you cannot visit?
+Someone stands in the shop on your behalf at the hold and witness points: your representative, a third party inspection agency, or both. Radiography, ultrasonics, magnetic particle, dye penetrant and positive material identification are reported against the plan. Material certificates are traced to the heat number, and each spool carries its own traceability.
+
+Asia or Mexico for spools?
+Decide per package. Large, repetitive spooling where shop hours dominate the delivered cost usually goes to Asia. Packages where the schedule is short, the customs risk is high or the tariff exposure is the bigger cost often go to Mexico, inside USMCA and close to the US border. A program can split, with spools going one way and modules another, as long as one team reports on all of it.
+
+Where does Hylex sit in this?
+Hylex runs the fabrication program for EPC companies and asset owners, from vendor qualification to the record book at handover. The workshops in the Hylex network do pipe spooling with CNC cutting and beveling, automated welding, hydrotesting and digital traceability on every spool, fabricated and tested to ASME, API, PED, EN and ISO, in stainless, duplex, super duplex and clad materials as well as carbon steel. The network declares over 250,000 dia-inches a month across its workshops. That is nameplate capacity checked on audit, not Hylex output.
+
+Key takeaways
+- Write the code, the fluid service and the examination extent into the package so every shop prices the same work.
+- Check welding procedure qualifications against the materials you are actually buying.
+- Agree the inspection and test plan before the first weld, and have someone at the hold points.
+- Choose Asia or Mexico per package, by volume, schedule and duty.
+
+Capability Quality and verification Send an enquiry All insights
+
+
+==============================================================================
+# Which manufacturers can handle fabrication, sourcing and logistics for energy projects? | Hylex
+URL: https://www.hylexenergy.com/insight-fabrication-sourcing-and-logistics-one-party
+==============================================================================
+
+Home · Insights · 2026-11-13
+Insights
+
+Which manufacturers can handle fabrication, sourcing and logistics for energy projects?
+Almost no single workshop covers all three. What covers them is one party that owns the sourcing, the fabrication and the delivery across several workshops and answers for all of it.
+
+Hylex Energy Consulting, Houston · Published 13 November 2026
+Almost no single manufacturer does. A workshop fabricates. It does not qualify its own vendors, witness its own inspections, or answer for what lands on your site. What covers all three is one party that owns sourcing, fabrication and logistics across several workshops and reports on them as one job.
+That distinction matters because the question is usually asked at the point where a project has already found a shop with the right certificate and the right price, and is now discovering how much work sits either side of the welding.
+
+What are the three parts, in practice?
+Sourcing is vendor qualification, audit, commercial negotiation and compliance verification, then expediting the order until the material exists. On an energy project it reaches past the fabricator to steel mills, foundries, valve and instrumentation suppliers, because the fabricator is not making the flanges or the actuators.
+Fabrication is the shop work itself, and the control around it: welding procedure and welder qualification records reviewed before award, an inspection and test plan with hold points agreed before the first cut, non destructive examination reported against that plan, and material certificates chased back to the heat number.
+Logistics is export packing and preservation, the inland leg to the port, ocean freight and insurance, duty and brokerage, and the inland delivery at the other end. It is also the documentation that has to travel with the goods, because a package that clears the shop and stops at customs has not been delivered.
+
+Why does a single workshop rarely cover all three?
+A workshop is paid to fabricate, and its accountability stops at its own gate, usually ex works. Ask it to qualify a valve supplier it has never used, or to carry the duty exposure on a tariff line that can change between quote and delivery, and you are asking it to take a risk it has not priced and cannot control.
+The same is true in reverse. A freight forwarder will move anything you hand it and will not tell you that the record book is incomplete. A third party inspection agency will witness what the inspection and test plan tells it to witness and will not tell you the plan was written too late to carry the hold points that mattered.
+Split across three suppliers, each one is right about its own scope and nobody is answerable for the gap between them.
+
+Who carries the risk when the parts are split?
+The project does. In practice the cost shows up in three places: schedule, because the slowest interface sets the date; documentation, because the manufacturing record book is assembled after shipment from whatever survived; and price, because an ex works quote compared against a delivered budget is not a comparison at all.
+None of those are welding problems. They are all problems of ownership.
+
+What should you ask a prospective partner?
+- Which certificate covers the item I am buying, and does its scope and expiry date cover the date of fabrication?
+- Who qualifies the workshop against my specification before award, and what happens to the scope if it fails?
+- Who agrees the inspection and test plan, and when?
+- Who attends the hold points and the factory acceptance test, and who do they work for?
+- Is the quoted price ex works or delivered to site, and if it is delivered, which lines are in it?
+- Who hands over the record book, and is it complete at handover or assembled afterwards?
+
+An answer of we can arrange that is not the same as an answer of we are accountable for that.
+
+How Hylex covers it
+Hylex takes ownership of the fabrication execution process from shop readiness and sourcing through QA, NDE, FAT and logistics, run from Houston through fabrication hubs in China, Vietnam and Mexico. The Houston office holds the client interface, engineering coordination, procurement and QA coordination. The hubs hold the capacity, the yards and the load out.
+That means scope is placed where the capacity, the trade position and the schedule fit, rather than wherever the first quote came from, and the whole package still reports to one team.
+
+Key takeaways
+- Very few manufacturers cover fabrication, sourcing and logistics, because the second and third are not what a workshop is paid for.
+- The failure is rarely the welding. It is the paperwork, the interfaces and the price basis.
+- Ask who is accountable for each part, not who can arrange it.
+- One owner across all three gives you one schedule, one record book and one delivered price.
+
+What we do Send an enquiry All insights
+
+
+==============================================================================
+# How do you compare a landed price from Asia with a local quote? | Hylex
+URL: https://www.hylexenergy.com/insight-landed-price-from-asia
+==============================================================================
+
+Home · Insights · 2026-11-13
+Insights
+
+How do you compare a landed price from Asia with a local quote?
+A shop quote and a delivered price are different numbers. Here is how to put an import offer and a local quote on one basis before anyone compares them.
+
+Hylex Energy Consulting, Houston · Published 13 November 2026
+Put both offers on the same basis first. A shop in Asia quotes ex works or FOB. A local fabricator usually quotes delivered. Until the import offer carries packing, freight, duty, brokerage, inland delivery and inspection, the two numbers are not comparable, and the gap between them is where budgets go wrong.
+The arithmetic is not difficult. What makes it go wrong is that the missing lines are invisible on the page, so the cheaper number wins a decision it should never have been part of.
+
+What has to be added to an ex works price?
+Eight lines sit between the shop and your site: the ex works price itself, packing and preservation, inland transport and port charges, ocean freight and insurance, United States duty, customs brokerage and entry, inland delivery from the port, and inspection and documentation.
+Two of them move more than people expect. Packing and freight move with the shape of the item rather than its value, so out of gauge and heavy lift pieces change that line far more than the steel price does. Duty moves with policy, and the rates can change between quote and delivery, which is why the duty basis and the date it was taken belong on the face of the offer rather than inside a rate.
+
+What has to be checked per shipment?
+Four things change by consignment and cannot be assumed from the last job: the duty basis for that product and country of origin on that date, whether anything in the package is out of gauge, what the site specification adds to preservation and packing, and what level of third party inspection is actually specified.
+An offer that holds those four constant across every shipment is a rate card, not a price.
+
+What makes the comparison fair?
+Same scope, same inspection level, same delivery date, and a stated validity with a tariff clause. If the local quote includes a two week delivery and the import offer is sixteen weeks to site, the comparison has to carry the cost of that time rather than ignore it.
+It is also worth checking what each price assumes about documentation. A local fabricator working to the same specification will produce a record book. An ex works price from an unmanaged shop often does not include one, and reconstructing it after shipment costs more than specifying it before award.
+
+When does the import still win?
+Usually on scope that is heavy, repetitive or large enough that the shop rate dominates the delivered cost: pipe spooling by the dia-inch, structural steel by the ton, vessels and modules where the fabrication content is high relative to the freight. It wins less often on small, light, urgent packages where freight and time eat the saving.
+That is a scope by scope answer, not a country by country one, which is why a price on one package tells you very little about the next.
+
+Key takeaways
+- An ex works quote and a delivered price are different numbers. Build the eight lines before comparing.
+- Packing and freight follow the shape of the item. Duty follows policy and needs a date on it.
+- Four things change per shipment: duty basis, out of gauge items, preservation requirements and inspection level.
+- Compare on one basis: same scope, same inspection, same date, stated validity with a tariff clause.
+
+Landed cost Send an enquiry All insights
+
+
+==============================================================================
+# How do you manage a fabrication program running in another country? | Hylex
+URL: https://www.hylexenergy.com/insight-managing-an-overseas-fabrication-program
+==============================================================================
+
+Home · Insights · 2026-11-13
+Insights
+
+How do you manage a fabrication program running in another country?
+The control is not visiting the shop. It is what is agreed before award and what gets reported, by piece and by weight, from the shop's own records.
+
+Hylex Energy Consulting, Houston · Published 13 November 2026
+You manage it with what was agreed before award and with what gets reported afterwards. The shop is qualified against your specification, the inspection and test plan with its hold points is settled before the first cut, and progress comes by piece and by kilogram out of the shop's own workbooks. Visits confirm that picture. They do not create it.
+
+What has to be settled before award?
+Three things, and all of them are cheap now and expensive later. The workshop is qualified against the specification for this package rather than against a general capability statement, covering certification scope, welding procedure and welder qualification records, calibration, non destructive examination capability, material control and current yard loading.
+The welding procedure and procedure qualification record are reviewed and accepted rather than taken on the shop's word, with the qualification records staying where the code puts them, which is with the manufacturer. And the inspection and test plan is agreed with its hold and witness points, so the moments where work stops for inspection are in the contract rather than negotiated once the steel is cut.
+
+What does good reporting look like?
+Fit up, welding and final check recorded by piece and by kilogram, read out of the shop's own workbooks rather than a percentage someone types into a spreadsheet. Non destructive examination results reported against the agreed plan, so an examination that did not happen is visible rather than absorbed. Material certificates tied back to the heat number as the work proceeds rather than at the end.
+The test of a reporting system is whether it can show you something you did not want to see. A dashboard that only ever goes up is not a control.
+
+How do you run more than one shop at once?
+By reporting them the same way. A program split across three countries that reports in three formats is four jobs: the three programs and the reconciliation. The same fields out of every shop makes it one picture, and it makes the comparison between shops meaningful.
+Routing follows capacity, trade position and schedule rather than habit. The point of more than one hub is that a tariff change or a loaded yard moves the scope instead of stopping it.
+
+What arrives at the end?
+A complete digital manufacturing record book: material certificates, welding procedure and welder qualification records, the signed inspection and test plan with its NDE reports, hydrotest and factory acceptance test records, dimensional and coating records, and as built drawings with the red lines integrated. Non conformance reports with how each one was closed.
+If that package is complete at handover, the fabrication stops being yours to manage, because the proof of it left with the steel.
+
+Key takeaways
+- The control sits before award: shop qualification, procedure review, and an inspection and test plan with real hold points.
+- Progress by piece and by weight out of the shop's own records beats a percentage typed into a spreadsheet.
+- Report every shop the same way or a multi country program becomes a reconciliation exercise.
+- A complete record book at handover is the deliverable, not an afterthought.
+
+Project controls Send an enquiry All insights
+
+
+==============================================================================
+# How is QA, NDE and FAT handled on fabrication you cannot visit? | Hylex
+URL: https://www.hylexenergy.com/insight-qa-nde-fat-on-imported-fabrication
+==============================================================================
+
+Home · Insights · 2026-11-13
+Insights
+
+How is QA, NDE and FAT handled on fabrication you cannot visit?
+Someone has to stand in the shop on your behalf, under a plan agreed before the first cut. Here is who does what, and what the evidence looks like.
+
+Hylex Energy Consulting, Houston · Published 13 November 2026
+Someone stands in the shop on your behalf, under a plan written before the first cut. The shop is qualified against your specification before award, the inspection and test plan sets the hold and witness points, and those points are attended by your representative or by a third party inspection agency appointed alongside. The evidence is the record book.
+A shop reporting on its own work is not a control. That is the whole of it.
+
+What is checked before any steel is cut?
+Certification first, and the certificate itself rather than a logo on a brochure. An ASME certificate names the holder, the stamp designator, the scope it covers and an expiry date, and ASME publishes a public list of certificate holders to check the name against. The item you are buying has to sit inside that scope, and the certificate has to be current on the date of fabrication.
+Then the shop audit: certification scope, equipment, manpower, calibration, NDE capability, material control and current yard loading, measured against this package rather than in general. The audit result is what decides whether the scope goes there.
+
+What happens during fabrication?
+Non destructive examination against the agreed plan: visual, magnetic particle, dye penetrant, radiography, ultrasonics and positive material identification, as the specification requires. Results are reported against the plan rather than summarised, which is what makes a missed examination visible.
+Material traceability runs alongside. Certificates are chased back to the heat number as the work proceeds, and the workshops carry digital traceability on every spool, so each piece ties to its material rather than to a packing list.
+
+Who witnesses the factory acceptance test?
+Your representative, a third party agency, or both. The important part is that it is somebody whose accountability is to you, and that the witness points were in the plan early enough to be meaningful. A hold point agreed after the steel is cut is a negotiation, not a control.
+Third party inspection can be appointed alongside at your option. It does not replace the party running the plan; it adds an independent set of eyes at named points.
+
+What does the evidence look like at handover?
+A digital manufacturing record book, complete: material certificates, welding procedure and welder qualification records, the signed inspection and test plan with its NDE reports, hydrotest and FAT records, dimensional and coating records, as built drawings, and the non conformance reports with how each was closed.
+The common failure here is not a bad weld. It is a certificate scope that does not cover the item, a plan agreed too late to carry hold points, material certificates that cannot be tied back to the heat number, and a record book assembled after shipment from whatever survived. Each one is cheap to prevent before award and expensive to argue about after delivery.
+
+Key takeaways
+- Check the certificate itself, its scope and its expiry against the date of fabrication.
+- Qualify the shop against your specification before award, not against a capability statement.
+- Agree the inspection and test plan before the first cut or the hold points mean nothing.
+- Results reported against the plan, and a complete record book at handover, are the evidence that the work was done.
+
+Quality and verification Send an enquiry All insights
+
+
+==============================================================================
+# Asia or Mexico: how do you choose where to fabricate? | Hylex
+URL: https://www.hylexenergy.com/insight-asia-or-mexico-where-to-fabricate
+==============================================================================
+
+Home · Insights · 2026-11-13
+Insights
+
+Asia or Mexico: how do you choose where to fabricate?
+Shop rate is rarely the deciding line. Freight time, tariff exposure, customs complexity and the shape of the package usually decide it before price does.
+
+Hylex Energy Consulting, Houston · Published 13 November 2026
+Decide on the package, not the country. Asia usually wins where fabrication content is high and the piece is heavy or repetitive. Mexico usually wins where freight time, customs complexity or tariff exposure dominates, because Monterrey sits an hour and a half from the Texas border and inside USMCA. Shop rate is rarely the line that decides it.
+
+What does each route actually offer?
+China carries the heavy engineering and the modularisation: pipe spooling with automated cutting, welding and hydrotesting, vessels and exchangers to 8 m diameter and 150 mm wall with single units over 300 tons, large scale pipe racks and steel frameworks, and ASME, PED and API certified fabrication and testing.
+Vietnam covers heavy structural fabrication, modular assembly and integrated process units, with a 195,000 m2 yard, 31,000 m2 of covered workshops, 260 t gantry cranes and a 312 m private jetty with 10,000 DWT load out. It also gives an alternative trade position inside the same program.
+Mexico gives pipe spooling and industrial coating close to the border: 4,000 to 5,000 spools a month on a single shift, 34,000 factored dia-inches a week, an 11 hectare yard with 29,700 m2 covered, and a 100,000 sq ft coating facility with four blasting booths.
+Those are nameplate capacities declared by the partner workshops and checked on audit. They are capacity available to your program, not Hylex output, and Hylex does not own the yards.
+
+When does the nearshore route win?
+When time is the cost. Ocean freight from Asia adds weeks that a schedule may not have, and an out of gauge piece adds more. When customs complexity is the risk, USMCA removes a layer of it. When tariff exposure is the risk, a second region is the answer, and the shorter route is often the one that can absorb a change of plan.
+It also wins on smaller, lighter and more urgent packages, where freight and time eat whatever the shop rate saved.
+
+When does Asia still win?
+When the fabrication content dominates the delivered cost: spooling by the dia-inch, structural steel by the ton, vessels and modules where the shop hours are the bulk of the price. Scale and heavy lift capability also sit there, and some packages cannot be built anywhere else in the network.
+A module that has to be pre assembled, tested and loaded out complete needs the yard, the crane and the quay, which is a short list of places in any country.
+
+How is the decision actually made?
+On the package: weight, shape, fabrication content, inspection level, delivery date, and the trade exposure you are willing to carry. The same project often splits, with spooling going one way and modules another, which is only possible if the whole program still reports to one team.
+The useful version of this question is not which country is cheaper. It is which route survives the thing most likely to go wrong on this package.
+
+Key takeaways
+- Choose per package. Weight, shape, fabrication content and date decide more than the shop rate.
+- Mexico wins on time, customs simplicity and tariff cover, inside USMCA and close to the border.
+- Asia wins on scale, heavy lift and packages where shop hours dominate the delivered cost.
+- Splitting a program across regions only works if one team still reports on all of it.
+
+The global network Send an enquiry All insights
+
+
+==============================================================================
+# How do you read a 300 page bid package in a day? | Hylex
+URL: https://www.hylexenergy.com/insight-reading-a-bid-package
+==============================================================================
+
+Home · Insights · 2026-10-09
+Insights
+
+How do you read a 300 page bid package in a day?
+AI reads every page and cites it; a person checks the result. What comes out is a scope sheet a fabricator can price.
+
+Hylex Energy Consulting, Houston · Published 9 October 2026
+A public bid package for a pump station or a process plant often runs to several hundred pages of specifications, drawings and addenda. The steel or piping scope is scattered across all of them.
+We use AI tools to read every page and pull out each item that matters to a fabricator: the specification section, the drawing it appears on, sizes, grades, coatings, testing and the quantities that can actually be counted.
+Every line is cited to its page, so anyone can check it in seconds. Conflicts between drawings and specifications are listed rather than guessed, and missing information becomes a short list of questions for the engineer.
+A person then reviews the result before it goes out. The AI does the reading, the judgement stays with someone who has priced fabrication.
+The output is a one screen brief, a scope table and a clarification list. A fabricator or a procurement team can price from it the same week, instead of spending the first days just finding the scope.
+Send us your scope All insights
 
 
 ## Contact
 - Email amac@hylexenergy.com
 - United States +1 (281) 789-0699, Energy Corridor, Houston TX
-- China +86 183 2278 0729, Tianjin
+- China +86 183 2278 0729

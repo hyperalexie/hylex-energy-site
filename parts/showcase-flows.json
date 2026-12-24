@@ -1,0 +1,139 @@
+[
+ {
+  "id": "rfq-intake",
+  "name": "RFQ intake",
+  "summary": "A bid package comes in and leaves as a one screen brief, an item table, a list of questions for the client and a quote skeleton.",
+  "nodes": [
+   {
+    "label": "Bid package arrives",
+    "sub": "drawings, specs, data sheets",
+    "type": "trigger"
+   },
+   {
+    "label": "Index every file",
+    "sub": "done once, reused on every later read",
+    "type": "tool"
+   },
+   {
+    "label": "Pull out text, tables and drawings",
+    "sub": "scanned pages are read too",
+    "type": "tool"
+   },
+   {
+    "label": "Suggest the fit",
+    "sub": "in scope, part scope or outside it, with the reason",
+    "type": "ai"
+   },
+   {
+    "label": "Write the one screen brief",
+    "sub": "client, scope, dates, commercial terms",
+    "type": "ai"
+   },
+   {
+    "label": "List the clarifications",
+    "sub": "numbered questions for the client",
+    "type": "ai"
+   },
+   {
+    "label": "Item table and quote skeleton",
+    "sub": "saved beside the package",
+    "type": "output"
+   },
+   {
+    "label": "A person releases it",
+    "sub": "nothing goes to the client without their word",
+    "type": "gate"
+   }
+  ]
+ },
+ {
+  "id": "follow-up",
+  "name": "Follow up",
+  "summary": "Finds the contacts who never replied, checks the silence against the live mailbox, and sends the next message once a person approves it.",
+  "nodes": [
+   {
+    "label": "Follow up asked for",
+    "sub": "one campaign, one company or days of silence",
+    "type": "trigger"
+   },
+   {
+    "label": "List who never replied",
+    "sub": "from the record of what was sent",
+    "type": "tool"
+   },
+   {
+    "label": "Check the live mailbox",
+    "sub": "every folder, so a reply is never missed",
+    "type": "tool"
+   },
+   {
+    "label": "Take out replies and dead addresses",
+    "sub": "out of office does not count as a reply",
+    "type": "ai"
+   },
+   {
+    "label": "Draft the next message",
+    "sub": "something new each time, never a repeat",
+    "type": "ai"
+   },
+   {
+    "label": "A person approves the draft",
+    "sub": "they see the list, the removals and the full text",
+    "type": "gate",
+    "note": "Approve and it is sent. Ask for changes and it goes back to the draft."
+   },
+   {
+    "label": "Send in small batches",
+    "sub": "spread out, and safe to resume if interrupted",
+    "type": "tool"
+   },
+   {
+    "label": "Report the counts",
+    "sub": "sent, skipped and why",
+    "type": "output"
+   }
+  ]
+ },
+ {
+  "id": "ai-search-visibility",
+  "name": "AI search visibility",
+  "summary": "Checks whether buyers find your site when they search or ask an AI assistant, and picks the one page worth writing next.",
+  "nodes": [
+   {
+    "label": "Check asked for",
+    "sub": "monthly, or for one search term",
+    "type": "trigger"
+   },
+   {
+    "label": "Load the buyer questions",
+    "sub": "a fixed list, with the competitors you named",
+    "type": "tool"
+   },
+   {
+    "label": "Search each question",
+    "sub": "record where your site appears",
+    "type": "ai"
+   },
+   {
+    "label": "Score the results",
+    "sub": "one table, kept month by month",
+    "type": "tool"
+   },
+   {
+    "label": "Pick one gap",
+    "sub": "a question no competitor answers yet",
+    "type": "ai"
+   },
+   {
+    "label": "Brief for the writer",
+    "sub": "built only from your approved facts",
+    "type": "output"
+   },
+   {
+    "label": "A person approves the brief",
+    "sub": "before any page is written from it",
+    "type": "gate"
+   }
+  ]
+ }
+]

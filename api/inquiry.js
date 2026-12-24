@@ -2,10 +2,14 @@
 import { put } from "@vercel/blob";
 const MAX_FILE = 4 * 1024 * 1024;
 const FIELDS = [
-  ["type", "Type"], ["call_date", "Call date"], ["call_time", "Call time"], ["tz", "Time zone"], ["platform", "Platform"],
-  ["name", "Name"], ["company", "Company"], ["email", "Email"], ["phone", "Phone"], ["country", "Country"],
-  ["scope", "Scope"], ["code", "Code / material"], ["quantity", "Quantity"], ["deadline", "Offer needed by"], ["delivery", "Delivery required by"], ["link", "Files link"], ["message", "Message"],
+  ["type", "Type"], ["guide", "Guide"], ["call_date", "Call date"], ["call_time", "Call time"], ["tz", "Time zone"], ["platform", "Platform"],
+  ["name", "Name"], ["first_name", "First name"], ["last_name", "Last name"], ["company", "Company"], ["role", "Role"], ["size", "Company size"],
+  ["email", "Email"], ["phone", "Phone"], ["country", "Country"],
+  ["scope", "Scope"], ["code", "Code / material"], ["quantity", "Quantity"], ["deadline", "Offer needed by"], ["delivery", "Delivery required by"], ["link", "Files link"],
+  ["bottleneck", "Biggest bottleneck"], ["message", "Message"],
 ];
+// Free downloads posted with type=Guide, keyed by the form's `guide` value. /checklist sends none.
+const GUIDES = new Map([["checklist", "free checklist download"], ["playbook", "free AI playbook download"]]);
 const esc = (s) => String(s).replace(/[&<>]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;" })[c]);
 const json = (status, body) => new Response(JSON.stringify(body), { status, headers: { "content-type": "application/json" } });
 
@@ -30,12 +34,12 @@ export async function POST(request) {
   if (form.get("website")) return json(200, { ok: true }); // honeypot: bots fill hidden fields
   const v = (k) => String(form.get(k) || "").trim().slice(0, 2000);
   const call = v("type") === "Call";
-  const guide = v("type") === "Guide";   // the free checklist on /checklist: an email, not an enquiry
+  const guide = v("type") === "Guide";   // a free download (GUIDES): an email, not an enquiry
   if (!v("name") || !/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(v("email")) || (!call && !guide && !v("message")) || (call && (!v("call_date") || !v("call_time"))))
     return fail(400, "Please give your name, a valid email and a short description.");
 
   const lines = FIELDS.filter(([k]) => v(k)).map(([k, label]) => `<b>${label}:</b> ${esc(v(k))}`);
-  const text = `${guide ? "📥 <b>[HYLEX] free checklist download" : call ? "📞 <b>[HYLEX] hylexenergy.com call request" : v("type") === "Chat" ? "💬 <b>[HYLEX] hylexenergy.com chat question" : "🌐 <b>[HYLEX] hylexenergy.com inquiry"}${zh ? " (中文站)" : ""}</b>\n\n${lines.join("\n")}`.slice(0, 4000);
+  const text = `${guide ? `📥 <b>[HYLEX] ${GUIDES.get(v("guide")) || GUIDES.get("checklist")}` : call ? "📞 <b>[HYLEX] hylexenergy.com call request" : v("type") === "Chat" ? "💬 <b>[HYLEX] hylexenergy.com chat question" : "🌐 <b>[HYLEX] hylexenergy.com inquiry"}${zh ? " (中文站)" : ""}</b>\n\n${lines.join("\n")}`.slice(0, 4000);
   const rec = { kind: guide ? "guide" : "inquiry", site: "hylex", t: new Date().toISOString(), lang: zh ? "zh" : "en", ip: (request.headers.get("x-forwarded-for") || "").split(",")[0].trim(),
     cc: request.headers.get("x-vercel-ip-country") || "", city: decodeURIComponent(request.headers.get("x-vercel-ip-city") || ""), s: v("s").slice(0, 16), r: v("r").slice(0, 16),
     file: (form.get("file") && form.get("file").name) || "" };

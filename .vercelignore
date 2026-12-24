@@ -1,0 +1,20 @@
+# Allow list: only what the public site needs is uploaded (2026-11-27, after AWARD-PLAN.md, build.py and drafts were found live).
+/*
+!/*.html
+!/img-*
+!/hylex-logo.*
+!/og-card.png
+!/favicon.ico
+!/Hylex-Industrial-AI-Playbook.pdf
+!/Hylex-Industrial-AI-Playbook.xlsx
+!/Hylex-RFQ-Go-No-Go-Checklist.pdf
+!/robots.txt
+!/sitemap.xml
+!/sitemap.txt
+!/llms.txt
+!/llms-full.txt
+!/e1c5cf0b6fd88ae46c6f05277ecd5f8a.txt
+!/api
+!/package.json
+!/vercel.json
+/api/*.bak*

@@ -176,5 +176,132 @@
    "network",
    "contact"
   ]
+ },
+ {
+  "slug": "tariffs-on-fabricated-steel-imported-into-the-us-2026",
+  "date": "2026-12-10",
+  "title": "What tariffs apply to fabricated steel imported into the US in 2026?",
+  "summary": "Section 232 at 50 percent on the full entered value of covered steel articles is the base case. Origin then decides what stacks on top. Last checked 10 December 2026.",
+  "body": [
+   "Fabricated steel entering the US pays Section 232 duty. Since 6 April 2026 covered steel articles pay 50 percent, charged on the full entered value of the item rather than only its steel content, and some listed derivative products pay 25 percent. Origin then decides what is added on top, and the HTS line decides which list the item sits on. Confirm the HTS line with a customs broker before you compare offers.",
+   "Last checked 10 December 2026. Duty rules on steel have changed several times this year, so read this as a starting point and date your own check.",
+   "## What is the Section 232 rate on fabricated steel?",
+   "50 percent on covered steel articles, on the full customs value, for goods entered on or after 6 April 2026. Certain derivative steel products sit on a separate list at 25 percent. The August 2026 position was that the 50 percent steel duties remain in place and that the list of covered derivative products keeps growing.",
+   "Whether a fabricated item is a covered article, a listed derivative or outside both lists depends on its HTS classification. A pipe rack, a spool and a skid can land on different lines. Ask the broker for the line before you ask a shop for a price.",
+   "## What applies by origin?",
+   "- China: Section 232 applies. Section 301 duty applies to Chinese origin on top of it, at a rate set by the HTS line and its list. Confirm the line and the rate with your customs broker.",
+   "- Mexico: Section 232 applies to covered articles. Do not assume USMCA origin removes it. Confirm the line, any exclusion and the rate with your customs broker.",
+   "- Vietnam: Section 232 applies to covered articles. Section 301 is a China measure and does not apply. Check whether an anti dumping or countervailing duty order names your product from Vietnam, and confirm it with your customs broker.",
+   "- Domestic fabrication: no import duty on the fabricated item. Plate and sections the shop imports carry their own duty, which shows up inside the shop price.",
+   "## Why does entered value matter so much?",
+   "Because the duty is charged on the whole value of the fabricated piece, the fabrication hours, coating and testing are taxed along with the steel. A low shop rate abroad can lose its margin at the border on a labour heavy item. Put the duty into the landed price line by line rather than as a percentage added at the end.",
+   "## How do you keep the number honest?",
+   "Get the HTS line from your broker per item. Price each offer to a delivered figure that carries duty, freight, insurance, clearance and the cost of time. Date the duty check on the comparison, because the rate you priced in may not be the rate on the day of entry.",
+   "## Sources",
+   "- Foley and Lardner, 27 May 2026: What every multinational should know about the new rules for Section 232 tariffs on steel, aluminum and copper derivatives.",
+   "- Wiley, 22 August 2026: A whirlwind year for trade sets up a consequential Steel Summit.",
+   "## Key takeaways",
+   "- Section 232 at 50 percent on full entered value is the base case for covered steel articles since 6 April 2026.",
+   "- The HTS line decides the list and the rate. Get it from a customs broker per item.",
+   "- Section 301 adds to Chinese origin. AD and CVD orders can add to others.",
+   "- Compare offers on a dated landed price, not on the shop quote."
+  ],
+  "links": [
+   "landed-cost",
+   "network",
+   "contact"
+  ]
+ },
+ {
+  "slug": "how-to-source-structural-steel-fabrication-overseas",
+  "date": "2026-12-10",
+  "title": "How do you source structural steel fabrication from overseas?",
+  "summary": "Qualify the shop against your specification, agree the inspection plan before the first cut, and price to a landed figure. The shop rate is the last thing to compare.",
+  "body": [
+   "Place the package, not the tonnage. Pipe racks, modules, building and process structure, data center steel, conveyor galleries and platforms all go overseas, and each one is decided by its weight, its shape, its connection design, its coating and its delivery date. Qualify the shop against your specification before award, agree the inspection and test plan before the first cut, and compare offers on a landed price rather than a shop rate.",
+   "## What has to be settled before a shop can price it?",
+   "Drawings at a state a fabricator can detail from, the governing codes, the connection design responsibility, the coating system, the inspection level and the delivery sequence. A shop that prices from a general arrangement drawing is pricing its own assumptions, and those come back as variations.",
+   "Say who produces the shop drawings and who checks them. Detailing done in the shop and checked late is where most of the schedule goes.",
+   "## How do you choose the shop?",
+   "Audit it against this package: certification scope, welding procedures for the grades and thicknesses on your drawings, NDE capability, coating facilities, crane capacity, yard loading and load out. A capability brochure tells you what a shop has built. The audit tells you whether it can build yours this quarter.",
+   "Size matters in both directions. A module or heavy frame that has to be pre assembled and loaded out complete needs the yard, the crane and the quay. Light secondary steel is often better placed close to site, where freight does not eat the saving.",
+   "## What does quality control look like?",
+   "An inspection and test plan with hold and witness points agreed before cutting starts. Dimensional checks and trial fit on the pieces that have to meet on site. Visual and non destructive examination of welds as the specification requires. Coating checked for surface preparation, film thickness and adhesion. Material certificates traced to the heat number on the piece.",
+   "The evidence is the record book at load out, complete, not assembled after shipment.",
+   "## What goes into the landed price?",
+   "Fabrication, coating, packing and marking, inland freight to port, ocean freight, insurance, import duty and clearance, and delivery to site. Structural steel is bulky for its value, so freight and packing can move the comparison more than the shop rate does. Steel imported into the US carries Section 232 duty on top.",
+   "## Where does Hylex sit in this?",
+   "Hylex runs the fabrication program for EPC companies and asset owners: engineering, global procurement, fabrication and project controls under one owner. The workshops in the Hylex network build structural steel and platework, pipe racks, structures and platforms, heavy frameworks and pre assembled modules, with load out quays. The network declares over 50,000 tons a year of structural steel and platework across the hubs. That is nameplate capacity checked on audit and available to a program, not Hylex output.",
+   "## Key takeaways",
+   "- Decide per package. Weight, shape, connection design, coating and date decide more than the shop rate.",
+   "- Settle drawings, codes and connection design responsibility before asking for a price.",
+   "- Audit the shop against this package, and agree the inspection plan before the first cut.",
+   "- Compare on a landed price that carries freight, packing and duty."
+  ],
+  "links": [
+   "capability",
+   "quality",
+   "contact"
+  ]
+ },
+ {
+  "slug": "how-to-source-pipe-spools-to-asme-b31-3-from-asia-or-mexico",
+  "date": "2026-12-10",
+  "title": "How do you source pipe spool fabrication to ASME B31.3 from Asia or Mexico?",
+  "summary": "Write the code, the fluid service and your specification into the package, qualify the shop's procedures against them, and let destination and duty decide the route.",
+  "body": [
+   "Put ASME B31.3, the fluid service categories and your project specification into the package, qualify the shop's welding procedures and welders against them before award, and agree the examination and test regime in an inspection and test plan before the first weld. Then choose the route by destination, schedule and duty. Asia usually wins on large volumes where fabrication content dominates. Mexico usually wins where freight time, customs complexity or tariff exposure dominates.",
+   "## What does the shop need to price spools properly?",
+   "Isometrics or a line list, the material specification, the fluid service category per line, the examination extent your specification calls for, heat treatment requirements, coating, and the packing and marking rules. Pricing by the dia-inch is only fair when every shop is pricing the same examination and the same material.",
+   "## What does B31.3 put on the shop?",
+   "Welding procedures and welder qualifications to ASME Section IX for the materials and thicknesses on the drawings. Examination of welds to the extent the code requires for the fluid service, raised to whatever your specification adds. Heat treatment where the code requires it for the material and thickness. A leak test of the piping as the code and your specification set out. Records that show each of these was done on each spool.",
+   "Check the procedure qualification records against the materials you are buying. A shop qualified on carbon steel is not qualified on stainless, duplex or alloy by default.",
+   "## How is quality held on a shop you cannot visit?",
+   "Someone stands in the shop on your behalf at the hold and witness points: your representative, a third party inspection agency, or both. Radiography, ultrasonics, magnetic particle, dye penetrant and positive material identification are reported against the plan. Material certificates are traced to the heat number, and each spool carries its own traceability.",
+   "## Asia or Mexico for spools?",
+   "Decide per package. Large, repetitive spooling where shop hours dominate the delivered cost usually goes to Asia. Packages where the schedule is short, the customs risk is high or the tariff exposure is the bigger cost often go to Mexico, inside USMCA and close to the US border. A program can split, with spools going one way and modules another, as long as one team reports on all of it.",
+   "## Where does Hylex sit in this?",
+   "Hylex runs the fabrication program for EPC companies and asset owners, from vendor qualification to the record book at handover. The workshops in the Hylex network do pipe spooling with CNC cutting and beveling, automated welding, hydrotesting and digital traceability on every spool, fabricated and tested to ASME, API, PED, EN and ISO, in stainless, duplex, super duplex and clad materials as well as carbon steel. The network declares over 250,000 dia-inches a month across its workshops. That is nameplate capacity checked on audit, not Hylex output.",
+   "## Key takeaways",
+   "- Write the code, the fluid service and the examination extent into the package so every shop prices the same work.",
+   "- Check welding procedure qualifications against the materials you are actually buying.",
+   "- Agree the inspection and test plan before the first weld, and have someone at the hold points.",
+   "- Choose Asia or Mexico per package, by volume, schedule and duty."
+  ],
+  "links": [
+   "capability",
+   "quality",
+   "contact"
+  ]
+ },
+ {
+  "slug": "how-to-keep-fabrication-off-a-data-center-critical-path",
+  "date": "2026-12-17",
+  "title": "How do you keep fabrication off a data center's critical path?",
+  "summary": "Settle frame sizes, connections and part counts with the fabricator before design freeze, book shop slots early, and qualify a second fabricator before you need one.",
+  "body": [
+   "Bring the fabricator in before design freeze, not after it. Settle frame sizes, connection types and part counts with the shop while the design can still move, book shop capacity against the schedule, and qualify a second fabricator before the first one is full. On a data center the steel, the pipe racks, the cooling skids and the module frames are a small share of the cost and a large share of the schedule risk.",
+   "## Why does fabrication end up on the critical path?",
+   "Power and cooling equipment is now ordered early because everyone has learned its lead times. The steel and skids that carry that equipment are often still tendered after design freeze. A few weeks of bidding then meets a fabrication queue that has grown with every new campus, and a finished building waits for frames, racks and skids.",
+   "## What should be settled with the shop before design freeze?",
+   "Frame and module sizes that fit the shop, the trailer and the route to site. Bolted or welded connections, and where the field splices go. Standard part counts repeated across halls, so the shop builds the same skid many times instead of many different skids once. The coating system, the inspection and test plan, and the documents each package ships with. Every one of these is cheap to change on paper and expensive to change once steel is cut.",
+   "## How early should shop capacity be booked?",
+   "As soon as the scope and the tonnage or skid count are known, even before final drawings. A shop can hold a slot against a scope brief and a budget price, then refine the price when drawings issue. Waiting for issued for construction drawings before asking for a slot is how a fifteen week package becomes a year long wait.",
+   "## Why qualify a second fabricator?",
+   "One shop is a single point of failure. A second qualified shop, in a different region, gives you capacity when the first is full, a real price check, and a fallback if a tariff or freight change moves the cost of one route. Qualification takes time: procedure and welder records, a shop audit, a first article. Doing it before you need the capacity is what makes it useful.",
+   "## Asia, Mexico or the US for data center steel and skids?",
+   "Decide per package. Repetitive skids and module frames with high shop content often suit Asia. Packages where freight time, schedule risk or duty exposure dominate often suit Mexico. Small or urgent work is usually better bought close to site. Section 232 duty applies to steel from most origins, so compare landed cost, not shop price.",
+   "## What should the owner or EPC ask for?",
+   "- A shop slot and lead time against a scope brief, before final drawings.",
+   "- A list of what the shop needs fixed early: frame sizes, connections, part counts.",
+   "- A second qualified fabricator for the same scope.",
+   "- Landed cost by route, with duty and freight shown, not just a shop price."
+  ],
+  "links": [
+   "capability",
+   "network",
+   "landed-cost",
+   "contact"
+  ]
  }
 ]

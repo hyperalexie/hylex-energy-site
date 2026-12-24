@@ -10,6 +10,7 @@ https://www.hylexenergy.com/hub-mexico
 https://www.hylexenergy.com/digital
 https://www.hylexenergy.com/industrial-ai
 https://www.hylexenergy.com/checklist
+https://www.hylexenergy.com/playbook
 https://www.hylexenergy.com/quality
 https://www.hylexenergy.com/landed-cost
 https://www.hylexenergy.com/about
@@ -18,6 +19,10 @@ https://www.hylexenergy.com/contact
 https://www.hylexenergy.com/privacy
 https://www.hylexenergy.com/terms
 https://www.hylexenergy.com/insights
+https://www.hylexenergy.com/insight-how-to-keep-fabrication-off-a-data-center-critical-path
+https://www.hylexenergy.com/insight-tariffs-on-fabricated-steel-imported-into-the-us-2026
+https://www.hylexenergy.com/insight-how-to-source-structural-steel-fabrication-overseas
+https://www.hylexenergy.com/insight-how-to-source-pipe-spools-to-asme-b31-3-from-asia-or-mexico
 https://www.hylexenergy.com/insight-fabrication-sourcing-and-logistics-one-party
 https://www.hylexenergy.com/insight-landed-price-from-asia
 https://www.hylexenergy.com/insight-managing-an-overseas-fabrication-program
