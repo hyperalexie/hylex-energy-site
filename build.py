@@ -387,7 +387,7 @@ def plain(body):
     t = re.sub(r"(?is)<(script|style|noscript)\b.*?</\1>", " ", body)
     t = re.sub(r"(?i)<br\s*/?>", "\n", t)
     t = re.sub(r"(?i)</(h[1-6]|p|li|div|section|tr|ul|ol|table)>", "\n", t)
-    t = re.sub(r"(?i)<(h[1-6])\b[^>]*>", "\n", t)
+    t = re.sub(r"(?i)<(h[1-6]|ul|ol)\b[^>]*>", "\n", t)
     t = re.sub(r"(?i)<li\b[^>]*>", "- ", t)
     t = re.sub(r"<[^>]+>", " ", t)
     t = html.unescape(t)

@@ -191,6 +191,7 @@ Hylex takes complete ownership of the fabrication execution process from day one
 Hylex runs the fabrication program for EPC companies and asset owners buying fabricated equipment they will not be standing next to. One party owns shop readiness, sourcing, QA and NDE, the documentation and the freight, and reports on all of it. It suits a project team that would otherwise have to add procurement, inspection and fabrication specialists to its own staff.
 
 Key facts
+
 - Four parts: fabrication program management, procurement and vendor ownership, technical and QA oversight, project controls and reporting
 - Houston holds the client interface, engineering coordination, procurement and QA
 - Fabrication hubs in China, Vietnam and Mexico carry the capacity, the yards and the load out
@@ -200,16 +201,20 @@ The four parts
 
 What does a fabrication program manager take on?
 
-Fabrication program management - End to end oversight from shop readiness and sourcing to QA, NDE, FAT and logistics
+Fabrication program management
+- End to end oversight from shop readiness and sourcing to QA, NDE, FAT and logistics
 - Every interface managed between your engineering team, the fabricators, the inspectors and the freight forwarders
 
-Procurement and vendor ownership - Single point of accountability for supplier selection, qualification, contracting and expediting
+Procurement and vendor ownership
+- Single point of accountability for supplier selection, qualification, contracting and expediting
 - Your procurement team does not have to run the RFPs or the audits
 
-Technical and QA oversight - Fabrication technical reviews, review and acceptance of the shop WPS and PQR, inspection regimes and document control
+Technical and QA oversight
+- Fabrication technical reviews, review and acceptance of the shop WPS and PQR, inspection regimes and document control
 - Reviewed by our own subject matter experts rather than taken on the shop word, with the qualification records staying where the code puts them, with the manufacturer
 
-Project controls and lifecycle reporting - Progress dashboards, weld inch tracking, NDE reporting and material traceability
+Project controls and lifecycle reporting
+- Progress dashboards, weld inch tracking, NDE reporting and material traceability
 - Complete digital manufacturing record books and as built data at handover
 
 Houston
@@ -267,6 +272,7 @@ A full spectrum of engineering services that turn complex project requirements i
 Engineering for equipment that will be built in a workshop on the other side of the world. Hylex covers front end studies, 3D modelling, detailed design and the as built record, so the output is documentation a fabricator can build from rather than a design reworked at the shop. It is for EPC and owner teams who want design and fabrication held by the same party.
 
 Key facts
+
 - Front end design, 3D modelling, detailed design, process, mechanical and structural, as built and lifecycle
 - Pressure vessel and heat exchanger design to ASME, EN and PED
 - PDMS, SmartPlant and E3D, with clash detection and routing optimisation
@@ -276,19 +282,24 @@ Core capabilities
 
 Which engineering does Hylex cover, from FEED to as built?
 
-Front end design - Feasibility studies, conceptual layouts and early cost modelling to de risk decisions before fabrication
+Front end design
+- Feasibility studies, conceptual layouts and early cost modelling to de risk decisions before fabrication
 - Process flow diagrams, P&IDs and basis of design aligned to your objectives
 
-3D modelling - Full plant modelling with clash detection and routing optimisation
+3D modelling
+- Full plant modelling with clash detection and routing optimisation
 - PDMS, SmartPlant and E3D, with digital twin integration
 
-Detailed design - Piping isometrics, structural fabrication drawings, equipment layouts and installation schematics
+Detailed design
+- Piping isometrics, structural fabrication drawings, equipment layouts and installation schematics
 - Build ready documentation tied into the procurement and fabrication workflow
 
-Process, mechanical and structural - Pressure vessel and heat exchanger design to ASME, EN and PED
+Process, mechanical and structural
+- Pressure vessel and heat exchanger design to ASME, EN and PED
 - Modularisation, skid layout engineering and structural calculations optimised for transport
 
-As built and lifecycle - Red line integration, as built documentation and predictive maintenance data
+As built and lifecycle
+- Red line integration, as built documentation and predictive maintenance data
 - Continuing support for modifications, upgrades and expansion
 
 Process technology
@@ -327,6 +338,7 @@ Comprehensive sourcing across China, Vietnam, Mexico and other manufacturing reg
 Hylex sources material and equipment for a project out of China, Vietnam and Mexico and carries the whole process, from material requisition to the documentation that arrives with the goods. Vendor qualification, audits, negotiation, expediting, inspection coordination and logistics sit with one party. It is for procurement teams that want the regional access without running the RFPs and the shop audits themselves.
 
 Key facts
+
 - Vendor qualification, auditing, commercial negotiation and compliance verification
 - Expediting, inspection coordination and logistics planning in one managed process
 - Prequalified vendor base compliant with ASME, API, PED and IEC
@@ -340,19 +352,23 @@ What it covers
 
 What does global procurement for an energy project cover?
 
-Full lifecycle sourcing - Material requisition through delivery and documentation
+Full lifecycle sourcing
+- Material requisition through delivery and documentation
 - Vendor qualification, auditing, commercial negotiation and compliance verification
 - Expediting, inspection coordination and logistics planning in one managed process
 
-Regional specialisation - China: cost effective high volume manufacturing and short lead times
+Regional specialisation
+- China: cost effective high volume manufacturing and short lead times
 - Vietnam: tariff resilient sourcing with competitive labour and logistics
 - Mexico: nearshore supply for USMCA projects with less customs complexity
 
-Cost and risk - Multi region options reduce tariff exposure, trade disruption and single source dependency
+Cost and risk
+- Multi region options reduce tariff exposure, trade disruption and single source dependency
 - Prequalified vendor base compliant with ASME, API, PED and IEC
 - Direct relationships with steel mills, foundries, valve and instrumentation suppliers
 
-Logistics and delivery - Global transport, export packing, sea freight planning and delivery scheduling
+Logistics and delivery
+- Global transport, export packing, sea freight planning and delivery scheduling
 - Shipment tracking and customs documentation so the package does not sit at the port
 
 Delivered
@@ -394,6 +410,7 @@ A shop quotes ex works. A project pays delivered to site. These are the eight li
 This is the cost build up Hylex prices imported fabrication on, written out so a project can check an offer line by line. A shop quotes ex works. A project pays delivered to site, and between the two sit eight cost lines plus four things that have to be confirmed for each shipment. It is for estimators and procurement leads comparing an import offer against a local quote.
 
 Key facts
+
 - The eight lines: ex works, packing and preservation, inland transport and port charges, ocean freight and insurance, US duty, brokerage and entry, inland delivery, inspection and documentation
 - Duty rates can change between quote and delivery, so the basis and its date belong on the face of the offer
 - Out of gauge and heavy lift items move the packing and freight lines more than the steel price does
@@ -485,6 +502,7 @@ Fabrication reported by piece and by weight, out of the shop's own records, so a
 Project controls for fabrication running in more than one country. Progress is reported by piece and by weight out of the shop's own workbooks, with NDE results read against the inspection and test plan, so a program in three countries reads as one picture. It is for project managers currently reconciling a separate spreadsheet from every shop.
 
 Key facts
+
 - Fit up, welding and final check recorded by piece and by kilogram
 - NDE results reported against the ITP, so an examination that did not happen is visible
 - Material certificates tied back to the heat number as the work proceeds
@@ -558,6 +576,7 @@ Fully integrated fabrication through a network of specialised facilities across 
 What the workshops in the Hylex network can build: pipe spools, pressure vessels and columns, structural steel and platework, and pre assembled modules. Every figure on this page is nameplate capacity declared by the partner workshops and checked on audit, which means capacity available to a Hylex managed program rather than Hylex output. It is for engineers checking whether a package fits the network before they send it.
 
 Key facts
+
 - Pipe spooling with CNC cutting and beveling, automated welding, hydrotesting and digital traceability on every spool
 - Pressure vessels, exchangers and columns, ASME, PED and API certified fabrication and testing
 - Structural steel and platework: pipe racks, structures and platforms, with load out quays
@@ -573,27 +592,33 @@ Scope
 
 What can the workshops fabricate?
 
-Pipe spooling and piping systems - Over 250,000 dia-inches a month across multiple workshops
+Pipe spooling and piping systems
+- Over 250,000 dia-inches a month across multiple workshops
 - CNC cutting and beveling, automated welding, hydrotesting
 - Digital traceability on every spool
 
-Structural steel and platework - Over 50,000 tons a year of pipe racks, structures and platforms
+Structural steel and platework
+- Over 50,000 tons a year of pipe racks, structures and platforms
 - Heavy frameworks and large assembly bays
 - Load out quays for mega module construction
 
-Pressure vessels, exchangers and columns - Diameters to 8 m, wall thickness to 150 mm
+Pressure vessels, exchangers and columns
+- Diameters to 8 m, wall thickness to 150 mm
 - Single unit weights over 300 tons
 - Built to ASME, PED, API and EN
 
-Modular skids and turnkey units - Pre assembled modules over 1,000 tons and 32 m long
+Modular skids and turnkey units
+- Pre assembled modules over 1,000 tons and 32 m long
 - Mechanical, piping, E&I and coating integrated
 - Delivered plug and play
 
-Specialised materials - Stainless, duplex, super duplex and clad materials
+Specialised materials
+- Stainless, duplex, super duplex and clad materials
 - Surface engineering including TSA, FBE, epoxy and galvanizing
 - Coating to ISO 12944 and NORSOK M-501
 
-Platework and secondary steel - Access platforms, handrails, gratings and ladders
+Platework and secondary steel
+- Access platforms, handrails, gratings and ladders
 - Pipe supports, guides, anchors, shoes and trunnions
 - Engineered to the process and load case
 
@@ -685,6 +710,7 @@ Shop qualification before award, an inspection and test plan with hold points, N
 Quality control on fabrication nobody from your team is standing next to. The shop is qualified against your specification before award, the inspection and test plan with its hold points is agreed before the first cut, and those points are attended by Hylex or by a third party appointed alongside. It is for owners and EPCs who need the evidence to leave with the steel.
 
 Key facts
+
 - Shop qualification against your specification before award, not against a capability statement
 - WPS and PQR reviewed and accepted by Hylex, with the qualification records staying with the manufacturer
 - VT, MT, PT, RT, UT and PMI against the agreed ITP, hold points and FAT witnessed on your behalf
@@ -761,6 +787,7 @@ A separate line of work. We build and run the estimating, sales and marketing sy
 A separate line of work from the fabrication programs. Hylex builds the estimating, sales and marketing systems it runs its own desk on, and sets the same systems up for fabricators, suppliers and distributors on their own servers. It is for an industrial business that wants these systems on its own infrastructure rather than another subscription.
 
 Key facts
+
 - Three desks: estimating and take off, sales and follow up, marketing and search
 - Bid packages read sheet by sheet, with spools and components counted, weighed and typed
 - Priced against your own settled jobs rather than a generic rate book, with the error band measured
@@ -868,6 +895,7 @@ Desk one
 Estimating and take off
 
 Bid pack intake
+
 - Drawings, specifications, data sheets, bills of quantity in Excel, Word documents and zipped packages read sheet by sheet
 
 - An intake brief, a scope and item table and the clarification list, before anyone opens a spreadsheet
@@ -875,6 +903,7 @@ Bid pack intake
 - A go or no go screen first, so estimating hours are not spent on a job you were never going to win
 
 Take off
+
 - Pipe spools counted, weighed and typed against the piping class: dia inch and weld inches, B16.9 fittings, B16.5 flanges, B36.10 weights, radiography, hydrotest, post weld heat treatment and paint
 
 - Structural steel by section and weight band, with galvanising or paint area and non destructive testing
@@ -886,6 +915,7 @@ Take off
 - Conflicts and missing information raised as a flag register rather than assumed into a rate
 
 Pricing
+
 - Priced against your own quoted, sent and settled jobs, with the error band measured before you trust it
 
 - Supplier and subcontract quotes benchmarked against your own price book, with the source shown
@@ -895,6 +925,7 @@ Pricing
 - Revisions handled when the client asks for a discount, sends a draft purchase order or pushes terms
 
 Submission
+
 - The client price schedule filled, the cover letter that leads with the offer, clarifications and deviations, delivery and payment schedules
 
 - One pack, assembled and checked, in your own house style
@@ -904,6 +935,7 @@ Desk two
 Sales and follow up
 
 Nothing waits
+
 - Who is owed a reply, across every mailbox, and what is overdue
 
 - Open loops found and closed: promises made and not kept, questions unanswered for days
@@ -913,6 +945,7 @@ Nothing waits
 - Stale and at risk deals listed by days since the last real contact
 
 Before you call
+
 - A one screen brief on the company: history, past enquiries, what was quoted, what went wrong last time
 
 - Account plans on the targets that matter, with the buying units and the people mapped
@@ -922,6 +955,7 @@ Before you call
 - The warmest way in to a company you have never sold to
 
 After the meeting
+
 - Calls joined, recorded and transcribed, then turned into a recap with the next actions
 
 - Follow up drafted on the thread it belongs to, for a person to release
@@ -933,6 +967,7 @@ Desk three
 Marketing and search
 
 Found
+
 - Technical audit of the site: titles, structured data, speed, crawl, the pages a buyer actually searches for
 
 - Whether you appear when a buyer asks an AI assistant about your trade, scored against the rivals you name
@@ -940,6 +975,7 @@ Found
 - Drift watched after every change, so a release does not quietly cost you the ranking you had
 
 Written like you
+
 - Drafts rewritten so they read like a person in your business wrote them, in English or Chinese
 
 - Every claim on a deck or a page checked against a source before it ships, with the unprovable ones pulled
@@ -947,6 +983,7 @@ Written like you
 - Client decks built in your own template from your verified facts and your own photographs
 
 Watching
+
 - Competitor pages snapshotted and compared, material changes only, silence when nothing moved
 
 - Sourced and dated research on a market, a buyer or a technology, with the date on every claim
@@ -1130,6 +1167,7 @@ China is the backbone of the delivery platform, combining fabrication capacity, 
 China is the backbone of the network: pipe spooling, vessels, structural steel and modularisation at a scale that is hard to match elsewhere. It carries the heavy engineering and the module work, and it is the route most packages take unless tariff exposure or schedule points somewhere else.
 
 Key facts
+
 - Pipe spooling with automated cutting, welding and hydrotesting, full digital traceability
 - Vessels and exchangers to 8 m diameter and 150 mm wall, single units over 300 tons
 - ASME, PED and API certified fabrication and testing
@@ -1144,22 +1182,28 @@ Capabilities
 
 What does the China hub fabricate?
 
-Pipe spooling and piping - Automated cutting, welding and hydrotesting
+Pipe spooling and piping
+- Automated cutting, welding and hydrotesting
 - Full digital traceability on every spool
 
-Vessels and exchangers - Diameter to 8 m, wall thickness to 150 mm, single units over 300 tons
+Vessels and exchangers
+- Diameter to 8 m, wall thickness to 150 mm, single units over 300 tons
 - ASME, PED and API certified fabrication and testing
 
-Structural and platework - Large scale pipe racks, modules and steel frameworks
+Structural and platework
+- Large scale pipe racks, modules and steel frameworks
 - Annual output over 40,000 tons
 
-Modular skids and packages - Integrated piping, mechanical, E&I, insulation and coatings
+Modular skids and packages
+- Integrated piping, mechanical, E&I, insulation and coatings
 - Pre assembled, tested and loaded out complete
 
-Heavy yard assembly - One of the largest heavy industrial assembly yards in Asia
+Heavy yard assembly
+- One of the largest heavy industrial assembly yards in Asia
 - Pre assembly before shipment cuts site labour and installation schedule
 
-Sourcing and supply chain - Access to steel mills, component OEMs and raw material suppliers
+Sourcing and supply chain
+- Access to steel mills, component OEMs and raw material suppliers
 - Mature domestic ecosystem with supplier redundancy
 
 Fabricated and tested to ASME API PED EN ISO NORSOK M-501 ISO 12944
@@ -1206,6 +1250,7 @@ Vietnam covers heavy structural fabrication, modular assembly and integrated pro
 Vietnam covers heavy structural fabrication, modular assembly and integrated process units, with its own deep water load out. It gives an EPC an alternative to China based supply inside the same program, which matters when the risk is tariff exposure or a trade decision rather than the welding.
 
 Key facts
+
 - 195,000 m2 yard with 31,000 m2 of covered workshops and 22 m hook height in the assembly bays
 - 260 t heavy lift gantry crane capacity
 - 312 m private jetty, 10,000 DWT load out, 20 t per m2 quay bearing
@@ -1221,18 +1266,22 @@ Capabilities
 
 What does the Vietnam hub fabricate?
 
-Production capacity - Structural steel over 20,000 tons a year
+Production capacity
+- Structural steel over 20,000 tons a year
 - Pipe spooling over 180,000 dia-inches a year
 - Process skids and modular units, over 60 units a year
 
-Integrated facilities - Machining, cutting, rolling, cap forming and hot induction bending
+Integrated facilities
+- Machining, cutting, rolling, cap forming and hot induction bending
 - Dedicated blasting, painting and coating halls to ISO 12944 and NORSOK M-501
 - Pressure vessel fabrication, piping, outfitting and pre dressing
 
-Logistics and load out - Direct deep sea access from the private jetty
+Logistics and load out
+- Direct deep sea access from the private jetty
 - Heavy haul SPMT handling and sea fastening engineering
 
-Trade position - Section 301 is a China measure and does not apply to Vietnam origin. Section 232 still applies to covered steel articles
+Trade position
+- Section 301 is a China measure and does not apply to Vietnam origin. Section 232 still applies to covered steel articles
 - Lets EPCs diversify sourcing and reduce trade exposure without losing cost position
 
 Fabricated and tested to ASME API PED EN ISO NORSOK M-501 ISO 12944
@@ -1276,6 +1325,7 @@ Monterrey gives North American projects pipe spooling and industrial coating cap
 Monterrey gives a North American project pipe spooling and industrial coating capacity an hour and a half from the Texas border, inside USMCA. It is the nearshore route when customs complexity, freight time or tariff exposure decides the sourcing rather than the shop rate.
 
 Key facts
+
 - 4,000 to 5,000 spools a month on a single shift, 34,000 factored dia-inches a week
 - 11 hectare yard with 29,700 m2 of covered production space
 - 100,000 sq ft coating facility with four blasting booths
@@ -1291,19 +1341,23 @@ Capabilities
 
 What does the Mexico hub fabricate?
 
-Pipe spool fabrication - CNC cutting and beveling, multi process and automated welding
+Pipe spool fabrication
+- CNC cutting and beveling, multi process and automated welding
 - Spoolgen detailing and SAM material tracking and allocation
 - NDE and heat treatment services
 - Real time spool tracking and data analytics
 
-Blasting and coating - Ultra high solids and liquid coatings, thermal spray aluminium
+Blasting and coating
+- Ultra high solids and liquid coatings, thermal spray aluminium
 - Climate controlled blasting and painting environments
 - 7,400 m² painting area, 3,350 m² weekly painting output
 
-Structural pipe supports - Shop attached and field supports, guides, anchors, shoes, trunnions, base plates and dummy legs
+Structural pipe supports
+- Shop attached and field supports, guides, anchors, shoes, trunnions, base plates and dummy legs
 - Engineered to the specific process and load requirement
 
-Trade and workforce - Inside USMCA, an hour and a half from the Texas border
+Trade and workforce
+- Inside USMCA, an hour and a half from the Texas border
 - Section 232 still applies to covered steel articles from Mexico unless an exemption applies, so we confirm the HTS line and origin basis for each package with your customs broker
 - What tariffs apply in 2026
 - Direct port and rail connections for rapid export
@@ -1529,6 +1583,7 @@ Asia, Mexico or the US for data center steel and skids?
 Decide per package. Repetitive skids and module frames with high shop content often suit Asia. Packages where freight time, schedule risk or duty exposure dominate often suit Mexico. Small or urgent work is usually better bought close to site. Section 232 duty applies to steel from most origins, so compare landed cost, not shop price.
 
 What should the owner or EPC ask for?
+
 - A shop slot and lead time against a scope brief, before final drawings.
 - A list of what the shop needs fixed early: frame sizes, connections, part counts.
 - A second qualified fabricator for the same scope.
@@ -1557,6 +1612,7 @@ What is the Section 232 rate on fabricated steel?
 Whether a fabricated item is a covered article, a listed derivative or outside both lists depends on its HTS classification. A pipe rack, a spool and a skid can land on different lines. Ask the broker for the line before you ask a shop for a price.
 
 What applies by origin?
+
 - China: Section 232 applies. Section 301 duty applies to Chinese origin on top of it, at a rate set by the HTS line and its list. Confirm the line and the rate with your customs broker.
 - Mexico: Section 232 applies to covered articles. Do not assume USMCA origin removes it. Confirm the line, any exclusion and the rate with your customs broker.
 - Vietnam: Section 232 applies to covered articles. Section 301 is a China measure and does not apply. Check whether an anti dumping or countervailing duty order names your product from Vietnam, and confirm it with your customs broker.
@@ -1569,10 +1625,12 @@ How do you keep the number honest?
 Get the HTS line from your broker per item. Price each offer to a delivered figure that carries duty, freight, insurance, clearance and the cost of time. Date the duty check on the comparison, because the rate you priced in may not be the rate on the day of entry.
 
 Sources
+
 - Foley and Lardner, 27 May 2026: What every multinational should know about the new rules for Section 232 tariffs on steel, aluminum and copper derivatives.
 - Wiley, 22 August 2026: A whirlwind year for trade sets up a consequential Steel Summit.
 
 Key takeaways
+
 - Section 232 at 50 percent on full entered value is the base case for covered steel articles since 6 April 2026.
 - The HTS line decides the list and the rate. Get it from a customs broker per item.
 - Section 301 adds to Chinese origin. AD and CVD orders can add to others.
@@ -1614,6 +1672,7 @@ Where does Hylex sit in this?
 Hylex runs the fabrication program for EPC companies and asset owners: engineering, global procurement, fabrication and project controls under one owner. The workshops in the Hylex network build structural steel and platework, pipe racks, structures and platforms, heavy frameworks and pre assembled modules, with load out quays. The network declares over 50,000 tons a year of structural steel and platework across the hubs. That is nameplate capacity checked on audit and available to a program, not Hylex output.
 
 Key takeaways
+
 - Decide per package. Weight, shape, connection design, coating and date decide more than the shop rate.
 - Settle drawings, codes and connection design responsibility before asking for a price.
 - Audit the shop against this package, and agree the inspection plan before the first cut.
@@ -1653,6 +1712,7 @@ Where does Hylex sit in this?
 Hylex runs the fabrication program for EPC companies and asset owners, from vendor qualification to the record book at handover. The workshops in the Hylex network do pipe spooling with CNC cutting and beveling, automated welding, hydrotesting and digital traceability on every spool, fabricated and tested to ASME, API, PED, EN and ISO, in stainless, duplex, super duplex and clad materials as well as carbon steel. The network declares over 250,000 dia-inches a month across its workshops. That is nameplate capacity checked on audit, not Hylex output.
 
 Key takeaways
+
 - Write the code, the fluid service and the examination extent into the package so every shop prices the same work.
 - Check welding procedure qualifications against the materials you are actually buying.
 - Agree the inspection and test plan before the first weld, and have someone at the hold points.
@@ -1691,6 +1751,7 @@ The project does. In practice the cost shows up in three places: schedule, becau
 None of those are welding problems. They are all problems of ownership.
 
 What should you ask a prospective partner?
+
 - Which certificate covers the item I am buying, and does its scope and expiry date cover the date of fabrication?
 - Who qualifies the workshop against my specification before award, and what happens to the scope if it fails?
 - Who agrees the inspection and test plan, and when?
@@ -1705,6 +1766,7 @@ Hylex takes ownership of the fabrication execution process from shop readiness a
 That means scope is placed where the capacity, the trade position and the schedule fit, rather than wherever the first quote came from, and the whole package still reports to one team.
 
 Key takeaways
+
 - Very few manufacturers cover fabrication, sourcing and logistics, because the second and third are not what a workshop is paid for.
 - The failure is rarely the welding. It is the paperwork, the interfaces and the price basis.
 - Ask who is accountable for each part, not who can arrange it.
@@ -1745,6 +1807,7 @@ Usually on scope that is heavy, repetitive or large enough that the shop rate do
 That is a scope by scope answer, not a country by country one, which is why a price on one package tells you very little about the next.
 
 Key takeaways
+
 - An ex works quote and a delivered price are different numbers. Build the eight lines before comparing.
 - Packing and freight follow the shape of the item. Duty follows policy and needs a date on it.
 - Four things change per shipment: duty basis, out of gauge items, preservation requirements and inspection level.
@@ -1784,6 +1847,7 @@ A complete digital manufacturing record book: material certificates, welding pro
 If that package is complete at handover, the fabrication stops being yours to manage, because the proof of it left with the steel.
 
 Key takeaways
+
 - The control sits before award: shop qualification, procedure review, and an inspection and test plan with real hold points.
 - Progress by piece and by weight out of the shop's own records beats a percentage typed into a spreadsheet.
 - Report every shop the same way or a multi country program becomes a reconciliation exercise.
@@ -1824,6 +1888,7 @@ A digital manufacturing record book, complete: material certificates, welding pr
 The common failure here is not a bad weld. It is a certificate scope that does not cover the item, a plan agreed too late to carry hold points, material certificates that cannot be tied back to the heat number, and a record book assembled after shipment from whatever survived. Each one is cheap to prevent before award and expensive to argue about after delivery.
 
 Key takeaways
+
 - Check the certificate itself, its scope and its expiry against the date of fabrication.
 - Qualify the shop against your specification before award, not against a capability statement.
 - Agree the inspection and test plan before the first cut or the hold points mean nothing.
@@ -1865,6 +1930,7 @@ On the package: weight, shape, fabrication content, inspection level, delivery d
 The useful version of this question is not which country is cheaper. It is which route survives the thing most likely to go wrong on this package.
 
 Key takeaways
+
 - Choose per package. Weight, shape, fabrication content and date decide more than the shop rate.
 - Mexico wins on time, customs simplicity and tariff cover, inside USMCA and close to the border.
 - Asia wins on scale, heavy lift and packages where shop hours dominate the delivered cost.
